@@ -3,6 +3,7 @@
 Stdlib only. Env cap: FETCH_LIMIT (default 50 per source)."""
 import hashlib, json, os, re, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -83,14 +84,70 @@ def rss():
                          "published": d.get("pubDate", "")})
     return rows
 
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+def arxiv():
+    q = urllib.parse.urlencode({"search_query": "all:ai", "start": 0, "max_results": LIMIT,
+                                "sortBy": "submittedDate", "sortOrder": "descending"})
+    root = ET.fromstring(get(f"https://export.arxiv.org/api/query?{q}", binary=True))
+    seen, rows = load_ids(ROOT / "arxiv.jsonl")
+    for e in root.iter(ATOM + "entry"):
+        def t(tag):
+            el = e.find(ATOM + tag)
+            return (el.text or "").strip() if el is not None else ""
+        url = t("id"); rid = url.rsplit("/", 1)[-1] if url else ""
+        if not rid or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "arxiv", "title": strip(t("title")),
+                     "url": url, "published": t("published"),
+                     "authors": ", ".join(a.findtext(ATOM + "name", "") for a in e.iter(ATOM + "author")),
+                     "summary": strip(t("summary"))[:2000]})
+    return rows
+
+def usgs():
+    data = get("https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson")
+    seen, rows = load_ids(ROOT / "usgs_earthquakes.jsonl")
+    for f in data.get("features", [])[:LIMIT * 4]:
+        p, rid = f.get("properties", {}), str(f.get("id", ""))
+        if not rid or rid in seen or p.get("mag") is None:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "usgs", "title": p.get("title", ""),
+                     "url": p.get("url", ""), "magnitude": p["mag"],
+                     "place": p.get("place", ""),
+                     "time_utc": datetime.fromtimestamp(p["time"] / 1000, timezone.utc).isoformat()})
+        if len(rows) >= LIMIT * 4: break
+    return rows
+
+CITIES = {"new_york": (40.71, -74.01), "los_angeles": (34.05, -118.24),
+          "chicago": (41.88, -87.63), "london": (51.51, -0.13), "tokyo": (35.68, 139.69)}
+
+def open_meteo():
+    seen, rows = load_ids(ROOT / "open_meteo.jsonl")
+    for city, (lat, lon) in CITIES.items():
+        q = urllib.parse.urlencode({"latitude": lat, "longitude": lon,
+                                    "current": "temperature_2m,weather_code", "timezone": "UTC"})
+        c = get(f"https://api.open-meteo.com/v1/forecast?{q}").get("current", {})
+        rid = f"{city}:{c.get('time', '')}"
+        if rid.endswith(":") or rid in seen or c.get("temperature_2m") is None:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "open_meteo", "title": city.replace("_", " "),
+                     "temperature_c": c["temperature_2m"], "weather_code": c.get("weather_code", 0),
+                     "time_utc": c.get("time", "")})
+    return rows
+
 def main():
     write("wikipedia.jsonl", wiki())
     write("open_library.jsonl", openlibrary())
     write("internet_archive.jsonl", archive())
-    rows = rss()
-    (ROOT / "rss.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
-    print(f"rss.jsonl: {len(rows)}")
-    for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl"]:
+    write("rss.jsonl", rss())
+    write("arxiv.jsonl", arxiv())
+    write("usgs_earthquakes.jsonl", usgs())
+    write("open_meteo.jsonl", open_meteo())
+    for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
+              "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl"]:
         assert (ROOT / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

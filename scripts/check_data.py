@@ -1,0 +1,71 @@
+#!/usr/bin/env python3
+"""Check every *.jsonl in repo root. Malformed = bad JSON line, dup id,
+missing required field, wrong type, empty file. Exit 1 if any malformed.
+Writes DATA_QUALITY.md."""
+import json, sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+# file -> required fields (id + source always)
+SCHEMA = {
+    "hacker_news.jsonl": ["id", "source", "title", "url", "author_hash", "score", "created_utc", "descendants"],
+    "hacker_news_comments.jsonl": ["id", "story_id", "source", "text", "author_hash", "created_utc", "url"],
+    "wikipedia.jsonl": ["id", "source", "title", "text", "url"],
+    "open_library.jsonl": ["id", "source", "title", "url"],
+    "internet_archive.jsonl": ["id", "source", "title", "url"],
+    "rss.jsonl": ["id", "source", "title", "url"],
+    "arxiv.jsonl": ["id", "source", "title", "url", "published"],
+    "usgs_earthquakes.jsonl": ["id", "source", "title", "url", "magnitude", "place", "time_utc"],
+    "open_meteo.jsonl": ["id", "source", "title", "temperature_c", "weather_code", "time_utc"],
+}
+NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code"}
+
+def check(path, required):
+    errors, rows, ids = [], 0, set()
+    for n, line in enumerate(path.read_text().splitlines(), 1):
+        if not line.strip():
+            errors.append(f"line {n}: blank line"); continue
+        try:
+            r = json.loads(line)
+        except Exception as e:
+            errors.append(f"line {n}: bad JSON: {e}"); continue
+        if not isinstance(r, dict):
+            errors.append(f"line {n}: not a JSON object"); continue
+        rows += 1
+        for f in required:
+            if f not in r:
+                errors.append(f"line {n}: missing {f}")
+            elif f == "id" and not str(r["id"]).strip():
+                errors.append(f"line {n}: empty id")
+            elif f in NUMERIC and not isinstance(r[f], (int, float)):
+                errors.append(f"line {n}: {f} not numeric: {r[f]!r}")
+        if str(r.get("id")) in ids:
+            errors.append(f"line {n}: duplicate id {r.get('id')}")
+        ids.add(str(r.get("id")))
+    if rows == 0:
+        errors.append("file has 0 valid rows")
+    return rows, errors
+
+def main(strict):
+    lines, ok = ["# Data quality", "", "| File | Rows | Status |", "|---|---|---|"], True
+    for name, req in SCHEMA.items():
+        p = ROOT / name
+        if not p.exists():
+            lines.append(f"| `{name}` | — | MISSING FILE |")
+            ok = False
+            continue
+        rows, errors = check(p, req)
+        status = "OK" if not errors else f"FAIL: {errors[0]}"
+        if errors: ok = False
+        lines.append(f"| `{name}` | {rows} | {status} |")
+        for e in errors[:5]:
+            lines.append(f"- `{name}`: {e}")
+    (ROOT / "DATA_QUALITY.md").write_text("\n".join(lines) + "\n")
+    print("OK" if ok else "FAIL - see DATA_QUALITY.md")
+    if not ok:
+        print("\n".join(lines))
+        sys.exit(1 if strict else 0)
+
+if __name__ == "__main__":
+    main(strict="--non-strict" not in sys.argv)
