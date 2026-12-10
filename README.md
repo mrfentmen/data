@@ -110,3 +110,17 @@ Usernames on HN are hashed (`author_hash`). No passwords, emails, or private mes
 ## Licence note
 
 Data is public via each source API/feed. Check reuse terms before commercial use.
+
+
+## Tick files (`runs/`)
+
+Every fetch cycle also writes one new file: `runs/YYYY-MM-DD/HHMM.jsonl`
+(UTC). It holds only the rows that were new in that cycle, each with a
+`file` field naming its dataset in `datasets/`. The topic files in
+`datasets/` keep growing with the same rows appended (duplicates skipped
+by `id`).
+
+New datasets: `datasets/news_tech.jsonl`, `news_world.jsonl`,
+`news_science.jsonl`, `news_money.jsonl`, `news_health.jsonl`,
+`news_ent.jsonl` (BBC topic RSS feeds) and `datasets/wiki_recent.jsonl`
+(live Wikipedia edits).

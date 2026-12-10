@@ -73,3 +73,10 @@
 | `gbif_species.jsonl` | 25 | OK |
 | `ol_authors.jsonl` | 25 | OK |
 | `city_pop.jsonl` | 25 | OK |
+| `news_tech.jsonl` | 21 | OK |
+| `news_world.jsonl` | 35 | OK |
+| `news_science.jsonl` | 35 | OK |
+| `news_money.jsonl` | 50 | OK |
+| `news_health.jsonl` | 49 | OK |
+| `news_ent.jsonl` | 25 | OK |
+| `wiki_recent.jsonl` | 10 | OK |

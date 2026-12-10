@@ -14,6 +14,15 @@ FEEDS = {
     "bbc_top": "https://feeds.bbci.co.uk/news/rss.xml",
     "nasa_apod": "https://www.nasa.gov/feed/",
 }
+TOPIC_FEEDS = {
+    "news_tech": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+    "news_world": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "news_science": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    "news_money": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "news_health": "https://feeds.bbci.co.uk/news/health/rss.xml",
+    "news_ent": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml",
+}
+TICK = []  # rows new this run, dumped to runs/YYYY-MM-DD/HHMM.jsonl at end of main
 
 def get(url, binary=False):
     req = urllib.request.Request(url, headers={"User-Agent": "data-pipeline/1.0 (github-actions)"})
@@ -40,8 +49,31 @@ def strip(t):
 def write(name, rows):
     DATA.mkdir(parents=True, exist_ok=True)
     p = DATA / name
+    old_ids = set()
+    if p.exists():
+        try:
+            old_ids, _ = load_ids(p)
+        except Exception:
+            old_ids = set()
+    for r in rows:
+        if str(r.get("id")) not in old_ids:
+            TICK.append({**r, "file": name})
     p.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
     print(f"{name}: {len(rows)}")
+
+def write_tick():
+    """One new file per run: runs/YYYY-MM-DD/HHMM.jsonl with only this run's new rows."""
+    if not TICK:
+        print("tick: 0 new rows, no tick file")
+        return
+    now = datetime.now(timezone.utc)
+    d = ROOT / "runs" / now.strftime("%Y-%m-%d")
+    d.mkdir(parents=True, exist_ok=True)
+    p = d / (now.strftime("%H%M") + ".jsonl")
+    with p.open("a") as f:
+        for r in TICK:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"tick file: {p.relative_to(ROOT)} +{len(TICK)} rows")
 
 def load_ids(path):
     ids, rows = set(), []
@@ -77,26 +109,64 @@ def archive():
              "author": d.get("creator", ""), "date": str(d.get("date", "")), "downloads": d.get("downloads", 0),
              "url": "https://archive.org/details/" + d["identifier"]} for d in docs if d.get("identifier")]
 
+def rss_items(url):
+    root = ET.fromstring(get(url, binary=True))
+    for item in root.iter():
+        if not item.tag.endswith("item"):
+            continue
+        yield {c.tag.split("}")[-1]: (c.text or "").strip() for c in item}
+
+def rss_row(d, source, topic=""):
+    link = d.get("link") or d.get("guid") or ""
+    rid = hashlib.sha256(link.encode()).hexdigest()[:16] if link else ""
+    if not rid:
+        return None
+    row = {"id": rid, "source": source, "title": strip(d.get("title", "")),
+           "text": strip(d.get("description", ""))[:2000], "url": link,
+           "published": d.get("pubDate", "")}
+    if topic:
+        row["topic"] = topic
+    return row
+
 def rss():
-    out = []
     seen, rows = load_ids(DATA / "rss.jsonl")
     for name, url in FEEDS.items():
         try:
-            root = ET.fromstring(get(url, binary=True))
+            items = list(rss_items(url))
         except Exception as e:
             print(f"rss {name} failed: {e}"); continue
-        for item in root.iter():
-            if not item.tag.endswith("item"):
+        for d in items:
+            row = rss_row(d, f"rss:{name}")
+            if not row or row["id"] in seen:
                 continue
-            d = {c.tag.split("}")[-1]: (c.text or "").strip() for c in item}
-            link = d.get("link") or d.get("guid") or ""
-            rid = hashlib.sha256(link.encode()).hexdigest()[:16] if link else ""
-            if not rid or rid in seen:
-                continue
-            seen.add(rid)
-            rows.append({"id": rid, "source": f"rss:{name}", "title": strip(d.get("title", "")),
-                         "text": strip(d.get("description", ""))[:2000], "url": link,
-                         "published": d.get("pubDate", "")})
+            seen.add(row["id"]); rows.append(row)
+    return rows
+
+def news_file(topic, url):
+    seen, rows = load_ids(DATA / f"{topic}.jsonl")
+    for d in rss_items(url):
+        row = rss_row(d, topic, topic=topic)
+        if not row or row["id"] in seen:
+            continue
+        seen.add(row["id"]); rows.append(row)
+    return rows
+
+def wiki_recent():
+    seen, rows = load_ids(DATA / "wiki_recent.jsonl")
+    q = urllib.parse.urlencode({
+        "action": "query", "list": "recentchanges", "rcprop": "title|timestamp|ids",
+        "rcshow": "!bot", "cmlimit": LIMIT, "rctype": "edit",
+        "format": "json", "formatversion": 2})
+    changes = get(f"https://en.wikipedia.org/w/api.php?{q}")["query"]["recentchanges"]
+    for c in changes:
+        rid = str(c["rcid"])
+        if rid in seen:
+            continue
+        seen.add(rid)
+        slug = urllib.parse.quote(c["title"].replace(" ", "_"))
+        rows.append({"id": rid, "source": "wiki_recent", "title": c["title"],
+                     "pageid": c["pageid"], "revid": c["revid"], "time_utc": c["timestamp"],
+                     "url": f"https://en.wikipedia.org/wiki/{slug}"})
     return rows
 
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -1514,6 +1584,10 @@ def main():
     safe("gbif_species.jsonl", gbif_species)
     safe("ol_authors.jsonl", ol_authors)
     safe("city_pop.jsonl", city_pop)
+    for topic, url in TOPIC_FEEDS.items():
+        safe(f"{topic}.jsonl", lambda t=topic, u=url: news_file(t, u))
+    safe("wiki_recent.jsonl", wiki_recent)
+    write_tick()
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
               "books.jsonl", "music.jsonl", "money_rates.jsonl", "space.jsonl",
@@ -1531,7 +1605,9 @@ def main():
               "beers.jsonl", "aic_art.jsonl", "deezer_chart.jsonl",
               "lichess_puzzle.jsonl", "rickmorty_chars.jsonl", "ghibli_films.jsonl", "wiki_day.jsonl",
               "sec_tickers.jsonl", "uk_postcodes.jsonl", "inat_obs.jsonl", "gbif_species.jsonl",
-              "ol_authors.jsonl", "city_pop.jsonl"]:
+              "ol_authors.jsonl", "city_pop.jsonl", "news_tech.jsonl", "news_world.jsonl",
+              "news_science.jsonl", "news_money.jsonl", "news_health.jsonl", "news_ent.jsonl",
+              "wiki_recent.jsonl"]:
         assert (DATA / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

@@ -71,6 +71,8 @@ def main():
                 "created_utc": s.get("time", 0), "descendants": s.get("descendants", 0),
             })
     DATA.mkdir(parents=True, exist_ok=True)
+    old_story_ids, _ = load(DATA / "hacker_news.jsonl")
+    tick_rows = [{**s, "file": "hacker_news.jsonl"} for s in stories if s["id"] not in old_story_ids]
     write(DATA / "hacker_news.jsonl", stories)
     print(f"stories: {len(stories)}")
 
@@ -91,15 +93,27 @@ def main():
                 text = strip_html(c.get("text"))
                 if not text: continue
                 seen.add(str(cid)); new += 1
-                rows.append({
+                crow = {
                     "id": str(cid), "story_id": str(sid), "source": "hacker_news",
                     "text": text, "author_hash": ahash(c.get("by", "")),
                     "created_utc": c.get("time", 0),
                     "url": f"https://news.ycombinator.com/item?id={cid}",
-                })
+                }
+                rows.append(crow)
+                tick_rows.append({**crow, "file": "hacker_news_comments.jsonl"})
             level = nxt
     write(path, rows)
     print(f"comments: {len(rows)} total (+{new} new)")
+    if tick_rows:
+        from datetime import datetime, timezone
+        now = datetime.now(timezone.utc)
+        d = ROOT / "runs" / now.strftime("%Y-%m-%d")
+        d.mkdir(parents=True, exist_ok=True)
+        tp = d / (now.strftime("%H%M") + ".jsonl")
+        with tp.open("a") as f:
+            for r in tick_rows:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        print(f"tick file: {tp.relative_to(ROOT)} +{len(tick_rows)} rows")
     assert stories and rows, "no data fetched"
 
 if __name__ == "__main__":

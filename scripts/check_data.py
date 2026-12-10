@@ -81,6 +81,13 @@ SCHEMA = {
     "gbif_species.jsonl": ["id", "source", "title", "kingdom", "class", "url"],
     "ol_authors.jsonl": ["id", "source", "title", "birth_year", "top_work", "url"],
     "city_pop.jsonl": ["id", "source", "title", "city", "country", "latest_year", "population"],
+    "news_tech.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
+    "news_world.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
+    "news_science.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
+    "news_money.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
+    "news_health.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
+    "news_ent.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
+    "wiki_recent.jsonl": ["id", "source", "title", "pageid", "revid", "time_utc", "url"],
 }
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
            "value", "rate", "latitude", "longitude", "timestamp", "price_usd",
@@ -88,7 +95,7 @@ NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", 
            "amount", "wave_height_m", "discharge_m3s", "velocity_kmh", "discount_percent", "final_price_cents",
            "snow_depth_m", "soil_temp_c", "sea_temp_c", "temp_max_c", "temp_min_c", "precip_mm", "temp_c",
            "wind_dir", "wind_speed", "pressure_hpa", "height_ft", "max_probability", "mean_probability",
-           "speed_km_s", "orbital_period_days", "temp_k", "mass_earth", "age_days", "illumination",
+           "speed_km_s", "pageid", "revid", "orbital_period_days", "temp_k", "mass_earth", "age_days", "illumination",
            "duration_s", "rating", "moves", "cik", "population"}
 
 def check(path, required):
