@@ -1,0 +1,31 @@
+name: Fetch data
+
+on:
+  schedule:
+    - cron: "0 6 * * *"   # daily 06:00 UTC
+  workflow_dispatch:       # manual run button in GitHub
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch Hacker News data
+        run: python3 scripts/fetch_hn.py
+      - name: Commit data back to repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add hacker_news.jsonl hacker_news_comments.jsonl
+          if git diff --cached --quiet; then
+            echo "No new data. Skipping commit."
+          else
+            git commit -m "data: daily Hacker News fetch $(date -u +%F)"
+            git push
+          fi
