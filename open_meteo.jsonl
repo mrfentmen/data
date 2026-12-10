@@ -18,3 +18,8 @@
 {"id": "chicago:2026-12-10T06:30", "source": "open_meteo", "title": "chicago", "temperature_c": -0.2, "weather_code": 1, "time_utc": "2026-12-10T06:30"}
 {"id": "london:2026-12-10T06:30", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 51, "time_utc": "2026-12-10T06:30"}
 {"id": "tokyo:2026-12-10T06:30", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:30"}
+{"id": "New York:2026-12-10T06:45", "source": "open_meteo", "title": "New York", "temperature_c": 3.0, "weather_code": 3, "time_utc": "2026-12-10T06:45"}
+{"id": "London:2026-12-10T06:45", "source": "open_meteo", "title": "London", "temperature_c": 11.1, "weather_code": 51, "time_utc": "2026-12-10T06:45"}
+{"id": "Los Angeles:2026-12-10T06:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T06:45"}
+{"id": "Tokyo:2026-12-10T06:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.0, "weather_code": 61, "time_utc": "2026-12-10T06:45"}
+{"id": "Paris:2026-12-10T06:45", "source": "open_meteo", "title": "Paris", "temperature_c": 11.3, "weather_code": 3, "time_utc": "2026-12-10T06:45"}
