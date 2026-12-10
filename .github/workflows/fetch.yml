@@ -18,10 +18,10 @@ jobs:
           python-version: "3.12"
       - name: Fetch Hacker News stories + comments
         run: python3 scripts/fetch_hn.py
-      - name: Fetch Wikipedia, Open Library, Internet Archive, RSS, arXiv, USGS, Open-Meteo + world/books/music/money/space/YouTube
-        run: python3 scripts/fetch_other.py
       - name: Install yt-dlp (YouTube captions only)
         run: pip install -q yt-dlp
+      - name: Fetch Wikipedia, Open Library, Internet Archive, RSS, arXiv, USGS, Open-Meteo + world/books/music/money/space/YouTube
+        run: python3 scripts/fetch_other.py
       - name: Check data is not malformed (blocks commit if bad)
         run: python3 scripts/check_data.py
       - name: Commit data back to repo
