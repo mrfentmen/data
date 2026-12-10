@@ -39,6 +39,16 @@ Real public data, fetched by GitHub Actions. No local run needed. No signup, no 
 | `water_levels.jsonl` | US river gauge levels (feet), grows each run | USGS Water Services |
 | `space_launches.jsonl` | Upcoming rocket launches: rocket, pad, time | Launch Library 2 (TheSpaceDevs) |
 | `tv_episodes.jsonl` | TV episodes: season, number, airdate, summary | TVMaze API |
+| `cocktails.jsonl` | Random cocktails: ingredients + steps, grows each run | [TheCocktailDB](https://www.thecocktaildb.com/) |
+| `nobel_prizes.jsonl` | Nobel prizes by year/category: amount, date awarded | [Nobel Prize API](https://www.nobelprize.org/about/developer-zone-2/) |
+| `nobel_laureates.jsonl` | Nobel laureates: name, birth date | Nobel Prize API |
+| `marine_weather.jsonl` | Wave height off 3 coasts, grows each run | Open-Meteo Marine API |
+| `flood_levels.jsonl` | River discharge forecast 3 days, 3 places, grows each run | Open-Meteo Flood API |
+| `jobs.jsonl` | Latest jobs: title, company, location | Arbeitnow job board API |
+| `stock_news.jsonl` | News headlines for AAPL/TSLA/NVDA, grows each run | Google News RSS |
+| `pet_pictures.jsonl` | Random dog/cat picture links, grows each run | Dog CEO + CATAAS APIs |
+| `asteroids.jsonl` | Asteroids passing Earth today: speed, hazard flag | NASA NeoWs (`DEMO_KEY`) |
+| `steam_games.jsonl` | Steam top sellers + new releases: price, discount | Steam Store API |
 
 ## Data quality
 

@@ -42,10 +42,21 @@ SCHEMA = {
     "water_levels.jsonl": ["id", "source", "title", "site", "level_ft", "time_utc", "url"],
     "space_launches.jsonl": ["id", "source", "title", "net", "url"],
     "tv_episodes.jsonl": ["id", "source", "title", "show_id", "season", "number", "airdate", "url"],
+    "cocktails.jsonl": ["id", "source", "title", "category", "alcoholic", "ingredients", "url"],
+    "nobel_prizes.jsonl": ["id", "source", "title", "year", "category", "amount", "url"],
+    "nobel_laureates.jsonl": ["id", "source", "title", "gender", "birth_date"],
+    "marine_weather.jsonl": ["id", "source", "title", "city", "wave_height_m", "time_utc"],
+    "flood_levels.jsonl": ["id", "source", "title", "city", "discharge_m3s", "date"],
+    "jobs.jsonl": ["id", "source", "title", "company", "location", "url"],
+    "stock_news.jsonl": ["id", "source", "title", "symbol", "published", "url"],
+    "pet_pictures.jsonl": ["id", "source", "title", "kind", "url"],
+    "asteroids.jsonl": ["id", "source", "title", "date", "velocity_kmh", "hazardous", "url"],
+    "steam_games.jsonl": ["id", "source", "title", "category", "discount_percent", "final_price_cents", "url"],
 }
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
            "value", "rate", "latitude", "longitude", "timestamp", "price_usd",
-           "stars", "forks", "pm2_5", "us_aqi", "level_ft", "season", "number", "show_id"}
+           "stars", "forks", "pm2_5", "us_aqi", "level_ft", "season", "number", "show_id",
+           "amount", "wave_height_m", "discharge_m3s", "velocity_kmh", "discount_percent", "final_price_cents"}
 
 def check(path, required):
     errors, rows, ids = [], 0, set()
