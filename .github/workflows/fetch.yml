@@ -2,7 +2,7 @@ name: Fetch data
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # daily 06:00 UTC, not continuous
+    - cron: "*/15 * * * *"   # every 15 minutes (GitHub may delay under load)
   workflow_dispatch:       # manual run button in GitHub
 
 permissions:

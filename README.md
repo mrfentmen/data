@@ -15,7 +15,7 @@ Real public data, fetched by GitHub Actions. No local run needed. No signup, no 
 
 ## Schedule
 
-Not continuous. Runs once a day at **06:00 UTC**, plus a manual button:
+Not continuous. Runs every 15 minutes (`*/15 * * * *`; GitHub may delay under load), plus a manual button:
 Actions tab -> **Fetch data** -> **Run workflow**.
 
 Each run: fetch -> save -> commit data back to this repo by `github-actions[bot]`.
