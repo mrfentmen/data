@@ -25,9 +25,15 @@ SCHEMA = {
     "space.jsonl": ["id", "source", "title", "latitude", "longitude", "timestamp"],
     "youtube.jsonl": ["id", "source", "title", "channel", "published", "url"],
     "youtube_captions.jsonl": ["id", "source", "title", "language", "text", "url"],
+    "words.jsonl": ["id", "source", "title", "part_of_speech", "definition", "url"],
+    "movies.jsonl": ["id", "source", "title", "genres", "summary", "url"],
+    "places.jsonl": ["id", "source", "title", "latitude", "longitude", "url"],
+    "sports_scores.jsonl": ["id", "source", "title", "league", "score_text", "date"],
+    "crypto_prices.jsonl": ["id", "source", "title", "coin", "price_usd", "currency", "time_utc"],
+    "stock_prices.jsonl": ["id", "source", "title", "symbol", "price_usd", "currency", "timestamp"],
 }
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
-           "value", "rate", "latitude", "longitude", "timestamp"}
+           "value", "rate", "latitude", "longitude", "timestamp", "price_usd"}
 
 def check(path, required):
     errors, rows, ids = [], 0, set()

@@ -290,6 +290,146 @@ def youtube_captions():
                      "language": "en", "text": text, "url": v.get("url", "")})
     return rows
 
+WORDS = ["serendipity", "ephemeral", "luminous", "melancholy", "ineffable", "petrichor", "halcyon", "susurrus", "kairos", "serene", "tranquil", "resilient", "eloquent", "vivid", "gentle"]
+
+def dictionary():
+    seen, rows = load_ids(ROOT / "words.jsonl")
+    for w in WORDS[:max(LIMIT, len(WORDS))]:
+        if w in seen:
+            continue
+        try:
+            e = get(f"https://api.dictionaryapi.dev/api/v2/entries/en/{w}")[0]
+        except Exception as ex:
+            print(f"word {w} failed: {ex}"); continue
+        seen.add(w)
+        mean = e.get("meanings", [{}])[0]
+        defs = mean.get("definitions", [{}])
+        rows.append({"id": w, "source": "dictionary", "title": w,
+                     "phonetic": e.get("phonetic", ""),
+                     "part_of_speech": mean.get("partOfSpeech", ""),
+                     "definition": defs[0].get("definition", "") if defs else "",
+                     "example": defs[0].get("example", "") if defs else "",
+                     "url": f"https://en.wiktionary.org/wiki/{w}"})
+    return rows
+
+FILM_TERMS = ["Star Wars", "The Matrix", "Inception", "Pulp Fiction", "The Godfather", "Forrest Gump", "Titanic", "Harry Potter", "Lord of the Rings", "Jurassic Park"]
+
+def movies():
+    # iTunes movie search returns 0 rows; OMDB needs a key. TVMaze (free) + Wikipedia plot text instead.
+    # Movie scripts: IMSDb 404s, Simply Scripts redirects, OpenSubtitles needs login. No script source works yet.
+    seen, rows = load_ids(ROOT / "movies.jsonl")
+    for term in FILM_TERMS:
+        try:
+            hits = get(f"https://api.tvmaze.com/search/shows?q=" + urllib.parse.quote(term))
+        except Exception as ex:
+            print(f"movie {term} failed: {ex}"); continue
+        for h in hits[:1]:
+            s = h.get("show", {})
+            rid = f"tvmaze:{s.get('id')}"
+            if not rid or rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "tvmaze", "title": s.get("name", ""),
+                         "genres": ", ".join(s.get("genres") or []), "premiered": s.get("premiered") or "",
+                         "summary": strip(s.get("summary", ""))[:1000], "url": s.get("url", "")})
+    return rows
+
+PLACE_QUERIES = ["Statue of Liberty", "Eiffel Tower", "Times Square", "Big Ben London", "Colosseum Rome", "Sydney Opera House", "Mount Fuji", "Golden Gate Bridge", "Central Park New York", "Brandenburg Gate Berlin"]
+
+def places():
+    # Nominatim search works with identifying UA. Overpass timed out / 502 on all mirrors.
+    seen, rows = load_ids(ROOT / "places.jsonl")
+    for q in PLACE_QUERIES[:max(LIMIT, len(PLACE_QUERIES))]:
+        qs = urllib.parse.urlencode({"q": q, "format": "json", "limit": 1})
+        req = urllib.request.Request(f"https://nominatim.openstreetmap.org/search?{qs}",
+                                     headers={"User-Agent": "mrfentmen-data/1.0 (github-actions)"})
+        try:
+            data = json.loads(urllib.request.urlopen(req, timeout=25).read())
+        except Exception as ex:
+            print(f"place {q} failed: {ex}"); continue
+        for p in data:
+            rid = f"{p.get('osm_type')}:{p.get('osm_id')}"
+            if rid in seen or not p.get("osm_id"):
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "openstreetmap", "title": p.get("name") or q,
+                         "query": q, "type": p.get("type", ""), "class": p.get("class", ""),
+                         "latitude": float(p["lat"]), "longitude": float(p["lon"]),
+                         "display_name": p.get("display_name", ""),
+                         "url": f"https://www.openstreetmap.org/{p.get('osm_type')}/{p.get('osm_id')}"})
+    return rows
+
+SPORTS_FEEDS = {"nba": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard",
+                "premier_league": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard",
+                "nfl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"}
+
+def sports():
+    seen, rows = load_ids(ROOT / "sports_scores.jsonl")
+    for league, url in SPORTS_FEEDS.items():
+        try:
+            data = get(url)
+        except Exception as ex:
+            print(f"sports {league} failed: {ex}"); continue
+        for ev in data.get("events", [])[:LIMIT]:
+            comps = ev.get("competitions") or [{}]
+            teams = comps[0].get("competitors", [])
+            score = " vs ".join(f"{t.get('team', {}).get('displayName', '?')} {t.get('score', {}).get('displayValue', '') if isinstance(t.get('score'), dict) else t.get('score', '')}" for t in teams)
+            state = (ev.get("status") or {}).get("type", {}).get("description", "")
+            rid = str(ev.get("id", ""))
+            if not rid or rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "espn", "title": ev.get("name", ""),
+                         "league": league, "score_text": strip(score), "status": state,
+                         "date": ev.get("date", ""), "url": ev.get("links", [{}])[0].get("href", "") if ev.get("links") else ""})
+    return rows
+
+def crypto():
+    seen, rows = load_ids(ROOT / "crypto_prices.jsonl")
+    coins = "bitcoin,ethereum,solana,cardano,dogecoin"
+    data = get(f"https://api.coingecko.com/api/v3/simple/price?ids={coins}&vs_currencies=usd")
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M")
+    for coin, vals in sorted(data.items()):
+        price = vals.get("usd")
+        if not isinstance(price, (int, float)):
+            continue
+        rid = f"{coin}:{now}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "coingecko", "title": f"{coin} ${price}",
+                     "coin": coin, "price_usd": price, "currency": "USD", "time_utc": now,
+                     "url": f"https://www.coingecko.com/en/coins/{coin}"})
+    return rows
+
+STOCKS = ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "NVDA", "META", "JPM"]
+
+def stocks():
+    # Stooq/Nasdaq blocked. Yahoo chart API is open and returns last price + time.
+    seen, rows = load_ids(ROOT / "stock_prices.jsonl")
+    for sym in STOCKS:
+        try:
+            d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interval=1m")
+        except Exception as ex:
+            print(f"stock {sym} failed: {ex}"); continue
+        try:
+            meta = d["chart"]["result"][0]["meta"]
+            price = meta.get("regularMarketPrice")
+        except Exception:
+            continue
+        if not isinstance(price, (int, float)):
+            continue
+        ts = meta.get("regularMarketTime")
+        rid = f"{sym}:{ts}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "yahoo_finance", "title": f"{sym} ${price}",
+                     "symbol": sym, "price_usd": price, "currency": meta.get("currency", "USD"),
+                     "timestamp": int(ts) if ts else 0,
+                     "url": f"https://finance.yahoo.com/quote/{sym}"})
+    return rows
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -311,10 +451,17 @@ def main():
     safe("space.jsonl", space)
     safe("youtube.jsonl", youtube)
     safe("youtube_captions.jsonl", youtube_captions)
+    safe("words.jsonl", dictionary)
+    safe("movies.jsonl", movies)
+    safe("places.jsonl", places)
+    safe("sports_scores.jsonl", sports)
+    safe("crypto_prices.jsonl", crypto)
+    safe("stock_prices.jsonl", stocks)
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
               "books.jsonl", "music.jsonl", "money_rates.jsonl", "space.jsonl",
-              "youtube.jsonl", "youtube_captions.jsonl"]:
+              "youtube.jsonl", "youtube_captions.jsonl", "words.jsonl", "movies.jsonl",
+              "places.jsonl", "sports_scores.jsonl", "crypto_prices.jsonl", "stock_prices.jsonl"]:
         assert (ROOT / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

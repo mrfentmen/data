@@ -22,6 +22,12 @@ Real public data, fetched by GitHub Actions. No local run needed. No signup, no 
 | `space.jsonl` | Live ISS space station position, grows each run | [WhereTheISS.at](https://wheretheiss.at/w/developer) |
 | `youtube.jsonl` | Latest videos from NASA, TED, Veritasium, Numberphile, grows each run | YouTube channel RSS feeds |
 | `youtube_captions.jsonl` | English captions (transcripts) for up to 3 new videos per run | `yt-dlp` (captions only, no video download) |
+| `words.jsonl` | Dictionary words: meaning, pronunciation, example | [Dictionary API](https://dictionaryapi.dev/) |
+| `movies.jsonl` | Films/shows by title: genre, year, summary (no scripts — script sites blocked) | [TVMaze API](https://api.tvmaze.com/) |
+| `places.jsonl` | Famous places: name, type, lat/long | OpenStreetMap via Nominatim |
+| `sports_scores.jsonl` | NBA, NFL, Premier League scores/fixtures, grows each run | ESPN public scoreboard API |
+| `crypto_prices.jsonl` | BTC, ETH, SOL, ADA, DOGE prices (USD), grows each run | [CoinGecko simple price API](https://www.coingecko.com/api/documentation) |
+| `stock_prices.jsonl` | AAPL, MSFT, GOOGL, AMZN, TSLA, NVDA, META, JPM prices (USD) | Yahoo Finance chart API |
 
 ## Data quality
 

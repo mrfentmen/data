@@ -1,0 +1,8 @@
+{"id": "AAPL:1796850001", "source": "yahoo_finance", "title": "AAPL $352.27", "symbol": "AAPL", "price_usd": 352.27, "currency": "USD", "timestamp": 1796850001, "url": "https://finance.yahoo.com/quote/AAPL"}
+{"id": "MSFT:1796850001", "source": "yahoo_finance", "title": "MSFT $457.89", "symbol": "MSFT", "price_usd": 457.89, "currency": "USD", "timestamp": 1796850001, "url": "https://finance.yahoo.com/quote/MSFT"}
+{"id": "GOOGL:1796850001", "source": "yahoo_finance", "title": "GOOGL $282.54", "symbol": "GOOGL", "price_usd": 282.54, "currency": "USD", "timestamp": 1796850001, "url": "https://finance.yahoo.com/quote/GOOGL"}
+{"id": "AMZN:1796850001", "source": "yahoo_finance", "title": "AMZN $257.55", "symbol": "AMZN", "price_usd": 257.55, "currency": "USD", "timestamp": 1796850001, "url": "https://finance.yahoo.com/quote/AMZN"}
+{"id": "TSLA:1796850000", "source": "yahoo_finance", "title": "TSLA $349.02", "symbol": "TSLA", "price_usd": 349.02, "currency": "USD", "timestamp": 1796850000, "url": "https://finance.yahoo.com/quote/TSLA"}
+{"id": "NVDA:1796850001", "source": "yahoo_finance", "title": "NVDA $132.82", "symbol": "NVDA", "price_usd": 132.82, "currency": "USD", "timestamp": 1796850001, "url": "https://finance.yahoo.com/quote/NVDA"}
+{"id": "META:1796850001", "source": "yahoo_finance", "title": "META $651.17", "symbol": "META", "price_usd": 651.17, "currency": "USD", "timestamp": 1796850001, "url": "https://finance.yahoo.com/quote/META"}
+{"id": "JPM:1796850002", "source": "yahoo_finance", "title": "JPM $312.69", "symbol": "JPM", "price_usd": 312.69, "currency": "USD", "timestamp": 1796850002, "url": "https://finance.yahoo.com/quote/JPM"}
