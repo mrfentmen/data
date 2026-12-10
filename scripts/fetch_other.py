@@ -79,7 +79,7 @@ def archive():
 
 def rss():
     out = []
-    seen, rows = load_ids(ROOT / "rss.jsonl")
+    seen, rows = load_ids(DATA / "rss.jsonl")
     for name, url in FEEDS.items():
         try:
             root = ET.fromstring(get(url, binary=True))
@@ -105,7 +105,7 @@ def arxiv():
     q = urllib.parse.urlencode({"search_query": "all:ai", "start": 0, "max_results": LIMIT,
                                 "sortBy": "submittedDate", "sortOrder": "descending"})
     root = ET.fromstring(get(f"https://export.arxiv.org/api/query?{q}", binary=True))
-    seen, rows = load_ids(ROOT / "arxiv.jsonl")
+    seen, rows = load_ids(DATA / "arxiv.jsonl")
     for e in root.iter(ATOM + "entry"):
         def t(tag):
             el = e.find(ATOM + tag)
@@ -122,7 +122,7 @@ def arxiv():
 
 def usgs():
     data = get("https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/2.5_day.geojson")
-    seen, rows = load_ids(ROOT / "usgs_earthquakes.jsonl")
+    seen, rows = load_ids(DATA / "usgs_earthquakes.jsonl")
     for f in data.get("features", [])[:LIMIT * 4]:
         p, rid = f.get("properties", {}), str(f.get("id", ""))
         if not rid or rid in seen or p.get("mag") is None:
@@ -139,7 +139,7 @@ CITIES = {"new_york": (40.71, -74.01), "los_angeles": (34.05, -118.24),
           "chicago": (41.88, -87.63), "london": (51.51, -0.13), "tokyo": (35.68, 139.69)}
 
 def open_meteo():
-    seen, rows = load_ids(ROOT / "open_meteo.jsonl")
+    seen, rows = load_ids(DATA / "open_meteo.jsonl")
     for city, (lat, lon) in CITIES.items():
         q = urllib.parse.urlencode({"latitude": lat, "longitude": lon,
                                     "current": "temperature_2m,weather_code", "timezone": "UTC"})
@@ -158,7 +158,7 @@ WB_INDICATORS = {"SP.POP.TOTL": "Population, total", "NY.GDP.MKTP.CD": "GDP (cur
                  "SP.DYN.LE00.IN": "Life expectancy at birth", "EN.ATM.CO2E.KT": "CO2 emissions (kt)"}
 
 def world_stats():
-    seen, rows = load_ids(ROOT / "world_stats.jsonl")
+    seen, rows = load_ids(DATA / "world_stats.jsonl")
     for ind, label in WB_INDICATORS.items():
         q = urllib.parse.urlencode({"format": "json", "per_page": 100, "date": "2020:2026"})
         data = get(f"https://api.worldbank.org/v2/country/{';'.join(WB_COUNTRIES)}/indicator/{ind}?{q}")
@@ -180,7 +180,7 @@ BOOK_SUBJECTS = ["fiction", "science_fiction", "history", "science", "biographie
 
 def books():
     # Gutendex (Gutenberg API) timed out repeatedly; Open Library subjects is fast + same pattern.
-    seen, rows = load_ids(ROOT / "books.jsonl")
+    seen, rows = load_ids(DATA / "books.jsonl")
     per = max(5, LIMIT // len(BOOK_SUBJECTS))
     for subj in BOOK_SUBJECTS:
         q = urllib.parse.urlencode({"limit": per})
@@ -197,7 +197,7 @@ def books():
     return rows
 
 def music():
-    seen, rows = load_ids(ROOT / "music.jsonl")
+    seen, rows = load_ids(DATA / "music.jsonl")
     per = max(5, LIMIT // 6)
     for term in ["beatles", "queen", "taylor swift", "daft punk", "mozart", "beyonce"]:
         q = urllib.parse.urlencode({"term": term, "entity": "song", "limit": per})
@@ -212,7 +212,7 @@ def music():
     return rows
 
 def money():
-    seen, rows = load_ids(ROOT / "money_rates.jsonl")
+    seen, rows = load_ids(DATA / "money_rates.jsonl")
     data = get("https://api.frankfurter.dev/v1/latest?base=USD")
     for ccy, rate in sorted((data.get("rates") or {}).items()):
         rid = f"{data.get('date','')}:{ccy}"
@@ -226,7 +226,7 @@ def money():
 
 def space():
     # open-notify timed out; wheretheiss is fast and returns same ISS position.
-    seen, rows = load_ids(ROOT / "space.jsonl")
+    seen, rows = load_ids(DATA / "space.jsonl")
     d = get("https://api.wheretheiss.at/v1/satellites/25544")
     rid = f"iss:{d.get('timestamp','')}"
     if rid not in seen and d.get("timestamp") and d.get("latitude") is not None:
@@ -241,7 +241,7 @@ YT_CHANNELS = {"NASA": "UC9SM7V7J1pAhPabOUST01fw", "TED": "UCsT0YIqwnpJCM-mx7-gS
                "Veritasium": "UC1UmujXTizWokDHojdEOdow", "Numberphile": "UCtwKon9qMt5YLVgQt1tvJKg"}
 
 def youtube():
-    seen, rows = load_ids(ROOT / "youtube.jsonl")
+    seen, rows = load_ids(DATA / "youtube.jsonl")
     for ch, cid in YT_CHANNELS.items():
         try:
             root = ET.fromstring(get(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", binary=True))
@@ -281,13 +281,13 @@ def caption_text(vid):
     return "", info.get("title", "")
 
 def youtube_captions():
-    seen, rows = load_ids(ROOT / "youtube_captions.jsonl")
+    seen, rows = load_ids(DATA / "youtube_captions.jsonl")
     try:
         import yt_dlp  # noqa: F401
     except ImportError:
         print("yt-dlp not installed, skipping captions"); return rows
     cap_max = int(os.environ.get("YT_CAPTION_VIDEOS", "3"))
-    _, vids = load_ids(ROOT / "youtube.jsonl")
+    _, vids = load_ids(DATA / "youtube.jsonl")
     added = 0
     for v in vids:
         if added >= cap_max:
@@ -308,7 +308,7 @@ def youtube_captions():
 WORDS = ["serendipity", "ephemeral", "luminous", "melancholy", "ineffable", "petrichor", "halcyon", "susurrus", "kairos", "serene", "tranquil", "resilient", "eloquent", "vivid", "gentle"]
 
 def dictionary():
-    seen, rows = load_ids(ROOT / "words.jsonl")
+    seen, rows = load_ids(DATA / "words.jsonl")
     for w in WORDS[:max(LIMIT, len(WORDS))]:
         if w in seen:
             continue
@@ -332,7 +332,7 @@ FILM_TERMS = ["Star Wars", "The Matrix", "Inception", "Pulp Fiction", "The Godfa
 def movies():
     # iTunes movie search returns 0 rows; OMDB needs a key. TVMaze (free) + Wikipedia plot text instead.
     # Movie scripts: IMSDb 404s, Simply Scripts redirects, OpenSubtitles needs login. No script source works yet.
-    seen, rows = load_ids(ROOT / "movies.jsonl")
+    seen, rows = load_ids(DATA / "movies.jsonl")
     for term in FILM_TERMS:
         try:
             hits = get(f"https://api.tvmaze.com/search/shows?q=" + urllib.parse.quote(term))
@@ -353,7 +353,7 @@ PLACE_QUERIES = ["Statue of Liberty", "Eiffel Tower", "Times Square", "Big Ben L
 
 def places():
     # Nominatim search works with identifying UA. Overpass timed out / 502 on all mirrors.
-    seen, rows = load_ids(ROOT / "places.jsonl")
+    seen, rows = load_ids(DATA / "places.jsonl")
     for q in PLACE_QUERIES[:max(LIMIT, len(PLACE_QUERIES))]:
         qs = urllib.parse.urlencode({"q": q, "format": "json", "limit": 1})
         req = urllib.request.Request(f"https://nominatim.openstreetmap.org/search?{qs}",
@@ -379,7 +379,7 @@ SPORTS_FEEDS = {"nba": "https://site.api.espn.com/apis/site/v2/sports/basketball
                 "nfl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard"}
 
 def sports():
-    seen, rows = load_ids(ROOT / "sports_scores.jsonl")
+    seen, rows = load_ids(DATA / "sports_scores.jsonl")
     for league, url in SPORTS_FEEDS.items():
         try:
             data = get(url)
@@ -400,7 +400,7 @@ def sports():
     return rows
 
 def crypto():
-    seen, rows = load_ids(ROOT / "crypto_prices.jsonl")
+    seen, rows = load_ids(DATA / "crypto_prices.jsonl")
     coins = "bitcoin,ethereum,solana,cardano,dogecoin"
     data = get(f"https://api.coingecko.com/api/v3/simple/price?ids={coins}&vs_currencies=usd")
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M")
@@ -421,7 +421,7 @@ STOCKS = ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "NVDA", "META", "JPM"]
 
 def stocks():
     # Stooq/Nasdaq blocked. Yahoo chart API is open and returns last price + time.
-    seen, rows = load_ids(ROOT / "stock_prices.jsonl")
+    seen, rows = load_ids(DATA / "stock_prices.jsonl")
     for sym in STOCKS:
         try:
             d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}?range=1d&interval=1m")
@@ -451,7 +451,7 @@ SCRIPT_SLUGS = ["10-things-i-hate-about-you", "star-wars-episode-iv-a-new-hope",
 def movie_scripts():
     # Springfield! Springfield! serves full script text in plain HTML, no login.
     # IMSDb script pages are menus only; scripts.com has no script text. Title from <title>.
-    seen, rows = load_ids(ROOT / "movie_scripts.jsonl")
+    seen, rows = load_ids(DATA / "movie_scripts.jsonl")
     for slug in SCRIPT_SLUGS:
         rid = f"springfield:{slug}"
         if rid in seen:
@@ -483,7 +483,7 @@ def movie_scripts():
     return rows
 
 def podcasts():
-    seen, rows = load_ids(ROOT / "podcasts.jsonl")
+    seen, rows = load_ids(DATA / "podcasts.jsonl")
     for term in ["star talk", "99pi", "radiolab", "stuff you should know"]:
         try:
             d = get("https://itunes.apple.com/search?" + urllib.parse.urlencode({"term": term, "entity": "podcast", "limit": 3}))
@@ -501,7 +501,7 @@ def podcasts():
 
 def github_repos():
     # Search API without key: 10/min. One query per run, keep top 20 by stars.
-    seen, rows = load_ids(ROOT / "github_repos.jsonl")
+    seen, rows = load_ids(DATA / "github_repos.jsonl")
     q = urllib.parse.urlencode({"q": "stars:>50000", "sort": "stars", "per_page": 20})
     for r in get(f"https://api.github.com/search/repositories?{q}").get("items", []):
         rid = str(r["id"])
@@ -517,7 +517,7 @@ def github_repos():
 CITIES = {"New York": (40.71, -74.01), "London": (51.51, -0.13), "Los Angeles": (34.05, -118.24), "Tokyo": (35.68, 139.69), "Paris": (48.85, 2.35)}
 
 def air_quality():
-    seen, rows = load_ids(ROOT / "air_quality.jsonl")
+    seen, rows = load_ids(DATA / "air_quality.jsonl")
     for city, (lat, lon) in CITIES.items():
         try:
             d = get(f"https://air-quality-api.open-meteo.com/v1/air-quality?latitude={lat}&longitude={lon}&current=pm2_5,us_aqi")
@@ -536,7 +536,7 @@ def air_quality():
     return rows
 
 def holidays():
-    seen, rows = load_ids(ROOT / "holidays.jsonl")
+    seen, rows = load_ids(DATA / "holidays.jsonl")
     year = datetime.now(timezone.utc).year
     for cc in ["US", "GB", "DE", "FR", "JP"]:
         try:
@@ -555,7 +555,7 @@ def holidays():
 
 def recipes():
     # MealDB random meal only (1/run). Grows over time; dedupe by idMeal.
-    seen, rows = load_ids(ROOT / "recipes.jsonl")
+    seen, rows = load_ids(DATA / "recipes.jsonl")
     for _ in range(3):
         try:
             meals = (get("https://www.themealdb.com/api/json/v1/1/random.php").get("meals") or [])
@@ -574,7 +574,7 @@ def recipes():
     return rows
 
 def quotes():
-    seen, rows = load_ids(ROOT / "quotes.jsonl")
+    seen, rows = load_ids(DATA / "quotes.jsonl")
     try:
         data = get("https://type.fit/api/quotes")
     except Exception as ex:
@@ -594,7 +594,7 @@ def quotes():
 
 def sun_times():
     # sunrise-sunset.org needs formatted=0 for ISO; default returns 12h strings, kept as-is.
-    seen, rows = load_ids(ROOT / "sun_times.jsonl")
+    seen, rows = load_ids(DATA / "sun_times.jsonl")
     for city, (lat, lon) in CITIES.items():
         try:
             d = get(f"https://api.sunrise-sunset.org/json?lat={lat}&lng={lon}&formatted=0")
@@ -616,7 +616,7 @@ def sun_times():
 GAUGES = ["01646500", "02087500", "01123000", "06893000"]
 
 def water_levels():
-    seen, rows = load_ids(ROOT / "water_levels.jsonl")
+    seen, rows = load_ids(DATA / "water_levels.jsonl")
     sites = ",".join(GAUGES)
     data = get(f"https://waterservices.usgs.gov/nwis/iv/?format=json&sites={sites}&parameterCd=00065")
     for s in data.get("value", {}).get("timeSeries", []):
@@ -638,7 +638,7 @@ def water_levels():
     return rows
 
 def launches():
-    seen, rows = load_ids(ROOT / "space_launches.jsonl")
+    seen, rows = load_ids(DATA / "space_launches.jsonl")
     data = get("https://lldev.thespacedevs.com/2.3.0/launches/upcoming/?limit=10")
     for r in data.get("results", []):
         rid = str(r.get("id", ""))
@@ -653,7 +653,7 @@ def launches():
     return rows
 
 def tv_episodes():
-    seen, rows = load_ids(ROOT / "tv_episodes.jsonl")
+    seen, rows = load_ids(DATA / "tv_episodes.jsonl")
     # Show ids already used in movies(): Star Wars Rebels=117, plus a few known TVMaze ids.
     for sid in [117, 1, 2]:
         try:
@@ -675,7 +675,7 @@ def tv_episodes():
 # NOTE batch 4 dead: OpenFoodFacts 503, Remotive 526, USGS volcano 404, people-in-space timeout, FIRMS 400, pollen null winter. Skipped, not faked.
 
 def cocktails():
-    seen, rows = load_ids(ROOT / "cocktails.jsonl")
+    seen, rows = load_ids(DATA / "cocktails.jsonl")
     for _ in range(3):
         try:
             drinks = get("https://www.thecocktaildb.com/api/json/v1/1/random.php").get("drinks") or []
@@ -695,7 +695,7 @@ def cocktails():
     return rows
 
 def nobel_prizes():
-    seen, rows = load_ids(ROOT / "nobel_prizes.jsonl")
+    seen, rows = load_ids(DATA / "nobel_prizes.jsonl")
     try:
         data = get("https://api.nobelprize.org/2.1/nobelPrizes?offset=0&limit=25")
     except Exception as ex:
@@ -715,7 +715,7 @@ def nobel_prizes():
     return rows
 
 def nobel_laureates():
-    seen, rows = load_ids(ROOT / "nobel_laureates.jsonl")
+    seen, rows = load_ids(DATA / "nobel_laureates.jsonl")
     try:
         data = get("https://api.nobelprize.org/2.1/laureates?offset=0&limit=25")
     except Exception as ex:
@@ -736,7 +736,7 @@ def nobel_laureates():
 MARINE_SPOTS = {"Virginia Beach": (36.85, -75.98), "San Diego": (32.72, -117.16), "Miami": (25.79, -80.13)}
 
 def marine_weather():
-    seen, rows = load_ids(ROOT / "marine_weather.jsonl")
+    seen, rows = load_ids(DATA / "marine_weather.jsonl")
     for city, (lat, lon) in MARINE_SPOTS.items():
         try:
             d = get(f"https://marine-api.open-meteo.com/v1/marine?latitude={lat}&longitude={lon}&hourly=wave_height,wave_direction&forecast_days=1")
@@ -761,7 +761,7 @@ def marine_weather():
 
 def flood_levels():
     # River discharge forecast for a few places. River discharge in m3/s.
-    seen, rows = load_ids(ROOT / "flood_levels.jsonl")
+    seen, rows = load_ids(DATA / "flood_levels.jsonl")
     spots = {"Washington DC": (38.9, -77.0), "Nashville": (36.16, -86.78), "St Louis": (38.63, -90.2)}
     for city, (lat, lon) in spots.items():
         try:
@@ -783,7 +783,7 @@ def flood_levels():
     return rows
 
 def jobs():
-    seen, rows = load_ids(ROOT / "jobs.jsonl")
+    seen, rows = load_ids(DATA / "jobs.jsonl")
     try:
         data = get("https://www.arbeitnow.com/api/job-board-api?page=1")
     except Exception as ex:
@@ -803,7 +803,7 @@ def jobs():
     return rows
 
 def stock_news():
-    seen, rows = load_ids(ROOT / "stock_news.jsonl")
+    seen, rows = load_ids(DATA / "stock_news.jsonl")
     for sym in ["AAPL", "TSLA", "NVDA"]:
         q = urllib.parse.quote(f"{sym} stock")
         url = f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en"
@@ -827,7 +827,7 @@ def stock_news():
     return rows
 
 def pet_pictures():
-    seen, rows = load_ids(ROOT / "pet_pictures.jsonl")
+    seen, rows = load_ids(DATA / "pet_pictures.jsonl")
     try:
         d = get("https://dog.ceo/api/breeds/image/random")
         img = d.get("message", "")
@@ -855,7 +855,7 @@ def pet_pictures():
     return rows
 
 def asteroids():
-    seen, rows = load_ids(ROOT / "asteroids.jsonl")
+    seen, rows = load_ids(DATA / "asteroids.jsonl")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     url = f"https://api.nasa.gov/neo/rest/v1/feed?start_date={today}&end_date={today}&api_key=DEMO_KEY"
     try:
@@ -878,7 +878,7 @@ def asteroids():
     return rows
 
 def steam_games():
-    seen, rows = load_ids(ROOT / "steam_games.jsonl")
+    seen, rows = load_ids(DATA / "steam_games.jsonl")
     try:
         d = get("https://store.steampowered.com/api/featuredcategories/?cc=US&l=en")
     except Exception as ex:
@@ -904,7 +904,7 @@ def _cities5():
     return {"New York": (40.71, -74.01), "London": (51.51, -0.13), "Los Angeles": (34.05, -118.24), "Tokyo": (35.68, 139.69), "Paris": (48.85, 2.35)}
 
 def snow_soil():
-    seen, rows = load_ids(ROOT / "snow_soil.jsonl")
+    seen, rows = load_ids(DATA / "snow_soil.jsonl")
     for city, (lat, lon) in _cities5().items():
         try:
             d = get(f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&hourly=snow_depth,soil_temperature_0cm&forecast_days=1")
@@ -926,7 +926,7 @@ def snow_soil():
     return rows
 
 def sea_temp():
-    seen, rows = load_ids(ROOT / "sea_temp.jsonl")
+    seen, rows = load_ids(DATA / "sea_temp.jsonl")
     for city, (lat, lon) in MARINE_SPOTS.items():
         try:
             d = get(f"https://marine-api.open-meteo.com/v1/marine?latitude={lat}&longitude={lon}&hourly=sea_surface_temperature&forecast_days=1")
@@ -948,7 +948,7 @@ def sea_temp():
 
 def hist_weather():
     # shortcut: fixed 2-day window ending yesterday; grows 2 rows/city/run.
-    seen, rows = load_ids(ROOT / "hist_weather.jsonl")
+    seen, rows = load_ids(DATA / "hist_weather.jsonl")
     end = datetime.now(timezone.utc).date()
     start = end.fromordinal(end.toordinal() - 2)
     for city, (lat, lon) in _cities5().items():
@@ -970,7 +970,7 @@ def hist_weather():
     return rows
 
 def metar():
-    seen, rows = load_ids(ROOT / "metar.jsonl")
+    seen, rows = load_ids(DATA / "metar.jsonl")
     codes = "KJFK,KLAX,EGLL,RJTT,LFPG"
     try:
         data = get(f"https://aviationweather.gov/api/data/metar?ids={codes}&format=json")
@@ -991,7 +991,7 @@ def metar():
 TIDE_STATIONS = ["8779748", "9414290", "8454000"]  # Galveston, San Francisco, Providence
 
 def tides():
-    seen, rows = load_ids(ROOT / "tides.jsonl")
+    seen, rows = load_ids(DATA / "tides.jsonl")
     for st in TIDE_STATIONS:
         try:
             d = get(f"https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?date=today&station={st}&product=predictions&datum=MLLW&time_zone=gmt&units=english&format=json&interval=hilo")
@@ -1010,7 +1010,7 @@ def tides():
 SWPC = "https://services.swpc.noaa.gov"
 
 def aurora():
-    seen, rows = load_ids(ROOT / "aurora.jsonl")
+    seen, rows = load_ids(DATA / "aurora.jsonl")
     try:
         d = get(f"{SWPC}/json/ovation_aurora_latest.json")
     except Exception as ex:
@@ -1029,7 +1029,7 @@ def aurora():
     return rows
 
 def solar_wind():
-    seen, rows = load_ids(ROOT / "solar_wind.jsonl")
+    seen, rows = load_ids(DATA / "solar_wind.jsonl")
     try:
         data = get(f"{SWPC}/products/summary/solar-wind-speed.json")
     except Exception as ex:
@@ -1048,7 +1048,7 @@ def solar_wind():
     return rows
 
 def nasa_images():
-    seen, rows = load_ids(ROOT / "nasa_images.jsonl")
+    seen, rows = load_ids(DATA / "nasa_images.jsonl")
     q = urllib.parse.quote("moon mars")
     try:
         d = get(f"https://images-api.nasa.gov/search?q={q}&media_type=image&page_size=25")
@@ -1066,7 +1066,7 @@ def nasa_images():
     return rows
 
 def exoplanets():
-    seen, rows = load_ids(ROOT / "exoplanets.jsonl")
+    seen, rows = load_ids(DATA / "exoplanets.jsonl")
     q = urllib.parse.quote("select top 25 pl_name,pl_orbper,pl_eqt,pl_bmasse from ps where pl_eqt is not null order by pl_eqt desc")
     url = f"https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query={q}&format=json"
     try:
@@ -1088,7 +1088,7 @@ def exoplanets():
 
 def moon_phase():
     # Age from known new moon 2000-01-06 18:14 UTC; phase fraction = age/29.53059.
-    seen, rows = load_ids(ROOT / "moon_phase.jsonl")
+    seen, rows = load_ids(DATA / "moon_phase.jsonl")
     now = datetime.now(timezone.utc)
     known = datetime(2000, 1, 6, 18, 14, tzinfo=timezone.utc)
     age = ((now - known).total_seconds() / 86400) % 29.53059
@@ -1101,7 +1101,7 @@ def moon_phase():
     return rows
 
 def commodities():
-    seen, rows = load_ids(ROOT / "commodities.jsonl")
+    seen, rows = load_ids(DATA / "commodities.jsonl")
     for sym, name in [("GC=F", "Gold"), ("CL=F", "Oil WTI"), ("SI=F", "Silver"), ("HG=F", "Copper")]:
         try:
             d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1d&interval=1m")
@@ -1122,7 +1122,7 @@ def commodities():
     return rows
 
 def pokeapi():
-    seen, rows = load_ids(ROOT / "pokemon.jsonl")
+    seen, rows = load_ids(DATA / "pokemon.jsonl")
     try:
         d = get("https://pokeapi.co/api/v2/pokemon?limit=25")
     except Exception as ex:
@@ -1138,7 +1138,7 @@ def pokeapi():
     return rows
 
 def dog_breeds():
-    seen, rows = load_ids(ROOT / "dog_breeds.jsonl")
+    seen, rows = load_ids(DATA / "dog_breeds.jsonl")
     try:
         d = get("https://dog.ceo/api/breeds/list/all")
         msg = d.get("message") or {}
@@ -1154,7 +1154,7 @@ def dog_breeds():
     return rows
 
 def cat_tags():
-    seen, rows = load_ids(ROOT / "cat_tags.jsonl")
+    seen, rows = load_ids(DATA / "cat_tags.jsonl")
     try:
         data = get("https://cataas.com/api/tags")
     except Exception as ex:
@@ -1168,7 +1168,7 @@ def cat_tags():
     return rows
 
 def coffees():
-    seen, rows = load_ids(ROOT / "coffees.jsonl")
+    seen, rows = load_ids(DATA / "coffees.jsonl")
     try:
         data = get("https://api.sampleapis.com/coffee/hot")
     except Exception as ex:
@@ -1186,7 +1186,7 @@ def coffees():
     return rows
 
 def beers():
-    seen, rows = load_ids(ROOT / "beers.jsonl")
+    seen, rows = load_ids(DATA / "beers.jsonl")
     try:
         data = get("https://api.sampleapis.com/beers/ale")
     except Exception as ex:
@@ -1207,7 +1207,7 @@ def beers():
 # loc_books removed: loc.gov returned 403/timeout repeatedly (tested). Not faked.
 
 def aic_art():
-    seen, rows = load_ids(ROOT / "aic_art.jsonl")
+    seen, rows = load_ids(DATA / "aic_art.jsonl")
     try:
         d = get("https://api.artic.edu/api/v1/artworks?fields=id,title,artist_title,date_display&limit=25")
     except Exception as ex:
@@ -1225,7 +1225,7 @@ def aic_art():
 # openverse removed: anonymous access now 401 for page_size>2 (tested). Not faked.
 
 def deezer_chart():
-    seen, rows = load_ids(ROOT / "deezer_chart.jsonl")
+    seen, rows = load_ids(DATA / "deezer_chart.jsonl")
     try:
         d = get("https://api.deezer.com/chart/0/tracks")
     except Exception as ex:
@@ -1241,7 +1241,7 @@ def deezer_chart():
     return rows
 
 def lichess_puzzle():
-    seen, rows = load_ids(ROOT / "lichess_puzzle.jsonl")
+    seen, rows = load_ids(DATA / "lichess_puzzle.jsonl")
     try:
         d = get("https://lichess.org/api/puzzle/daily")
     except Exception as ex:
@@ -1259,7 +1259,7 @@ def lichess_puzzle():
     return rows
 
 def rickmorty():
-    seen, rows = load_ids(ROOT / "rickmorty_chars.jsonl")
+    seen, rows = load_ids(DATA / "rickmorty_chars.jsonl")
     try:
         d = get("https://rickandmortyapi.com/api/character/1,2,3,4,5")
     except Exception as ex:
@@ -1275,7 +1275,7 @@ def rickmorty():
     return rows
 
 def ghibli():
-    seen, rows = load_ids(ROOT / "ghibli_films.jsonl")
+    seen, rows = load_ids(DATA / "ghibli_films.jsonl")
     try:
         data = get("https://ghibliapi.vercel.app/films")
     except Exception as ex:
@@ -1291,7 +1291,7 @@ def ghibli():
     return rows
 
 def wiki_day():
-    seen, rows = load_ids(ROOT / "wiki_day.jsonl")
+    seen, rows = load_ids(DATA / "wiki_day.jsonl")
     today = datetime.now(timezone.utc)
     # featured article
     try:
@@ -1328,7 +1328,7 @@ def wiki_day():
 
 def sec_tickers():
     # SEC requires a declared UA with contact; generic UA gets 403. One call/run.
-    seen, rows = load_ids(ROOT / "sec_tickers.jsonl")
+    seen, rows = load_ids(DATA / "sec_tickers.jsonl")
     req = urllib.request.Request("https://www.sec.gov/files/company_tickers.json",
         headers={"User-Agent": "mrfentmen-data/1.0 admin@mrfentmen.example.com"})
     try:
@@ -1348,7 +1348,7 @@ def sec_tickers():
     return rows
 
 def uk_postcodes():
-    seen, rows = load_ids(ROOT / "uk_postcodes.jsonl")
+    seen, rows = load_ids(DATA / "uk_postcodes.jsonl")
     for _ in range(5):
         try:
             d = get("https://api.postcodes.io/random/postcodes")
@@ -1368,7 +1368,7 @@ def uk_postcodes():
     return rows
 
 def inat_obs():
-    seen, rows = load_ids(ROOT / "inat_obs.jsonl")
+    seen, rows = load_ids(DATA / "inat_obs.jsonl")
     try:
         d = get("https://api.inaturalist.org/v1/observations?photos=true&per_page=25&order=desc&order_by=created_at")
     except Exception as ex:
@@ -1385,7 +1385,7 @@ def inat_obs():
     return rows
 
 def gbif_species():
-    seen, rows = load_ids(ROOT / "gbif_species.jsonl")
+    seen, rows = load_ids(DATA / "gbif_species.jsonl")
     try:
         d = get("https://api.gbif.org/v1/species/search?q=eagle&limit=25")
     except Exception as ex:
@@ -1401,7 +1401,7 @@ def gbif_species():
     return rows
 
 def ol_authors():
-    seen, rows = load_ids(ROOT / "ol_authors.jsonl")
+    seen, rows = load_ids(DATA / "ol_authors.jsonl")
     try:
         d = get("https://openlibrary.org/search/authors.json?q=a&limit=25")
     except Exception as ex:
@@ -1419,7 +1419,7 @@ def ol_authors():
 
 def city_pop():
     # CountriesNow returns all cities in one big payload; take a rotating 25 by day-of-year.
-    seen, rows = load_ids(ROOT / "city_pop.jsonl")
+    seen, rows = load_ids(DATA / "city_pop.jsonl")
     try:
         d = get("https://countriesnow.space/api/v0.1/countries/population/cities")
     except Exception as ex:
