@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Public no-signup sources. Stdlib only, except YouTube captions (yt-dlp).
 Env caps: FETCH_LIMIT (default 50), YT_CAPTION_VIDEOS (default 3 per run)."""
-import hashlib, json, os, re, urllib.request, urllib.parse
+import hashlib, html, json, os, re, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -19,6 +19,19 @@ def get(url, binary=False):
     with urllib.request.urlopen(req, timeout=30) as r:
         data = r.read()
     return data if binary else json.loads(data)
+
+def get_html(url):
+    req = urllib.request.Request(url, headers={"User-Agent": "data-pipeline/1.0 (github-actions)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read().decode("utf-8", "ignore")
+
+def strip_html(t):
+    t = re.sub(r"<script.*?</script>|<style.*?</style>", "", t or "", flags=re.S | re.I)
+    t = re.sub(r"<br\s*/?>", "\n", t, flags=re.I)
+    t = re.sub(r"</p>", "\n", t, flags=re.I)
+    t = re.sub(r"<[^>]+>", " ", t)
+    t = html.unescape(t)
+    return "\n".join(l.strip() for l in re.sub(r"[ \t]+", " ", t).splitlines() if l.strip())
 
 def strip(t):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t or "")).strip()
@@ -430,6 +443,42 @@ def stocks():
                      "url": f"https://finance.yahoo.com/quote/{sym}"})
     return rows
 
+SCRIPT_SLUGS = ["10-things-i-hate-about-you", "star-wars-episode-iv-a-new-hope", "pulp-fiction", "forrest-gump", "titanic", "inception"]
+
+def movie_scripts():
+    # Springfield! Springfield! serves full script text in plain HTML, no login.
+    # IMSDb script pages are menus only; scripts.com has no script text. Title from <title>.
+    seen, rows = load_ids(ROOT / "movie_scripts.jsonl")
+    for slug in SCRIPT_SLUGS:
+        rid = f"springfield:{slug}"
+        if rid in seen:
+            continue
+        url = f"https://www.springfieldspringfield.co.uk/movie_script.php?movie={slug}"
+        try:
+            page = get_html(url)
+        except Exception as ex:
+            print(f"script {slug} failed: {ex}"); continue
+        m = re.search(r"<title>(.*?)</title>", page, re.S | re.I)
+        title = html.unescape(m.group(1)).split(" | ")[0].replace(" Movie Script", "").strip() if m else slug
+        text = strip_html(page)
+        # Body starts after the second "Movie Script" header (first is site menu).
+        marker = title + " Movie Script"
+        i = text.find(marker)
+        j = text.find(marker, i + 1) if i >= 0 else -1
+        if j >= 0:
+            text = text[j + len(marker):].strip()
+        # Drop the site footer if present.
+        for cut in (" Springfield! Springfield!", "Privacy Policy"):
+            j = text.find(cut)
+            if j > 1000:
+                text = text[:j].strip()
+        if len(text) < 500:
+            print(f"script {slug} too short, skipping"); continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "springfieldspringfield", "title": title,
+                     "text": text[:60000], "url": url})
+    return rows
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -457,11 +506,13 @@ def main():
     safe("sports_scores.jsonl", sports)
     safe("crypto_prices.jsonl", crypto)
     safe("stock_prices.jsonl", stocks)
+    safe("movie_scripts.jsonl", movie_scripts)
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
               "books.jsonl", "music.jsonl", "money_rates.jsonl", "space.jsonl",
               "youtube.jsonl", "youtube_captions.jsonl", "words.jsonl", "movies.jsonl",
-              "places.jsonl", "sports_scores.jsonl", "crypto_prices.jsonl", "stock_prices.jsonl"]:
+              "places.jsonl", "sports_scores.jsonl", "crypto_prices.jsonl", "stock_prices.jsonl",
+              "movie_scripts.jsonl"]:
         assert (ROOT / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

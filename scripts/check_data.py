@@ -31,6 +31,7 @@ SCHEMA = {
     "sports_scores.jsonl": ["id", "source", "title", "league", "score_text", "date"],
     "crypto_prices.jsonl": ["id", "source", "title", "coin", "price_usd", "currency", "time_utc"],
     "stock_prices.jsonl": ["id", "source", "title", "symbol", "price_usd", "currency", "timestamp"],
+    "movie_scripts.jsonl": ["id", "source", "title", "text", "url"],
 }
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
            "value", "rate", "latitude", "longitude", "timestamp", "price_usd"}
