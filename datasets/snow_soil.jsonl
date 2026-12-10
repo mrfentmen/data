@@ -23,3 +23,8 @@
 {"id": "Los Angeles:2026-12-10T22:00", "source": "open_meteo", "title": "Los Angeles snow/soil", "city": "Los Angeles", "snow_depth_m": 0.0, "soil_temp_c": 27.7, "time_utc": "2026-12-10T22:00", "url": "https://open-meteo.com/"}
 {"id": "Tokyo:2026-12-10T22:00", "source": "open_meteo", "title": "Tokyo snow/soil", "city": "Tokyo", "snow_depth_m": 0.0, "soil_temp_c": 7.8, "time_utc": "2026-12-10T22:00", "url": "https://open-meteo.com/"}
 {"id": "Paris:2026-12-10T22:00", "source": "open_meteo", "title": "Paris snow/soil", "city": "Paris", "snow_depth_m": 0.0, "soil_temp_c": 9.8, "time_utc": "2026-12-10T22:00", "url": "https://open-meteo.com/"}
+{"id": "New York:2026-12-10T23:00", "source": "open_meteo", "title": "New York snow/soil", "city": "New York", "snow_depth_m": 0.0, "soil_temp_c": 7.3, "time_utc": "2026-12-10T23:00", "url": "https://open-meteo.com/"}
+{"id": "London:2026-12-10T23:00", "source": "open_meteo", "title": "London snow/soil", "city": "London", "snow_depth_m": 0.0, "soil_temp_c": 10.9, "time_utc": "2026-12-10T23:00", "url": "https://open-meteo.com/"}
+{"id": "Los Angeles:2026-12-10T23:00", "source": "open_meteo", "title": "Los Angeles snow/soil", "city": "Los Angeles", "snow_depth_m": 0.0, "soil_temp_c": 25.3, "time_utc": "2026-12-10T23:00", "url": "https://open-meteo.com/"}
+{"id": "Tokyo:2026-12-10T23:00", "source": "open_meteo", "title": "Tokyo snow/soil", "city": "Tokyo", "snow_depth_m": 0.0, "soil_temp_c": 8.8, "time_utc": "2026-12-10T23:00", "url": "https://open-meteo.com/"}
+{"id": "Paris:2026-12-10T23:00", "source": "open_meteo", "title": "Paris snow/soil", "city": "Paris", "snow_depth_m": 0.0, "soil_temp_c": 9.3, "time_utc": "2026-12-10T23:00", "url": "https://open-meteo.com/"}
