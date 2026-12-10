@@ -7,6 +7,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "datasets"
 N_STORIES = 100
 N_COMMENT_STORIES = int(os.environ.get("HN_COMMENT_STORIES", "200"))
 MAX_NEW = int(os.environ.get("HN_MAX_COMMENTS", "3000"))
@@ -69,10 +70,11 @@ def main():
                 "author_hash": ahash(s.get("by", "")), "score": s.get("score", 0),
                 "created_utc": s.get("time", 0), "descendants": s.get("descendants", 0),
             })
-    write(ROOT / "hacker_news.jsonl", stories)
+    DATA.mkdir(parents=True, exist_ok=True)
+    write(DATA / "hacker_news.jsonl", stories)
     print(f"stories: {len(stories)}")
 
-    path = ROOT / "hacker_news_comments.jsonl"
+    path = DATA / "hacker_news_comments.jsonl"
     seen, rows = load(path)
     new = 0
     # BFS per story, parallel per level

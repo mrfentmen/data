@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Check every *.jsonl in repo root. Malformed = bad JSON line, dup id,
+"""Check every *.jsonl in datasets/. Malformed = bad JSON line, dup id,
 missing required field, wrong type, empty file. Exit 1 if any malformed.
 Writes DATA_QUALITY.md."""
 import json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "datasets"
 
 # file -> required fields (id + source always)
 SCHEMA = {
@@ -119,7 +120,7 @@ def check(path, required):
 def main(strict):
     lines, ok = ["# Data quality", "", "| File | Rows | Status |", "|---|---|---|"], True
     for name, req in SCHEMA.items():
-        p = ROOT / name
+        p = DATA / name
         if not p.exists():
             lines.append(f"| `{name}` | — | MISSING FILE |")
             ok = False

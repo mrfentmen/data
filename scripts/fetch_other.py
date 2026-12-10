@@ -7,6 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "datasets"
 LIMIT = int(os.environ.get("FETCH_LIMIT", "50"))
 FEEDS = {
     "hacker_news_rss": "https://news.ycombinator.com/rss",
@@ -37,7 +38,8 @@ def strip(t):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t or "")).strip()
 
 def write(name, rows):
-    p = ROOT / name
+    DATA.mkdir(parents=True, exist_ok=True)
+    p = DATA / name
     p.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
     print(f"{name}: {len(rows)}")
 

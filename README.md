@@ -1,82 +1,84 @@
 # data
 
-Real public data, fetched by GitHub Actions. No local run needed. No signup, no API key.
+Real public data, fetched every 5 minutes by a local agent on the owner's Mac, pushed to GitHub. GitHub Actions is backup only (its cron never fired). No signup, no API key.
 
 ## Data files
 
+All files live in the `datasets/` folder.
+
 | File | What | Source |
 |---|---|---|
-| `hacker_news.jsonl` | Top 100 HN stories, refreshed each run | [Hacker News Firebase API](https://github.com/HackerNews/API) |
-| `hacker_news_comments.jsonl` | HN comments, grows each run | Same |
-| `wikipedia.jsonl` | Random Wikipedia articles (intro text), refreshed each run | [Wikipedia API](https://www.mediawiki.org/wiki/API) |
-| `open_library.jsonl` | Trending books | [Open Library API](https://openlibrary.org/dev/docs/api) |
-| `internet_archive.jsonl` | Most-downloaded texts | [Internet Archive API](https://archive.org/services/search/beta/) |
-| `rss.jsonl` | HN, BBC, NASA feed items, grows each run | Public RSS feeds |
-| `arxiv.jsonl` | Latest AI papers, grows each run | [arXiv API](https://info.arxiv.org/help/api/index.html) |
-| `usgs_earthquakes.jsonl` | Earthquakes magnitude 2.5+, past day, grows each run | [USGS Earthquake API](https://earthquake.usgs.gov/data/comcat/) |
-| `open_meteo.jsonl` | Current weather for 5 cities, grows each run | [Open-Meteo API](https://open-meteo.com/en/docs) |
-| `world_stats.jsonl` | World Bank: population, GDP, life expectancy, CO2 for 10 countries | [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-v2) |
-| `books.jsonl` | Classic books by subject (fiction, sci-fi, history, ...) | [Open Library Subjects API](https://openlibrary.org/dev/docs/api/subjects) |
-| `music.jsonl` | Songs by artist (Beatles, Queen, Swift, ...) | [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTunesSearchAPI/) |
-| `money_rates.jsonl` | Daily USD exchange rates, one row per currency | [Frankfurter API](https://www.frankfurter.dev/) |
-| `space.jsonl` | Live ISS space station position, grows each run | [WhereTheISS.at](https://wheretheiss.at/w/developer) |
-| `youtube.jsonl` | Latest videos from NASA, TED, Veritasium, Numberphile, grows each run | YouTube channel RSS feeds |
-| `youtube_captions.jsonl` | English captions (transcripts) for up to 3 new videos per run | `yt-dlp` (captions only, no video download) |
-| `words.jsonl` | Dictionary words: meaning, pronunciation, example | [Dictionary API](https://dictionaryapi.dev/) |
-| `movies.jsonl` | Films/shows by title: genre, year, summary | [TVMaze API](https://api.tvmaze.com/) |
-| `movie_scripts.jsonl` | Real full movie scripts (dialogue text), 6 films | [Springfield! Springfield!](https://www.springfieldspringfield.co.uk/movie_scripts.php) |
-| `places.jsonl` | Famous places: name, type, lat/long | OpenStreetMap via Nominatim |
-| `sports_scores.jsonl` | NBA, NFL, Premier League scores/fixtures, grows each run | ESPN public scoreboard API |
-| `crypto_prices.jsonl` | BTC, ETH, SOL, ADA, DOGE prices (USD), grows each run | [CoinGecko simple price API](https://www.coingecko.com/api/documentation) |
-| `stock_prices.jsonl` | AAPL, MSFT, GOOGL, AMZN, TSLA, NVDA, META, JPM prices (USD) | Yahoo Finance chart API |
-| `podcasts.jsonl` | Podcast shows: name, host, genre | iTunes Search API |
-| `github_repos.jsonl` | Top GitHub repos by stars: description, language, forks | GitHub Search API (no key) |
-| `air_quality.jsonl` | PM2.5 + US AQI for 5 cities, grows each run | Open-Meteo Air Quality API |
-| `holidays.jsonl` | Public holidays US/GB/DE/FR/JP this year | [Nager.Date API](https://date.nager.at/) |
-| `recipes.jsonl` | Random meals: ingredients + steps, grows each run | [TheMealDB](https://www.themealdb.com/) |
-| `quotes.jsonl` | Famous quotes + authors | type.fit quotes |
-| `sun_times.jsonl` | Sunrise/sunset + day length for 5 cities, daily | sunrise-sunset.org |
-| `water_levels.jsonl` | US river gauge levels (feet), grows each run | USGS Water Services |
-| `space_launches.jsonl` | Upcoming rocket launches: rocket, pad, time | Launch Library 2 (TheSpaceDevs) |
-| `tv_episodes.jsonl` | TV episodes: season, number, airdate, summary | TVMaze API |
-| `cocktails.jsonl` | Random cocktails: ingredients + steps, grows each run | [TheCocktailDB](https://www.thecocktaildb.com/) |
-| `nobel_prizes.jsonl` | Nobel prizes by year/category: amount, date awarded | [Nobel Prize API](https://www.nobelprize.org/about/developer-zone-2/) |
-| `nobel_laureates.jsonl` | Nobel laureates: name, birth date | Nobel Prize API |
-| `marine_weather.jsonl` | Wave height off 3 coasts, grows each run | Open-Meteo Marine API |
-| `flood_levels.jsonl` | River discharge forecast 3 days, 3 places, grows each run | Open-Meteo Flood API |
-| `jobs.jsonl` | Latest jobs: title, company, location | Arbeitnow job board API |
-| `stock_news.jsonl` | News headlines for AAPL/TSLA/NVDA, grows each run | Google News RSS |
-| `pet_pictures.jsonl` | Random dog/cat picture links, grows each run | Dog CEO + CATAAS APIs |
-| `asteroids.jsonl` | Asteroids passing Earth today: speed, hazard flag | NASA NeoWs (`DEMO_KEY`) |
-| `steam_games.jsonl` | Steam top sellers + new releases: price, discount | Steam Store API |
-| `snow_soil.jsonl` | Snow depth + soil temp, 5 cities, grows each run | Open-Meteo API |
-| `sea_temp.jsonl` | Sea surface temp off 3 coasts, grows each run | Open-Meteo Marine API |
-| `hist_weather.jsonl` | Past weather (max/min temp, rain), 5 cities, grows each run | Open-Meteo Historical Forecast API |
-| `metar.jsonl` | Airport weather reports (METAR), 5 airports, grows each run | aviationweather.gov |
-| `tides.jsonl` | High/low tide times+heights, 3 US stations, daily | NOAA Tides & Currents |
-| `aurora.jsonl` | Aurora chance now: max/mean probability, grows each run | NOAA SWPC Ovation |
-| `solar_wind.jsonl` | Solar wind speed, grows each run | NOAA SWPC |
-| `nasa_images.jsonl` | NASA photos: title, date, description | NASA Image Library API |
-| `exoplanets.jsonl` | Hottest known exoplanets: period, temp, mass | NASA Exoplanet Archive TAP |
-| `moon_phase.jsonl` | Moon age + illumination today, daily | Computed locally |
-| `commodities.jsonl` | Gold, oil, silver, copper prices (USD), grows each run | Yahoo Finance chart API |
-| `pokemon.jsonl` | Pokemon list (first 25) | PokeAPI |
-| `dog_breeds.jsonl` | Dog breeds + sub-breeds (first 50) | Dog CEO API |
-| `cat_tags.jsonl` | Cat picture tags (first 30) | CATAAS API |
-| `coffees.jsonl` | Hot coffees: ingredients, description | SampleAPI |
-| `beers.jsonl` | Ales: brewery, style, price | SampleAPI |
-| `aic_art.jsonl` | Art Institute of Chicago artworks | artic.edu API |
-| `deezer_chart.jsonl` | Top tracks today: artist, duration | Deezer API |
-| `lichess_puzzle.jsonl` | Daily chess puzzle: rating, PGN — one row per day | Lichess API |
-| `rickmorty_chars.jsonl` | Rick and Morty main characters | Rick and Morty API |
-| `ghibli_films.jsonl` | Studio Ghibli films: year, director, score | GhibliAPI |
-| `wiki_day.jsonl` | Featured article + on-this-day events/births/deaths, daily | Wikimedia Feed API |
-| `sec_tickers.jsonl` | SEC registered companies: ticker, CIK (first 50) | SEC EDGAR (declared UA) |
-| `uk_postcodes.jsonl` | Random UK postcodes: region, district, lat/long, grows | postcodes.io |
-| `inat_obs.jsonl` | Latest wildlife observations with photos, grows each run | iNaturalist API |
-| `gbif_species.jsonl` | Species matching "eagle" | GBIF API |
-| `ol_authors.jsonl` | Open Library authors (search "a", first 25) | Open Library API |
-| `city_pop.jsonl` | City populations, 25 rotating per day, grows each run | CountriesNow API |
+| `datasets/hacker_news.jsonl` | Top 100 HN stories, refreshed each run | [Hacker News Firebase API](https://github.com/HackerNews/API) |
+| `datasets/hacker_news_comments.jsonl` | HN comments, grows each run | Same |
+| `datasets/wikipedia.jsonl` | Random Wikipedia articles (intro text), refreshed each run | [Wikipedia API](https://www.mediawiki.org/wiki/API) |
+| `datasets/open_library.jsonl` | Trending books | [Open Library API](https://openlibrary.org/dev/docs/api) |
+| `datasets/internet_archive.jsonl` | Most-downloaded texts | [Internet Archive API](https://archive.org/services/search/beta/) |
+| `datasets/rss.jsonl` | HN, BBC, NASA feed items, grows each run | Public RSS feeds |
+| `datasets/arxiv.jsonl` | Latest AI papers, grows each run | [arXiv API](https://info.arxiv.org/help/api/index.html) |
+| `datasets/usgs_earthquakes.jsonl` | Earthquakes magnitude 2.5+, past day, grows each run | [USGS Earthquake API](https://earthquake.usgs.gov/data/comcat/) |
+| `datasets/open_meteo.jsonl` | Current weather for 5 cities, grows each run | [Open-Meteo API](https://open-meteo.com/en/docs) |
+| `datasets/world_stats.jsonl` | World Bank: population, GDP, life expectancy, CO2 for 10 countries | [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-v2) |
+| `datasets/books.jsonl` | Classic books by subject (fiction, sci-fi, history, ...) | [Open Library Subjects API](https://openlibrary.org/dev/docs/api/subjects) |
+| `datasets/music.jsonl` | Songs by artist (Beatles, Queen, Swift, ...) | [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTunesSearchAPI/) |
+| `datasets/money_rates.jsonl` | Daily USD exchange rates, one row per currency | [Frankfurter API](https://www.frankfurter.dev/) |
+| `datasets/space.jsonl` | Live ISS space station position, grows each run | [WhereTheISS.at](https://wheretheiss.at/w/developer) |
+| `datasets/youtube.jsonl` | Latest videos from NASA, TED, Veritasium, Numberphile, grows each run | YouTube channel RSS feeds |
+| `datasets/youtube_captions.jsonl` | English captions (transcripts) for up to 3 new videos per run | `yt-dlp` (captions only, no video download) |
+| `datasets/words.jsonl` | Dictionary words: meaning, pronunciation, example | [Dictionary API](https://dictionaryapi.dev/) |
+| `datasets/movies.jsonl` | Films/shows by title: genre, year, summary | [TVMaze API](https://api.tvmaze.com/) |
+| `datasets/movie_scripts.jsonl` | Real full movie scripts (dialogue text), 6 films | [Springfield! Springfield!](https://www.springfieldspringfield.co.uk/movie_scripts.php) |
+| `datasets/places.jsonl` | Famous places: name, type, lat/long | OpenStreetMap via Nominatim |
+| `datasets/sports_scores.jsonl` | NBA, NFL, Premier League scores/fixtures, grows each run | ESPN public scoreboard API |
+| `datasets/crypto_prices.jsonl` | BTC, ETH, SOL, ADA, DOGE prices (USD), grows each run | [CoinGecko simple price API](https://www.coingecko.com/api/documentation) |
+| `datasets/stock_prices.jsonl` | AAPL, MSFT, GOOGL, AMZN, TSLA, NVDA, META, JPM prices (USD) | Yahoo Finance chart API |
+| `datasets/podcasts.jsonl` | Podcast shows: name, host, genre | iTunes Search API |
+| `datasets/github_repos.jsonl` | Top GitHub repos by stars: description, language, forks | GitHub Search API (no key) |
+| `datasets/air_quality.jsonl` | PM2.5 + US AQI for 5 cities, grows each run | Open-Meteo Air Quality API |
+| `datasets/holidays.jsonl` | Public holidays US/GB/DE/FR/JP this year | [Nager.Date API](https://date.nager.at/) |
+| `datasets/recipes.jsonl` | Random meals: ingredients + steps, grows each run | [TheMealDB](https://www.themealdb.com/) |
+| `datasets/quotes.jsonl` | Famous quotes + authors | type.fit quotes |
+| `datasets/sun_times.jsonl` | Sunrise/sunset + day length for 5 cities, daily | sunrise-sunset.org |
+| `datasets/water_levels.jsonl` | US river gauge levels (feet), grows each run | USGS Water Services |
+| `datasets/space_launches.jsonl` | Upcoming rocket launches: rocket, pad, time | Launch Library 2 (TheSpaceDevs) |
+| `datasets/tv_episodes.jsonl` | TV episodes: season, number, airdate, summary | TVMaze API |
+| `datasets/cocktails.jsonl` | Random cocktails: ingredients + steps, grows each run | [TheCocktailDB](https://www.thecocktaildb.com/) |
+| `datasets/nobel_prizes.jsonl` | Nobel prizes by year/category: amount, date awarded | [Nobel Prize API](https://www.nobelprize.org/about/developer-zone-2/) |
+| `datasets/nobel_laureates.jsonl` | Nobel laureates: name, birth date | Nobel Prize API |
+| `datasets/marine_weather.jsonl` | Wave height off 3 coasts, grows each run | Open-Meteo Marine API |
+| `datasets/flood_levels.jsonl` | River discharge forecast 3 days, 3 places, grows each run | Open-Meteo Flood API |
+| `datasets/jobs.jsonl` | Latest jobs: title, company, location | Arbeitnow job board API |
+| `datasets/stock_news.jsonl` | News headlines for AAPL/TSLA/NVDA, grows each run | Google News RSS |
+| `datasets/pet_pictures.jsonl` | Random dog/cat picture links, grows each run | Dog CEO + CATAAS APIs |
+| `datasets/asteroids.jsonl` | Asteroids passing Earth today: speed, hazard flag | NASA NeoWs (`DEMO_KEY`) |
+| `datasets/steam_games.jsonl` | Steam top sellers + new releases: price, discount | Steam Store API |
+| `datasets/snow_soil.jsonl` | Snow depth + soil temp, 5 cities, grows each run | Open-Meteo API |
+| `datasets/sea_temp.jsonl` | Sea surface temp off 3 coasts, grows each run | Open-Meteo Marine API |
+| `datasets/hist_weather.jsonl` | Past weather (max/min temp, rain), 5 cities, grows each run | Open-Meteo Historical Forecast API |
+| `datasets/metar.jsonl` | Airport weather reports (METAR), 5 airports, grows each run | aviationweather.gov |
+| `datasets/tides.jsonl` | High/low tide times+heights, 3 US stations, daily | NOAA Tides & Currents |
+| `datasets/aurora.jsonl` | Aurora chance now: max/mean probability, grows each run | NOAA SWPC Ovation |
+| `datasets/solar_wind.jsonl` | Solar wind speed, grows each run | NOAA SWPC |
+| `datasets/nasa_images.jsonl` | NASA photos: title, date, description | NASA Image Library API |
+| `datasets/exoplanets.jsonl` | Hottest known exoplanets: period, temp, mass | NASA Exoplanet Archive TAP |
+| `datasets/moon_phase.jsonl` | Moon age + illumination today, daily | Computed locally |
+| `datasets/commodities.jsonl` | Gold, oil, silver, copper prices (USD), grows each run | Yahoo Finance chart API |
+| `datasets/pokemon.jsonl` | Pokemon list (first 25) | PokeAPI |
+| `datasets/dog_breeds.jsonl` | Dog breeds + sub-breeds (first 50) | Dog CEO API |
+| `datasets/cat_tags.jsonl` | Cat picture tags (first 30) | CATAAS API |
+| `datasets/coffees.jsonl` | Hot coffees: ingredients, description | SampleAPI |
+| `datasets/beers.jsonl` | Ales: brewery, style, price | SampleAPI |
+| `datasets/aic_art.jsonl` | Art Institute of Chicago artworks | artic.edu API |
+| `datasets/deezer_chart.jsonl` | Top tracks today: artist, duration | Deezer API |
+| `datasets/lichess_puzzle.jsonl` | Daily chess puzzle: rating, PGN — one row per day | Lichess API |
+| `datasets/rickmorty_chars.jsonl` | Rick and Morty main characters | Rick and Morty API |
+| `datasets/ghibli_films.jsonl` | Studio Ghibli films: year, director, score | GhibliAPI |
+| `datasets/wiki_day.jsonl` | Featured article + on-this-day events/births/deaths, daily | Wikimedia Feed API |
+| `datasets/sec_tickers.jsonl` | SEC registered companies: ticker, CIK (first 50) | SEC EDGAR (declared UA) |
+| `datasets/uk_postcodes.jsonl` | Random UK postcodes: region, district, lat/long, grows | postcodes.io |
+| `datasets/inat_obs.jsonl` | Latest wildlife observations with photos, grows each run | iNaturalist API |
+| `datasets/gbif_species.jsonl` | Species matching "eagle" | GBIF API |
+| `datasets/ol_authors.jsonl` | Open Library authors (search "a", first 25) | Open Library API |
+| `datasets/city_pop.jsonl` | City populations, 25 rotating per day, grows each run | CountriesNow API |
 
 ## Data quality
 
