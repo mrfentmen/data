@@ -1,0 +1,50 @@
+{"id": "sec:AAPL", "source": "sec_edgar", "title": "Apple Inc.", "ticker": "AAPL", "cik": 320193, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=320193"}
+{"id": "sec:GOOGL", "source": "sec_edgar", "title": "Alphabet Inc.", "ticker": "GOOGL", "cik": 1652044, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1652044"}
+{"id": "sec:MSFT", "source": "sec_edgar", "title": "MICROSOFT CORP", "ticker": "MSFT", "cik": 789019, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=789019"}
+{"id": "sec:NVDA", "source": "sec_edgar", "title": "NVIDIA CORP", "ticker": "NVDA", "cik": 1045810, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1045810"}
+{"id": "sec:AMZN", "source": "sec_edgar", "title": "AMAZON COM INC", "ticker": "AMZN", "cik": 1018724, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1018724"}
+{"id": "sec:META", "source": "sec_edgar", "title": "Meta Platforms, Inc.", "ticker": "META", "cik": 1326801, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1326801"}
+{"id": "sec:AVGO", "source": "sec_edgar", "title": "Broadcom Inc.", "ticker": "AVGO", "cik": 1730168, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1730168"}
+{"id": "sec:TSLA", "source": "sec_edgar", "title": "Tesla, Inc.", "ticker": "TSLA", "cik": 1318605, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1318605"}
+{"id": "sec:LLY", "source": "sec_edgar", "title": "ELI LILLY & Co", "ticker": "LLY", "cik": 59478, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=59478"}
+{"id": "sec:BRK-B", "source": "sec_edgar", "title": "BERKSHIRE HATHAWAY INC", "ticker": "BRK-B", "cik": 1067983, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1067983"}
+{"id": "sec:WMT", "source": "sec_edgar", "title": "Walmart Inc.", "ticker": "WMT", "cik": 104169, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=104169"}
+{"id": "sec:SKHY", "source": "sec_edgar", "title": "SK hynix Inc.", "ticker": "SKHY", "cik": 2120882, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2120882"}
+{"id": "sec:JPM", "source": "sec_edgar", "title": "JPMORGAN CHASE & CO", "ticker": "JPM", "cik": 19617, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=19617"}
+{"id": "sec:V", "source": "sec_edgar", "title": "VISA INC.", "ticker": "V", "cik": 1403161, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1403161"}
+{"id": "sec:MU", "source": "sec_edgar", "title": "MICRON TECHNOLOGY INC", "ticker": "MU", "cik": 723125, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=723125"}
+{"id": "sec:AMD", "source": "sec_edgar", "title": "ADVANCED MICRO DEVICES INC", "ticker": "AMD", "cik": 2488, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2488"}
+{"id": "sec:XOM", "source": "sec_edgar", "title": "ExxonMobil Holdings Corp", "ticker": "XOM", "cik": 2115436, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2115436"}
+{"id": "sec:JNJ", "source": "sec_edgar", "title": "JOHNSON & JOHNSON", "ticker": "JNJ", "cik": 200406, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=200406"}
+{"id": "sec:MA", "source": "sec_edgar", "title": "Mastercard Inc", "ticker": "MA", "cik": 1141391, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1141391"}
+{"id": "sec:ASML", "source": "sec_edgar", "title": "ASML HOLDING NV", "ticker": "ASML", "cik": 937966, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=937966"}
+{"id": "sec:ABBV", "source": "sec_edgar", "title": "AbbVie Inc.", "ticker": "ABBV", "cik": 1551152, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1551152"}
+{"id": "sec:COST", "source": "sec_edgar", "title": "COSTCO WHOLESALE CORP /NEW", "ticker": "COST", "cik": 909832, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=909832"}
+{"id": "sec:CSCO", "source": "sec_edgar", "title": "CISCO SYSTEMS, INC.", "ticker": "CSCO", "cik": 858877, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=858877"}
+{"id": "sec:PLTR", "source": "sec_edgar", "title": "Palantir Technologies Inc.", "ticker": "PLTR", "cik": 1321655, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1321655"}
+{"id": "sec:KO", "source": "sec_edgar", "title": "COCA COLA CO", "ticker": "KO", "cik": 21344, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=21344"}
+{"id": "sec:CVX", "source": "sec_edgar", "title": "CHEVRON CORP", "ticker": "CVX", "cik": 93410, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=93410"}
+{"id": "sec:PG", "source": "sec_edgar", "title": "PROCTER & GAMBLE Co", "ticker": "PG", "cik": 80424, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=80424"}
+{"id": "sec:PANW", "source": "sec_edgar", "title": "Palo Alto Networks Inc", "ticker": "PANW", "cik": 1327567, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1327567"}
+{"id": "sec:HD", "source": "sec_edgar", "title": "HOME DEPOT, INC.", "ticker": "HD", "cik": 354950, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=354950"}
+{"id": "sec:MRK", "source": "sec_edgar", "title": "Merck & Co., Inc.", "ticker": "MRK", "cik": 310158, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=310158"}
+{"id": "sec:GE", "source": "sec_edgar", "title": "GENERAL ELECTRIC CO", "ticker": "GE", "cik": 40545, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=40545"}
+{"id": "sec:UNH", "source": "sec_edgar", "title": "UNITEDHEALTH GROUP INC", "ticker": "UNH", "cik": 731766, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=731766"}
+{"id": "sec:BAC", "source": "sec_edgar", "title": "BANK OF AMERICA CORP /DE/", "ticker": "BAC", "cik": 70858, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=70858"}
+{"id": "sec:NVS", "source": "sec_edgar", "title": "NOVARTIS AG", "ticker": "NVS", "cik": 1114448, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1114448"}
+{"id": "sec:PCCYF", "source": "sec_edgar", "title": "PETROCHINA CO LTD", "ticker": "PCCYF", "cik": 1108329, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1108329"}
+{"id": "sec:INTC", "source": "sec_edgar", "title": "INTEL CORP", "ticker": "INTC", "cik": 50863, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=50863"}
+{"id": "sec:PM", "source": "sec_edgar", "title": "Philip Morris International Inc.", "ticker": "PM", "cik": 1413329, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1413329"}
+{"id": "sec:AZN", "source": "sec_edgar", "title": "ASTRAZENECA PLC", "ticker": "AZN", "cik": 901832, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=901832"}
+{"id": "sec:ORCL", "source": "sec_edgar", "title": "ORACLE CORP", "ticker": "ORCL", "cik": 1341439, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1341439"}
+{"id": "sec:HSBC", "source": "sec_edgar", "title": "HSBC HOLDINGS PLC", "ticker": "HSBC", "cik": 1089113, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1089113"}
+{"id": "sec:SHEL", "source": "sec_edgar", "title": "Shell plc", "ticker": "SHEL", "cik": 1306965, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1306965"}
+{"id": "sec:RTX", "source": "sec_edgar", "title": "RTX Corp", "ticker": "RTX", "cik": 101829, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=101829"}
+{"id": "sec:TMO", "source": "sec_edgar", "title": "THERMO FISHER SCIENTIFIC INC.", "ticker": "TMO", "cik": 97745, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97745"}
+{"id": "sec:MS", "source": "sec_edgar", "title": "MORGAN STANLEY", "ticker": "MS", "cik": 895421, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=895421"}
+{"id": "sec:AMGN", "source": "sec_edgar", "title": "AMGEN INC", "ticker": "AMGN", "cik": 318154, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=318154"}
+{"id": "sec:RY", "source": "sec_edgar", "title": "ROYAL BANK OF CANADA", "ticker": "RY", "cik": 1000275, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1000275"}
+{"id": "sec:CAT", "source": "sec_edgar", "title": "CATERPILLAR INC", "ticker": "CAT", "cik": 18230, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=18230"}
+{"id": "sec:TM", "source": "sec_edgar", "title": "TOYOTA MOTOR CORP/", "ticker": "TM", "cik": 1094517, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1094517"}
+{"id": "sec:IBM", "source": "sec_edgar", "title": "INTERNATIONAL BUSINESS MACHINES CORP", "ticker": "IBM", "cik": 51143, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=51143"}
+{"id": "sec:CRWD", "source": "sec_edgar", "title": "CrowdStrike Holdings, Inc.", "ticker": "CRWD", "cik": 1535527, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1535527"}

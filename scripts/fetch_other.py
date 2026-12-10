@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Public no-signup sources. Stdlib only, except YouTube captions (yt-dlp).
 Env caps: FETCH_LIMIT (default 50), YT_CAPTION_VIDEOS (default 3 per run)."""
-import hashlib, html, json, os, re, urllib.request, urllib.parse
+import hashlib, html, json, math, os, re, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -896,6 +896,546 @@ def steam_games():
                          "url": f"https://store.steampowered.com/app/{gid}/"})
     return rows
 
+# NOTE batch 5 dead (tested, skipped not faked): APOD 503, extra sats 404, BGG 401, Met 410, GoogleBooks 429, OpenAQ 410, GovTrack 403, Xeno-canto v2 404/v3 401, NOAA stations 403, pollen null winter.
+
+def _cities5():
+    return {"New York": (40.71, -74.01), "London": (51.51, -0.13), "Los Angeles": (34.05, -118.24), "Tokyo": (35.68, 139.69), "Paris": (48.85, 2.35)}
+
+def snow_soil():
+    seen, rows = load_ids(ROOT / "snow_soil.jsonl")
+    for city, (lat, lon) in _cities5().items():
+        try:
+            d = get(f"https://api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&hourly=snow_depth,soil_temperature_0cm&forecast_days=1")
+        except Exception as ex:
+            print(f"snow {city} failed: {ex}"); continue
+        h = d.get("hourly") or {}
+        vals = [(t, s, st) for t, s, st in zip(h.get("time", []), h.get("snow_depth", []), h.get("soil_temperature_0cm", [])) if s is not None]
+        if not vals:
+            continue
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H")
+        t, s, st = next((v for v in vals if v[0] >= now), vals[-1])
+        rid = f"{city}:{t}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "open_meteo", "title": f"{city} snow/soil", "city": city,
+                     "snow_depth_m": float(s), "soil_temp_c": float(st) if st is not None else 0.0,
+                     "time_utc": t, "url": "https://open-meteo.com/"})
+    return rows
+
+def sea_temp():
+    seen, rows = load_ids(ROOT / "sea_temp.jsonl")
+    for city, (lat, lon) in MARINE_SPOTS.items():
+        try:
+            d = get(f"https://marine-api.open-meteo.com/v1/marine?latitude={lat}&longitude={lon}&hourly=sea_surface_temperature&forecast_days=1")
+        except Exception as ex:
+            print(f"sea {city} failed: {ex}"); continue
+        h = d.get("hourly") or {}
+        vals = [(t, v) for t, v in zip(h.get("time", []), h.get("sea_surface_temperature", [])) if v is not None]
+        if not vals:
+            continue
+        now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H")
+        t, v = next((x for x in vals if x[0] >= now), vals[-1])
+        rid = f"sst:{city}:{t}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "open_meteo_marine", "title": f"{city} sea temp", "city": city,
+                     "sea_temp_c": float(v), "time_utc": t, "url": "https://open-meteo.com/"})
+    return rows
+
+def hist_weather():
+    # shortcut: fixed 2-day window ending yesterday; grows 2 rows/city/run.
+    seen, rows = load_ids(ROOT / "hist_weather.jsonl")
+    end = datetime.now(timezone.utc).date()
+    start = end.fromordinal(end.toordinal() - 2)
+    for city, (lat, lon) in _cities5().items():
+        try:
+            d = get(f"https://historical-forecast-api.open-meteo.com/v1/forecast?latitude={lat}&longitude={lon}&start_date={start}&end_date={end}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum")
+        except Exception as ex:
+            print(f"hist {city} failed: {ex}"); continue
+        dy = d.get("daily") or {}
+        for t, mx, mn, pr in zip(dy.get("time", []), dy.get("temperature_2m_max", []), dy.get("temperature_2m_min", []), dy.get("precipitation_sum", [])):
+            if mx is None:
+                continue
+            rid = f"{city}:{t}"
+            if rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "open_meteo_hist", "title": f"{city} {t}", "city": city,
+                         "date": t, "temp_max_c": float(mx), "temp_min_c": float(mn) if mn is not None else 0.0,
+                         "precip_mm": float(pr) if pr is not None else 0.0, "url": "https://open-meteo.com/"})
+    return rows
+
+def metar():
+    seen, rows = load_ids(ROOT / "metar.jsonl")
+    codes = "KJFK,KLAX,EGLL,RJTT,LFPG"
+    try:
+        data = get(f"https://aviationweather.gov/api/data/metar?ids={codes}&format=json")
+    except Exception as ex:
+        print(f"metar failed: {ex}"); return rows
+    for r in data:
+        icao = r.get("icaoId", "")
+        rt = r.get("reportTime", "") or str(r.get("obsTime", ""))
+        rid = f"{icao}:{rt}"
+        if not icao or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "aviationweather", "title": f"{icao} weather", "icao": icao,
+                     "temp_c": float(r.get("temp") or 0), "wind_dir": int(r["wdir"]) if str(r.get("wdir", "")).isdigit() else 0, "wind_speed": int(r["wspd"]) if str(r.get("wspd", "")).isdigit() else 0,
+                     "pressure_hpa": float(r.get("altim") or 0), "time_utc": rt, "url": "https://aviationweather.gov/"})
+    return rows
+
+TIDE_STATIONS = ["8779748", "9414290", "8454000"]  # Galveston, San Francisco, Providence
+
+def tides():
+    seen, rows = load_ids(ROOT / "tides.jsonl")
+    for st in TIDE_STATIONS:
+        try:
+            d = get(f"https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?date=today&station={st}&product=predictions&datum=MLLW&time_zone=gmt&units=english&format=json&interval=hilo")
+        except Exception as ex:
+            print(f"tide {st} failed: {ex}"); continue
+        for p in d.get("predictions", []):
+            rid = f"tide:{st}:{p.get('t','')}:{p.get('type','')}"
+            if rid in seen or not p.get("t"):
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "noaa_tides", "title": f"Tide {st} {p.get('type','')}",
+                         "station": st, "height_ft": float(p.get("v") or 0), "kind": p.get("type", ""),
+                         "time_utc": p.get("t", ""), "url": "https://tidesandcurrents.noaa.gov/"})
+    return rows
+
+SWPC = "https://services.swpc.noaa.gov"
+
+def aurora():
+    seen, rows = load_ids(ROOT / "aurora.jsonl")
+    try:
+        d = get(f"{SWPC}/json/ovation_aurora_latest.json")
+    except Exception as ex:
+        print(f"aurora failed: {ex}"); return rows
+    obs = d.get("Observation Time", "")
+    coords = d.get("coordinates") or []
+    vals = [c[2] for c in coords if len(c) > 2 and c[2] is not None]
+    if not vals:
+        return rows
+    rid = f"aurora:{obs}"
+    if rid not in seen:
+        seen.add(rid)
+        rows.append({"id": rid, "source": "noaa_swpc", "title": "Aurora ovation now", "observed": obs,
+                     "max_probability": float(max(vals)), "mean_probability": float(sum(vals)) / len(vals),
+                     "url": "https://www.swpc.noaa.gov/"})
+    return rows
+
+def solar_wind():
+    seen, rows = load_ids(ROOT / "solar_wind.jsonl")
+    try:
+        data = get(f"{SWPC}/products/summary/solar-wind-speed.json")
+    except Exception as ex:
+        print(f"solar wind failed: {ex}"); return rows
+    for r in data[-5:]:
+        t = r.get("time_tag", "")
+        sp = r.get("proton_speed")
+        if not t or sp is None:
+            continue
+        rid = f"solarwind:{t}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "noaa_swpc", "title": "Solar wind speed", "speed_km_s": float(sp),
+                     "time_utc": t, "url": "https://www.swpc.noaa.gov/"})
+    return rows
+
+def nasa_images():
+    seen, rows = load_ids(ROOT / "nasa_images.jsonl")
+    q = urllib.parse.quote("moon mars")
+    try:
+        d = get(f"https://images-api.nasa.gov/search?q={q}&media_type=image&page_size=25")
+    except Exception as ex:
+        print(f"nasa images failed: {ex}"); return rows
+    for it in (d.get("collection") or {}).get("items", []):
+        data = (it.get("data") or [{}])[0]
+        nid, title = data.get("nasa_id", ""), (data.get("title") or "").strip()
+        rid = f"nasaimg:{nid}"
+        if not nid or not title or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "nasa_images", "title": title[:300], "date": data.get("date_created", "")[:10],
+                     "description": strip(data.get("description", ""))[:500], "url": it.get("href", "")})
+    return rows
+
+def exoplanets():
+    seen, rows = load_ids(ROOT / "exoplanets.jsonl")
+    q = urllib.parse.quote("select top 25 pl_name,pl_orbper,pl_eqt,pl_bmasse from ps where pl_eqt is not null order by pl_eqt desc")
+    url = f"https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query={q}&format=json"
+    try:
+        data = get(url)
+    except Exception as ex:
+        print(f"exoplanets failed: {ex}"); return rows
+    for r in data:
+        name = (r.get("pl_name") or "").strip()
+        if not name:
+            continue
+        rid = f"exo:{name}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "nasa_exoplanet_archive", "title": name,
+                     "orbital_period_days": float(r.get("pl_orbper") or 0), "temp_k": float(r.get("pl_eqt") or 0),
+                     "mass_earth": float(r.get("pl_bmasse") or 0), "url": "https://exoplanetarchive.ipac.caltech.edu/"})
+    return rows
+
+def moon_phase():
+    # Age from known new moon 2000-01-06 18:14 UTC; phase fraction = age/29.53059.
+    seen, rows = load_ids(ROOT / "moon_phase.jsonl")
+    now = datetime.now(timezone.utc)
+    known = datetime(2000, 1, 6, 18, 14, tzinfo=timezone.utc)
+    age = ((now - known).total_seconds() / 86400) % 29.53059
+    rid = f"moon:{now.strftime('%Y-%m-%d')}"
+    if rid not in seen:
+        seen.add(rid)
+        rows.append({"id": rid, "source": "computed", "title": "Moon phase today",
+                     "age_days": round(age, 2), "illumination": round((1 - math.cos(2 * math.pi * age / 29.53059)) / 2, 3),
+                     "date": now.strftime("%Y-%m-%d"), "url": "https://en.wikipedia.org/wiki/Lunar_phase"})
+    return rows
+
+def commodities():
+    seen, rows = load_ids(ROOT / "commodities.jsonl")
+    for sym, name in [("GC=F", "Gold"), ("CL=F", "Oil WTI"), ("SI=F", "Silver"), ("HG=F", "Copper")]:
+        try:
+            d = get(f"https://query1.finance.yahoo.com/v8/finance/chart/{urllib.parse.quote(sym)}?range=1d&interval=1m")
+        except Exception as ex:
+            print(f"commodity {sym} failed: {ex}"); continue
+        meta = (d.get("chart", {}).get("result") or [{}])[0].get("meta") or {}
+        price = meta.get("regularMarketPrice")
+        ts = meta.get("regularMarketTime") or 0
+        if price is None:
+            continue
+        rid = f"{sym}:{ts}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "yahoo_finance", "title": f"{name} ${price}", "symbol": sym,
+                     "price_usd": float(price), "currency": meta.get("currency", "USD"), "timestamp": int(ts) or 0,
+                     "url": f"https://finance.yahoo.com/quote/{urllib.parse.quote(sym)}"})
+    return rows
+
+def pokeapi():
+    seen, rows = load_ids(ROOT / "pokemon.jsonl")
+    try:
+        d = get("https://pokeapi.co/api/v2/pokemon?limit=25")
+    except Exception as ex:
+        print(f"pokemon failed: {ex}"); return rows
+    for r in d.get("results", []):
+        num = (r.get("url") or "").rstrip("/").split("/")[-1]
+        rid = f"pokemon:{num}"
+        if not num or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "pokeapi", "title": r.get("name", "").title(),
+                     "number": int(num), "url": r.get("url", "")})
+    return rows
+
+def dog_breeds():
+    seen, rows = load_ids(ROOT / "dog_breeds.jsonl")
+    try:
+        d = get("https://dog.ceo/api/breeds/list/all")
+        msg = d.get("message") or {}
+    except Exception as ex:
+        print(f"dog breeds failed: {ex}"); return rows
+    for breed, subs in list(msg.items())[:50]:
+        rid = f"breed:{breed}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "dogceo", "title": breed.title(), "breed": breed,
+                     "sub_breeds": ", ".join(subs or []), "url": f"https://dog.ceo/dog-api/"})
+    return rows
+
+def cat_tags():
+    seen, rows = load_ids(ROOT / "cat_tags.jsonl")
+    try:
+        data = get("https://cataas.com/api/tags")
+    except Exception as ex:
+        print(f"cat tags failed: {ex}"); return rows
+    for t in [x for x in data if str(x).strip() and len(str(x)) < 60][:30]:
+        rid = f"cattag:{t}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "cataas", "title": str(t), "tag": str(t), "url": "https://cataas.com/"})
+    return rows
+
+def coffees():
+    seen, rows = load_ids(ROOT / "coffees.jsonl")
+    try:
+        data = get("https://api.sampleapis.com/coffee/hot")
+    except Exception as ex:
+        print(f"coffee failed: {ex}"); return rows
+    for c in data[:25]:
+        title = (c.get("title") or "").strip()
+        if not title:
+            continue
+        rid = f"coffee:{hashlib.sha256(title.encode()).hexdigest()[:10]}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "sampleapis", "title": title, "description": strip(c.get("description", ""))[:500],
+                     "ingredients": ", ".join(c.get("ingredients") or []), "url": "https://sampleapis.com/coffee/hot"})
+    return rows
+
+def beers():
+    seen, rows = load_ids(ROOT / "beers.jsonl")
+    try:
+        data = get("https://api.sampleapis.com/beers/ale")
+    except Exception as ex:
+        print(f"beer failed: {ex}"); return rows
+    for c in data[:25]:
+        name = (c.get("name") or "").strip()
+        if not name:
+            continue
+        rid = f"beer:{hashlib.sha256(name.encode()).hexdigest()[:10]}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "sampleapis", "title": name, "brewery": c.get("brewery") or "",
+                     "style": (c.get("style") or {}).get("name", "") if isinstance(c.get("style"), dict) else str(c.get("style") or ""),
+                     "price": str(c.get("price") or ""), "url": "https://sampleapis.com/beers/ale"})
+    return rows
+
+# loc_books removed: loc.gov returned 403/timeout repeatedly (tested). Not faked.
+
+def aic_art():
+    seen, rows = load_ids(ROOT / "aic_art.jsonl")
+    try:
+        d = get("https://api.artic.edu/api/v1/artworks?fields=id,title,artist_title,date_display&limit=25")
+    except Exception as ex:
+        print(f"aic failed: {ex}"); return rows
+    for r in d.get("data", []):
+        rid = f"aic:{r.get('id')}"
+        if rid in seen or not r.get("id"):
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "artic", "title": (r.get("title") or "Untitled")[:300],
+                     "artist": r.get("artist_title") or "", "date_display": r.get("date_display") or "",
+                     "url": f"https://www.artic.edu/artworks/{r.get('id')}"})
+    return rows
+
+# openverse removed: anonymous access now 401 for page_size>2 (tested). Not faked.
+
+def deezer_chart():
+    seen, rows = load_ids(ROOT / "deezer_chart.jsonl")
+    try:
+        d = get("https://api.deezer.com/chart/0/tracks")
+    except Exception as ex:
+        print(f"deezer failed: {ex}"); return rows
+    for r in (d.get("data") or [])[:25]:
+        rid = f"deezer:{r.get('id')}"
+        if rid in seen or not r.get("id"):
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "deezer", "title": r.get("title", ""),
+                     "artist": (r.get("artist") or {}).get("name", ""), "duration_s": int(r.get("duration") or 0),
+                     "url": r.get("link", "")})
+    return rows
+
+def lichess_puzzle():
+    seen, rows = load_ids(ROOT / "lichess_puzzle.jsonl")
+    try:
+        d = get("https://lichess.org/api/puzzle/daily")
+    except Exception as ex:
+        print(f"lichess failed: {ex}"); return rows
+    puzzle = d.get("puzzle") or {}
+    game = d.get("game") or {}
+    pid = puzzle.get("id", "")
+    if pid:
+        rid = f"lichespuzzle:{pid}"
+        if rid not in seen:
+            seen.add(rid)
+            rows.append({"id": rid, "source": "lichess", "title": "Daily chess puzzle", "puzzle_id": pid,
+                         "rating": int(puzzle.get("rating") or 0), "moves": len(puzzle.get("moves") or []),
+                         "pgn": (game.get("pgn") or "")[:1000], "url": f"https://lichess.org/puzzle/{pid}"})
+    return rows
+
+def rickmorty():
+    seen, rows = load_ids(ROOT / "rickmorty_chars.jsonl")
+    try:
+        d = get("https://rickandmortyapi.com/api/character/1,2,3,4,5")
+    except Exception as ex:
+        print(f"rickmorty failed: {ex}"); return rows
+    for r in d:
+        rid = f"rm:{r.get('id')}"
+        if rid in seen or not r.get("id"):
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "rickmortyapi", "title": r.get("name", ""),
+                     "status": r.get("status", ""), "species": r.get("species", ""),
+                     "gender": r.get("gender", ""), "image": r.get("image", ""), "url": r.get("url", "")})
+    return rows
+
+def ghibli():
+    seen, rows = load_ids(ROOT / "ghibli_films.jsonl")
+    try:
+        data = get("https://ghibliapi.vercel.app/films")
+    except Exception as ex:
+        print(f"ghibli failed: {ex}"); return rows
+    for f in data[:25]:
+        rid = f"ghibli:{f.get('id')}"
+        if rid in seen or not f.get("id"):
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "ghibliapi", "title": f.get("title", ""),
+                     "release_year": str(f.get("release_date") or ""), "director": f.get("director", ""),
+                     "score_text": str(f.get("rt_score") or ""), "url": f.get("url", "")})
+    return rows
+
+def wiki_day():
+    seen, rows = load_ids(ROOT / "wiki_day.jsonl")
+    today = datetime.now(timezone.utc)
+    # featured article
+    try:
+        d = get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/featured/{today.strftime('%Y/%m/%d')}")
+        tfa = d.get("tfa") or {}
+        title = strip(tfa.get("displaytitle", "")) or tfa.get("title", "").replace("_", " ")
+        if title:
+            rid = f"featured:{today.strftime('%Y-%m-%d')}"
+            if rid not in seen:
+                seen.add(rid)
+                rows.append({"id": rid, "source": "wikimedia_feed", "title": title, "kind": "featured",
+                             "date": today.strftime("%Y-%m-%d"), "url": "https://en.wikipedia.org/wiki/" + tfa.get("title", "")})
+    except Exception as ex:
+        print(f"wiki featured failed: {ex}")
+    # on this day: selected events + births
+    try:
+        d = get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/all/{today.strftime('%m/%d')}")
+    except Exception as ex:
+        print(f"onthisday failed: {ex}"); d = {}
+    for kind in ("selected", "births", "deaths"):
+        for e in (d.get(kind) or [])[:8]:
+            text = strip(e.get("text", ""))[:500]
+            year = str(e.get("year", ""))
+            if not text:
+                continue
+            rid = f"otd:{kind}:{today.strftime('%m-%d')}:{hashlib.sha256(text.encode()).hexdigest()[:8]}"
+            if rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "wikimedia_feed", "title": f"{year} {kind}".strip(), "kind": kind,
+                         "year": year, "text": text, "date": today.strftime("%Y-%m-%d"),
+                         "url": "https://en.wikipedia.org/wiki/" + today.strftime("%B_%d")})
+    return rows
+
+def sec_tickers():
+    # SEC requires a declared UA with contact; generic UA gets 403. One call/run.
+    seen, rows = load_ids(ROOT / "sec_tickers.jsonl")
+    req = urllib.request.Request("https://www.sec.gov/files/company_tickers.json",
+        headers={"User-Agent": "mrfentmen-data/1.0 admin@mrfentmen.example.com"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            d = json.loads(r.read())
+    except Exception as ex:
+        print(f"sec tickers failed: {ex}"); return rows
+    for v in list(d.values())[:50]:
+        cik, ticker = v.get("cik_str"), v.get("ticker") or ""
+        rid = f"sec:{ticker}"
+        if not ticker or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "sec_edgar", "title": v.get("title") or ticker, "ticker": ticker,
+                     "cik": int(cik or 0), "url": f"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK={cik}"})
+    rows = rows[:200]
+    return rows
+
+def uk_postcodes():
+    seen, rows = load_ids(ROOT / "uk_postcodes.jsonl")
+    for _ in range(5):
+        try:
+            d = get("https://api.postcodes.io/random/postcodes")
+        except Exception as ex:
+            print(f"postcode failed: {ex}"); continue
+        r = d.get("result") or {}
+        pc = r.get("postcode", "")
+        rid = f"ukpc:{pc}"
+        if not pc or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "postcodes_io", "title": pc, "postcode": pc,
+                     "country": r.get("country") or "", "region": r.get("region") or "",
+                     "admin_district": r.get("admin_district") or "",
+                     "latitude": float(r.get("latitude") or 0), "longitude": float(r.get("longitude") or 0),
+                     "url": "https://postcodes.io/"})
+    return rows
+
+def inat_obs():
+    seen, rows = load_ids(ROOT / "inat_obs.jsonl")
+    try:
+        d = get("https://api.inaturalist.org/v1/observations?photos=true&per_page=25&order=desc&order_by=created_at")
+    except Exception as ex:
+        print(f"inat failed: {ex}"); return rows
+    for r in d.get("results", []):
+        oid = r.get("id")
+        rid = f"inat:{oid}"
+        if rid in seen or not oid:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "inaturalist", "title": (r.get("taxon") or {}).get("name") or "Nature observation",
+                     "observed_on": str(r.get("observed_on") or ""), "place": r.get("place_guess") or "",
+                     "url": r.get("uri", "")})
+    return rows
+
+def gbif_species():
+    seen, rows = load_ids(ROOT / "gbif_species.jsonl")
+    try:
+        d = get("https://api.gbif.org/v1/species/search?q=eagle&limit=25")
+    except Exception as ex:
+        print(f"gbif failed: {ex}"); return rows
+    for r in d.get("results", [])[:25]:
+        rid = f"gbif:{r.get('key')}"
+        if rid in seen or not r.get("key"):
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "gbif", "title": r.get("scientificName") or r.get("canonicalName") or "",
+                     "kingdom": r.get("kingdom") or "", "class": r.get("class") or "",
+                     "url": f"https://www.gbif.org/species/{r.get('key')}"})
+    return rows
+
+def ol_authors():
+    seen, rows = load_ids(ROOT / "ol_authors.jsonl")
+    try:
+        d = get("https://openlibrary.org/search/authors.json?q=a&limit=25")
+    except Exception as ex:
+        print(f"ol authors failed: {ex}"); return rows
+    for r in d.get("docs", [])[:25]:
+        key = r.get("key", "")
+        rid = f"olauthor:{key}"
+        if not key or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "ol_authors", "title": r.get("name", ""),
+                     "birth_year": r.get("birth_date") or "", "top_work": (r.get("top_work") or "")[:200],
+                     "url": f"https://openlibrary.org/authors/{key}"})
+    return rows
+
+def city_pop():
+    # CountriesNow returns all cities in one big payload; take a rotating 25 by day-of-year.
+    seen, rows = load_ids(ROOT / "city_pop.jsonl")
+    try:
+        d = get("https://countriesnow.space/api/v0.1/countries/population/cities")
+    except Exception as ex:
+        print(f"city pop failed: {ex}"); return rows
+    doy = datetime.now(timezone.utc).timetuple().tm_yday
+    data = d.get("data") or []
+    for c in data[doy * 25 % max(1, len(data)): doy * 25 % max(1, len(data)) + 25]:
+        rid = f"citypop:{c.get('city')}:{c.get('country')}"
+        if rid in seen or not c.get("city"):
+            continue
+        seen.add(rid)
+        counts = c.get("populationCounts") or [{}]
+        rows.append({"id": rid, "source": "countriesnow", "title": c.get("city", ""), "city": c.get("city", ""),
+                     "country": c.get("country", ""), "latest_year": str(counts[-1].get("year") or ""),
+                     "population": float(counts[-1].get("value") or 0),
+                     "url": "https://countriesnow.space/"})
+    return rows
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -944,6 +1484,34 @@ def main():
     safe("pet_pictures.jsonl", pet_pictures)
     safe("asteroids.jsonl", asteroids)
     safe("steam_games.jsonl", steam_games)
+    safe("snow_soil.jsonl", snow_soil)
+    safe("sea_temp.jsonl", sea_temp)
+    safe("hist_weather.jsonl", hist_weather)
+    safe("metar.jsonl", metar)
+    safe("tides.jsonl", tides)
+    safe("aurora.jsonl", aurora)
+    safe("solar_wind.jsonl", solar_wind)
+    safe("nasa_images.jsonl", nasa_images)
+    safe("exoplanets.jsonl", exoplanets)
+    safe("moon_phase.jsonl", moon_phase)
+    safe("commodities.jsonl", commodities)
+    safe("pokemon.jsonl", pokeapi)
+    safe("dog_breeds.jsonl", dog_breeds)
+    safe("cat_tags.jsonl", cat_tags)
+    safe("coffees.jsonl", coffees)
+    safe("beers.jsonl", beers)
+    safe("aic_art.jsonl", aic_art)
+    safe("deezer_chart.jsonl", deezer_chart)
+    safe("lichess_puzzle.jsonl", lichess_puzzle)
+    safe("rickmorty_chars.jsonl", rickmorty)
+    safe("ghibli_films.jsonl", ghibli)
+    safe("wiki_day.jsonl", wiki_day)
+    safe("sec_tickers.jsonl", sec_tickers)
+    safe("uk_postcodes.jsonl", uk_postcodes)
+    safe("inat_obs.jsonl", inat_obs)
+    safe("gbif_species.jsonl", gbif_species)
+    safe("ol_authors.jsonl", ol_authors)
+    safe("city_pop.jsonl", city_pop)
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
               "books.jsonl", "music.jsonl", "money_rates.jsonl", "space.jsonl",
@@ -954,7 +1522,14 @@ def main():
               "water_levels.jsonl", "space_launches.jsonl", "tv_episodes.jsonl",
               "cocktails.jsonl", "nobel_prizes.jsonl", "nobel_laureates.jsonl", "marine_weather.jsonl",
               "flood_levels.jsonl", "jobs.jsonl", "stock_news.jsonl", "pet_pictures.jsonl",
-              "asteroids.jsonl", "steam_games.jsonl"]:
+              "asteroids.jsonl", "steam_games.jsonl",
+              "snow_soil.jsonl", "sea_temp.jsonl", "hist_weather.jsonl", "metar.jsonl", "tides.jsonl",
+              "aurora.jsonl", "solar_wind.jsonl", "nasa_images.jsonl", "exoplanets.jsonl", "moon_phase.jsonl",
+              "commodities.jsonl", "pokemon.jsonl", "dog_breeds.jsonl", "cat_tags.jsonl", "coffees.jsonl",
+              "beers.jsonl", "aic_art.jsonl", "deezer_chart.jsonl",
+              "lichess_puzzle.jsonl", "rickmorty_chars.jsonl", "ghibli_films.jsonl", "wiki_day.jsonl",
+              "sec_tickers.jsonl", "uk_postcodes.jsonl", "inat_obs.jsonl", "gbif_species.jsonl",
+              "ol_authors.jsonl", "city_pop.jsonl"]:
         assert (ROOT / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

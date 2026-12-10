@@ -49,6 +49,34 @@ Real public data, fetched by GitHub Actions. No local run needed. No signup, no 
 | `pet_pictures.jsonl` | Random dog/cat picture links, grows each run | Dog CEO + CATAAS APIs |
 | `asteroids.jsonl` | Asteroids passing Earth today: speed, hazard flag | NASA NeoWs (`DEMO_KEY`) |
 | `steam_games.jsonl` | Steam top sellers + new releases: price, discount | Steam Store API |
+| `snow_soil.jsonl` | Snow depth + soil temp, 5 cities, grows each run | Open-Meteo API |
+| `sea_temp.jsonl` | Sea surface temp off 3 coasts, grows each run | Open-Meteo Marine API |
+| `hist_weather.jsonl` | Past weather (max/min temp, rain), 5 cities, grows each run | Open-Meteo Historical Forecast API |
+| `metar.jsonl` | Airport weather reports (METAR), 5 airports, grows each run | aviationweather.gov |
+| `tides.jsonl` | High/low tide times+heights, 3 US stations, daily | NOAA Tides & Currents |
+| `aurora.jsonl` | Aurora chance now: max/mean probability, grows each run | NOAA SWPC Ovation |
+| `solar_wind.jsonl` | Solar wind speed, grows each run | NOAA SWPC |
+| `nasa_images.jsonl` | NASA photos: title, date, description | NASA Image Library API |
+| `exoplanets.jsonl` | Hottest known exoplanets: period, temp, mass | NASA Exoplanet Archive TAP |
+| `moon_phase.jsonl` | Moon age + illumination today, daily | Computed locally |
+| `commodities.jsonl` | Gold, oil, silver, copper prices (USD), grows each run | Yahoo Finance chart API |
+| `pokemon.jsonl` | Pokemon list (first 25) | PokeAPI |
+| `dog_breeds.jsonl` | Dog breeds + sub-breeds (first 50) | Dog CEO API |
+| `cat_tags.jsonl` | Cat picture tags (first 30) | CATAAS API |
+| `coffees.jsonl` | Hot coffees: ingredients, description | SampleAPI |
+| `beers.jsonl` | Ales: brewery, style, price | SampleAPI |
+| `aic_art.jsonl` | Art Institute of Chicago artworks | artic.edu API |
+| `deezer_chart.jsonl` | Top tracks today: artist, duration | Deezer API |
+| `lichess_puzzle.jsonl` | Daily chess puzzle: rating, PGN — one row per day | Lichess API |
+| `rickmorty_chars.jsonl` | Rick and Morty main characters | Rick and Morty API |
+| `ghibli_films.jsonl` | Studio Ghibli films: year, director, score | GhibliAPI |
+| `wiki_day.jsonl` | Featured article + on-this-day events/births/deaths, daily | Wikimedia Feed API |
+| `sec_tickers.jsonl` | SEC registered companies: ticker, CIK (first 50) | SEC EDGAR (declared UA) |
+| `uk_postcodes.jsonl` | Random UK postcodes: region, district, lat/long, grows | postcodes.io |
+| `inat_obs.jsonl` | Latest wildlife observations with photos, grows each run | iNaturalist API |
+| `gbif_species.jsonl` | Species matching "eagle" | GBIF API |
+| `ol_authors.jsonl` | Open Library authors (search "a", first 25) | Open Library API |
+| `city_pop.jsonl` | City populations, 25 rotating per day, grows each run | CountriesNow API |
 
 ## Data quality
 
