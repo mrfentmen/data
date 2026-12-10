@@ -1532,7 +1532,7 @@ def main():
               "lichess_puzzle.jsonl", "rickmorty_chars.jsonl", "ghibli_films.jsonl", "wiki_day.jsonl",
               "sec_tickers.jsonl", "uk_postcodes.jsonl", "inat_obs.jsonl", "gbif_species.jsonl",
               "ol_authors.jsonl", "city_pop.jsonl"]:
-        assert (ROOT / f).stat().st_size > 0, f"empty: {f}"
+        assert (DATA / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":
     main()
