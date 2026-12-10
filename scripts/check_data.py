@@ -18,8 +18,16 @@ SCHEMA = {
     "arxiv.jsonl": ["id", "source", "title", "url", "published"],
     "usgs_earthquakes.jsonl": ["id", "source", "title", "url", "magnitude", "place", "time_utc"],
     "open_meteo.jsonl": ["id", "source", "title", "temperature_c", "weather_code", "time_utc"],
+    "world_stats.jsonl": ["id", "source", "title", "country", "indicator", "year", "value"],
+    "books.jsonl": ["id", "source", "title", "authors", "url"],
+    "music.jsonl": ["id", "source", "title", "artist", "url"],
+    "money_rates.jsonl": ["id", "source", "title", "base", "currency", "rate", "date"],
+    "space.jsonl": ["id", "source", "title", "latitude", "longitude", "timestamp"],
+    "youtube.jsonl": ["id", "source", "title", "channel", "published", "url"],
+    "youtube_captions.jsonl": ["id", "source", "title", "language", "text", "url"],
 }
-NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code"}
+NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
+           "value", "rate", "latitude", "longitude", "timestamp"}
 
 def check(path, required):
     errors, rows, ids = [], 0, set()

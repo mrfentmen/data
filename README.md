@@ -15,6 +15,13 @@ Real public data, fetched by GitHub Actions. No local run needed. No signup, no 
 | `arxiv.jsonl` | Latest AI papers, grows each run | [arXiv API](https://info.arxiv.org/help/api/index.html) |
 | `usgs_earthquakes.jsonl` | Earthquakes magnitude 2.5+, past day, grows each run | [USGS Earthquake API](https://earthquake.usgs.gov/data/comcat/) |
 | `open_meteo.jsonl` | Current weather for 5 cities, grows each run | [Open-Meteo API](https://open-meteo.com/en/docs) |
+| `world_stats.jsonl` | World Bank: population, GDP, life expectancy, CO2 for 10 countries | [World Bank API](https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-v2) |
+| `books.jsonl` | Classic books by subject (fiction, sci-fi, history, ...) | [Open Library Subjects API](https://openlibrary.org/dev/docs/api/subjects) |
+| `music.jsonl` | Songs by artist (Beatles, Queen, Swift, ...) | [iTunes Search API](https://developer.apple.com/library/archive/documentation/AudioVideo/Conceptual/iTunesSearchAPI/) |
+| `money_rates.jsonl` | Daily USD exchange rates, one row per currency | [Frankfurter API](https://www.frankfurter.dev/) |
+| `space.jsonl` | Live ISS space station position, grows each run | [WhereTheISS.at](https://wheretheiss.at/w/developer) |
+| `youtube.jsonl` | Latest videos from NASA, TED, Veritasium, Numberphile, grows each run | YouTube channel RSS feeds |
+| `youtube_captions.jsonl` | English captions (transcripts) for up to 3 new videos per run | `yt-dlp` (captions only, no video download) |
 
 ## Data quality
 
@@ -39,7 +46,7 @@ python3 scripts/fetch_other.py
 python3 scripts/check_data.py   # --non-strict to only report, not fail
 ```
 
-Stdlib only. No installs. No API key.
+Stdlib only, except `pip install yt-dlp` for YouTube captions. No API key.
 
 Usernames on HN are hashed (`author_hash`). No passwords, emails, or private messages.
 
