@@ -11,10 +11,16 @@ N_STORIES = 100
 N_COMMENT_STORIES = int(os.environ.get("HN_COMMENT_STORIES", "200"))
 MAX_NEW = int(os.environ.get("HN_MAX_COMMENTS", "3000"))
 
-def get(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "data-pipeline/1.0 (github-actions)"})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)
+def get(url, tries=3):
+    last = None
+    for _ in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "data-pipeline/1.0 (github-actions)"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return json.load(r)
+        except Exception as e:
+            last = e
+    raise last
 
 def ahash(name):
     return hashlib.sha256(name.encode()).hexdigest()[:12] if name else ""
@@ -38,11 +44,16 @@ def write(path, rows):
 def main():
     top = get("https://hacker-news.firebaseio.com/v0/topstories.json")
     cache = {}
+    def fetch_one(i):
+        try:
+            return get(f"https://hacker-news.firebaseio.com/v0/item/{i}.json")
+        except Exception as e:
+            print(f"HN item {i} failed (skipping): {e}"); return {}
     def fetch_many(ids):
         todo = [i for i in ids if i not in cache]
         if todo:
             with ThreadPoolExecutor(10) as ex:
-                for i, v in zip(todo, ex.map(lambda i: get(f"https://hacker-news.firebaseio.com/v0/item/{i}.json"), todo)):
+                for i, v in zip(todo, ex.map(fetch_one, todo)):
                     cache[i] = v or {}
 
     scan = top[:max(N_COMMENT_STORIES, N_STORIES)]
