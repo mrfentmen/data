@@ -32,9 +32,20 @@ SCHEMA = {
     "crypto_prices.jsonl": ["id", "source", "title", "coin", "price_usd", "currency", "time_utc"],
     "stock_prices.jsonl": ["id", "source", "title", "symbol", "price_usd", "currency", "timestamp"],
     "movie_scripts.jsonl": ["id", "source", "title", "text", "url"],
+    "podcasts.jsonl": ["id", "source", "title", "artist", "url"],
+    "github_repos.jsonl": ["id", "source", "title", "stars", "forks", "url"],
+    "air_quality.jsonl": ["id", "source", "title", "city", "pm2_5", "us_aqi", "time_utc"],
+    "holidays.jsonl": ["id", "source", "title", "country", "date", "url"],
+    "recipes.jsonl": ["id", "source", "title", "category", "url"],
+    "quotes.jsonl": ["id", "source", "title", "quote", "author"],
+    "sun_times.jsonl": ["id", "source", "title", "city", "date", "sunrise", "sunset"],
+    "water_levels.jsonl": ["id", "source", "title", "site", "level_ft", "time_utc", "url"],
+    "space_launches.jsonl": ["id", "source", "title", "net", "url"],
+    "tv_episodes.jsonl": ["id", "source", "title", "show_id", "season", "number", "airdate", "url"],
 }
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
-           "value", "rate", "latitude", "longitude", "timestamp", "price_usd"}
+           "value", "rate", "latitude", "longitude", "timestamp", "price_usd",
+           "stars", "forks", "pm2_5", "us_aqi", "level_ft", "season", "number", "show_id"}
 
 def check(path, required):
     errors, rows, ids = [], 0, set()

@@ -29,6 +29,16 @@ Real public data, fetched by GitHub Actions. No local run needed. No signup, no 
 | `sports_scores.jsonl` | NBA, NFL, Premier League scores/fixtures, grows each run | ESPN public scoreboard API |
 | `crypto_prices.jsonl` | BTC, ETH, SOL, ADA, DOGE prices (USD), grows each run | [CoinGecko simple price API](https://www.coingecko.com/api/documentation) |
 | `stock_prices.jsonl` | AAPL, MSFT, GOOGL, AMZN, TSLA, NVDA, META, JPM prices (USD) | Yahoo Finance chart API |
+| `podcasts.jsonl` | Podcast shows: name, host, genre | iTunes Search API |
+| `github_repos.jsonl` | Top GitHub repos by stars: description, language, forks | GitHub Search API (no key) |
+| `air_quality.jsonl` | PM2.5 + US AQI for 5 cities, grows each run | Open-Meteo Air Quality API |
+| `holidays.jsonl` | Public holidays US/GB/DE/FR/JP this year | [Nager.Date API](https://date.nager.at/) |
+| `recipes.jsonl` | Random meals: ingredients + steps, grows each run | [TheMealDB](https://www.themealdb.com/) |
+| `quotes.jsonl` | Famous quotes + authors | type.fit quotes |
+| `sun_times.jsonl` | Sunrise/sunset + day length for 5 cities, daily | sunrise-sunset.org |
+| `water_levels.jsonl` | US river gauge levels (feet), grows each run | USGS Water Services |
+| `space_launches.jsonl` | Upcoming rocket launches: rocket, pad, time | Launch Library 2 (TheSpaceDevs) |
+| `tv_episodes.jsonl` | TV episodes: season, number, airdate, summary | TVMaze API |
 
 ## Data quality
 

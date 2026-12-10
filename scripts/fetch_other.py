@@ -443,7 +443,8 @@ def stocks():
                      "url": f"https://finance.yahoo.com/quote/{sym}"})
     return rows
 
-SCRIPT_SLUGS = ["10-things-i-hate-about-you", "star-wars-episode-iv-a-new-hope", "pulp-fiction", "forrest-gump", "titanic", "inception"]
+SCRIPT_SLUGS = ["10-things-i-hate-about-you", "star-wars-episode-iv-a-new-hope", "pulp-fiction", "forrest-gump", "titanic", "inception",
+    "10-items-or-less", "100-feet", "101-dalmatians", "500-days-of-summer", "9-99", "batteries-not-included"]
 
 def movie_scripts():
     # Springfield! Springfield! serves full script text in plain HTML, no login.
@@ -479,6 +480,197 @@ def movie_scripts():
                      "text": text[:60000], "url": url})
     return rows
 
+def podcasts():
+    seen, rows = load_ids(ROOT / "podcasts.jsonl")
+    for term in ["star talk", "99pi", "radiolab", "stuff you should know"]:
+        try:
+            d = get("https://itunes.apple.com/search?" + urllib.parse.urlencode({"term": term, "entity": "podcast", "limit": 3}))
+        except Exception as ex:
+            print(f"podcast {term} failed: {ex}"); continue
+        for r in d.get("results", []):
+            rid = f"itunes:{r.get('collectionId')}"
+            if r.get("collectionId") in (None, "") or rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "itunes", "title": r.get("collectionName", ""),
+                         "artist": r.get("artistName", ""), "genre": r.get("primaryGenreName", ""),
+                         "url": r.get("collectionViewUrl", "")})
+    return rows
+
+def github_repos():
+    # Search API without key: 10/min. One query per run, keep top 20 by stars.
+    seen, rows = load_ids(ROOT / "github_repos.jsonl")
+    q = urllib.parse.urlencode({"q": "stars:>50000", "sort": "stars", "per_page": 20})
+    for r in get(f"https://api.github.com/search/repositories?{q}").get("items", []):
+        rid = str(r["id"])
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "github", "title": r.get("full_name", ""),
+                     "description": (r.get("description") or "")[:500], "language": r.get("language") or "",
+                     "stars": r.get("stargazers_count", 0), "forks": r.get("forks_count", 0),
+                     "url": r.get("html_url", "")})
+    return rows
+
+CITIES = {"New York": (40.71, -74.01), "London": (51.51, -0.13), "Los Angeles": (34.05, -118.24), "Tokyo": (35.68, 139.69), "Paris": (48.85, 2.35)}
+
+def air_quality():
+    seen, rows = load_ids(ROOT / "air_quality.jsonl")
+    for city, (lat, lon) in CITIES.items():
+        try:
+            d = get(f"https://air-quality-api.open-meteo.com/v1/air-quality?latitude={lat}&longitude={lon}&current=pm2_5,us_aqi")
+        except Exception as ex:
+            print(f"air {city} failed: {ex}"); continue
+        cur = d.get("current") or {}
+        if not isinstance(cur.get("pm2_5"), (int, float)):
+            continue
+        rid = f"{city}:{cur.get('time','')}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "open_meteo_air", "title": f"{city} air",
+                     "city": city, "pm2_5": cur["pm2_5"], "us_aqi": cur.get("us_aqi") or 0,
+                     "time_utc": cur.get("time", ""), "url": "https://open-meteo.com/"})
+    return rows
+
+def holidays():
+    seen, rows = load_ids(ROOT / "holidays.jsonl")
+    year = datetime.now(timezone.utc).year
+    for cc in ["US", "GB", "DE", "FR", "JP"]:
+        try:
+            data = get(f"https://date.nager.at/api/v3/PublicHolidays/{year}/{cc}")
+        except Exception as ex:
+            print(f"holiday {cc} failed: {ex}"); continue
+        for h in data:
+            rid = f"{cc}:{h['date']}:{h['name']}"
+            if rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "nager_at", "title": h.get("name", ""),
+                         "country": cc, "date": h.get("date", ""), "local_name": h.get("localName", ""),
+                         "url": f"https://date.nager.at/"})
+    return rows
+
+def recipes():
+    # MealDB random meal only (1/run). Grows over time; dedupe by idMeal.
+    seen, rows = load_ids(ROOT / "recipes.jsonl")
+    for _ in range(3):
+        try:
+            meals = (get("https://www.themealdb.com/api/json/v1/1/random.php").get("meals") or [])
+        except Exception as ex:
+            print(f"recipe failed: {ex}"); continue
+        for m in meals:
+            rid = f"mealdb:{m.get('idMeal')}"
+            if not m.get("idMeal") or rid in seen:
+                continue
+            seen.add(rid)
+            ings = ", ".join(str(m.get(f"strIngredient{i}") or "").strip() for i in range(1, 6) if str(m.get(f"strIngredient{i}") or "").strip())
+            rows.append({"id": rid, "source": "mealdb", "title": m.get("strMeal", ""),
+                         "category": m.get("strCategory", ""), "area": m.get("strArea", ""),
+                         "ingredients": ings, "instructions": (m.get("strInstructions") or "")[:2000],
+                         "url": f"https://www.themealdb.com/meal/{m.get('idMeal')}"})
+    return rows
+
+def quotes():
+    seen, rows = load_ids(ROOT / "quotes.jsonl")
+    try:
+        data = get("https://type.fit/api/quotes")
+    except Exception as ex:
+        print(f"quotes failed: {ex}"); return rows
+    import hashlib as _h
+    for q in data[:50]:
+        text = (q.get("text") or "").strip()
+        if not text:
+            continue
+        rid = _h.sha256(text.encode()).hexdigest()[:12]
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "type_fit", "title": text[:80], "quote": text,
+                     "author": q.get("author") or "Unknown", "url": "https://type.fit/"})
+    return rows
+
+def sun_times():
+    # sunrise-sunset.org needs formatted=0 for ISO; default returns 12h strings, kept as-is.
+    seen, rows = load_ids(ROOT / "sun_times.jsonl")
+    for city, (lat, lon) in CITIES.items():
+        try:
+            d = get(f"https://api.sunrise-sunset.org/json?lat={lat}&lng={lon}&formatted=0")
+        except Exception as ex:
+            print(f"sun {city} failed: {ex}"); continue
+        res = d.get("results") or {}
+        if not res.get("sunrise"):
+            continue
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        rid = f"{city}:{today}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "sunrise_sunset", "title": f"{city} sun",
+                     "city": city, "date": today, "sunrise": res["sunrise"], "sunset": res.get("sunset", ""),
+                     "day_length": res.get("day_length", ""), "url": "https://sunrise-sunset.org/"})
+    return rows
+
+GAUGES = ["01646500", "02087500", "01123000", "06893000"]
+
+def water_levels():
+    seen, rows = load_ids(ROOT / "water_levels.jsonl")
+    sites = ",".join(GAUGES)
+    data = get(f"https://waterservices.usgs.gov/nwis/iv/?format=json&sites={sites}&parameterCd=00065")
+    for s in data.get("value", {}).get("timeSeries", []):
+        vals = (s.get("values") or [{}])[0].get("value") or [{}]
+        v = vals[0]
+        try:
+            level = float(v.get("value"))
+        except Exception:
+            continue
+        site = s.get("sourceInfo", {}).get("siteCode", [{}])[0].get("value", "")
+        name = s.get("sourceInfo", {}).get("siteName", site)
+        rid = f"usgs:{site}:{v.get('dateTime','')}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "usgs_water", "title": name,
+                     "site": site, "level_ft": level, "time_utc": v.get("dateTime", ""),
+                     "url": f"https://waterdata.usgs.gov/monitoring/location/{site}"})
+    return rows
+
+def launches():
+    seen, rows = load_ids(ROOT / "space_launches.jsonl")
+    data = get("https://lldev.thespacedevs.com/2.3.0/launches/upcoming/?limit=10")
+    for r in data.get("results", []):
+        rid = str(r.get("id", ""))
+        if not rid or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "thespacedevs", "title": r.get("name", ""),
+                     "net": r.get("net", ""), "status": (r.get("status") or {}).get("name", ""),
+                     "rocket": (r.get("rocket") or {}).get("name", ""),
+                     "pad": (r.get("pad") or {}).get("name", ""),
+                     "url": r.get("url", "")})
+    return rows
+
+def tv_episodes():
+    seen, rows = load_ids(ROOT / "tv_episodes.jsonl")
+    # Show ids already used in movies(): Star Wars Rebels=117, plus a few known TVMaze ids.
+    for sid in [117, 1, 2]:
+        try:
+            eps = get(f"https://api.tvmaze.com/shows/{sid}/episodes")
+        except Exception as ex:
+            print(f"episodes {sid} failed: {ex}"); continue
+        for e in eps[:20]:
+            rid = f"tvmaze_ep:{e.get('id')}"
+            if not e.get("id") or rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "tvmaze", "title": e.get("name", ""),
+                         "show_id": sid, "season": e.get("season") or 0, "number": e.get("number") or 0,
+                         "airdate": e.get("airdate") or "", "summary": strip(e.get("summary", ""))[:500],
+                         "url": e.get("url", "")})
+    return rows
+
+# NOTE countries/audiobooks/satellites-more: REST Countries v5 deprecated, LibriVox 403, extra sat ids 404. Skipped, not faked.
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -507,12 +699,24 @@ def main():
     safe("crypto_prices.jsonl", crypto)
     safe("stock_prices.jsonl", stocks)
     safe("movie_scripts.jsonl", movie_scripts)
+    safe("podcasts.jsonl", podcasts)
+    safe("github_repos.jsonl", github_repos)
+    safe("air_quality.jsonl", air_quality)
+    safe("holidays.jsonl", holidays)
+    safe("recipes.jsonl", recipes)
+    safe("quotes.jsonl", quotes)
+    safe("sun_times.jsonl", sun_times)
+    safe("water_levels.jsonl", water_levels)
+    safe("space_launches.jsonl", launches)
+    safe("tv_episodes.jsonl", tv_episodes)
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
               "books.jsonl", "music.jsonl", "money_rates.jsonl", "space.jsonl",
               "youtube.jsonl", "youtube_captions.jsonl", "words.jsonl", "movies.jsonl",
               "places.jsonl", "sports_scores.jsonl", "crypto_prices.jsonl", "stock_prices.jsonl",
-              "movie_scripts.jsonl"]:
+              "movie_scripts.jsonl", "podcasts.jsonl", "github_repos.jsonl", "air_quality.jsonl",
+              "holidays.jsonl", "recipes.jsonl", "quotes.jsonl", "sun_times.jsonl",
+              "water_levels.jsonl", "space_launches.jsonl", "tv_episodes.jsonl"]:
         assert (ROOT / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":
