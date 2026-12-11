@@ -162,3 +162,6 @@
 {"id": "steam:5083420", "source": "steam_store", "title": "Seed State", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5083420/"}
 {"id": "steam:4485570", "source": "steam_store", "title": "Punch Upon a Time", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/4485570/"}
 {"id": "steam:3591010", "source": "steam_store", "title": "Sea Drillers", "category": "new_releases", "discount_percent": 10, "final_price_cents": 1529, "currency": "USD", "url": "https://store.steampowered.com/app/3591010/"}
+{"id": "steam:3867520", "source": "steam_store", "title": "Frozen Feathers", "category": "new_releases", "discount_percent": 30, "final_price_cents": 699, "currency": "USD", "url": "https://store.steampowered.com/app/3867520/"}
+{"id": "steam:5148610", "source": "steam_store", "title": "Drums & Steel", "category": "new_releases", "discount_percent": 30, "final_price_cents": 489, "currency": "USD", "url": "https://store.steampowered.com/app/5148610/"}
+{"id": "steam:4522450", "source": "steam_store", "title": "Afterglow", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4522450/"}
