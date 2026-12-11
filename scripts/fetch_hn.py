@@ -53,11 +53,11 @@ def main():
     def fetch_many(ids):
         todo = [i for i in ids if i not in cache]
         if todo:
-            with ThreadPoolExecutor(10) as ex:
+            with ThreadPoolExecutor(16) as ex:
                 for i, v in zip(todo, ex.map(fetch_one, todo)):
                     cache[i] = v or {}
 
-    scan = top[:max(N_COMMENT_STORIES, N_STORIES)]
+    scan = top[:N_COMMENT_STORIES]   # was max(...)=100 stories, ignored the env cap
     fetch_many(scan)
     stories = []
     for i in top[:N_STORIES]:
