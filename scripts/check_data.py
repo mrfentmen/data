@@ -88,6 +88,15 @@ SCHEMA = {
     "news_health.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
     "news_ent.jsonl": ["id", "source", "title", "topic", "text", "url", "published"],
     "wiki_recent.jsonl": ["id", "source", "title", "pageid", "revid", "time_utc", "url"],
+    "mastodon.jsonl": ["id", "source", "title", "author", "text", "time_utc", "url"],
+    "planes.jsonl": ["id", "source", "title", "country", "latitude", "longitude", "altitude_m", "velocity_mps", "time_utc", "url"],
+    "cves.jsonl": ["id", "source", "title", "cvss_score", "published", "url"],
+    "lobsters.jsonl": ["id", "source", "title", "url", "score", "comments", "tags", "time_utc"],
+    "devto.jsonl": ["id", "source", "title", "url", "tags", "reactions", "time_utc"],
+    "stackoverflow.jsonl": ["id", "source", "title", "url", "score", "answers", "time_utc"],
+    "bitcoin_blocks.jsonl": ["id", "source", "title", "height", "tx_count", "size", "timestamp", "url"],
+    "wiki_pageviews.jsonl": ["id", "source", "title", "views", "rank", "date"],
+    "cisa_kev.jsonl": ["id", "source", "title", "vendor", "product", "date_added", "url"],
 }
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
            "value", "rate", "latitude", "longitude", "timestamp", "price_usd",
@@ -96,7 +105,9 @@ NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", 
            "snow_depth_m", "soil_temp_c", "sea_temp_c", "temp_max_c", "temp_min_c", "precip_mm", "temp_c",
            "wind_dir", "wind_speed", "pressure_hpa", "height_ft", "max_probability", "mean_probability",
            "speed_km_s", "pageid", "revid", "orbital_period_days", "temp_k", "mass_earth", "age_days", "illumination",
-           "duration_s", "rating", "moves", "cik", "population"}
+           "duration_s", "rating", "moves", "cik", "population",
+           "cvss_score", "comments", "reactions", "answers", "views", "rank", "height", "tx_count", "size",
+           "altitude_m", "velocity_mps"}
 
 def check(path, required):
     errors, rows, ids = [], 0, set()

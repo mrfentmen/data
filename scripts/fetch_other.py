@@ -1508,6 +1508,170 @@ def city_pop():
                      "url": "https://countriesnow.space/"})
     return rows
 
+
+# ---- batch 6: live churn sources (all no key, all tested live 2026-12-11) ----
+PLANES_MAX = int(os.environ.get("PLANES_MAX", "20"))
+MASTODON_MAX = int(os.environ.get("MASTODON_MAX", "20"))
+
+def mastodon_live():
+    # mastodon.social needs auth (422); fosstodon public timeline is open.
+    seen, rows = load_ids(DATA / "mastodon.jsonl")
+    d = get("https://fosstodon.org/api/v1/timelines/public?limit=%d" % MASTODON_MAX)
+    for s in d[:MASTODON_MAX]:
+        sid = str(s.get("id", ""))
+        if not sid or sid in seen:
+            continue
+        seen.add(sid)
+        acct = (s.get("account") or {}).get("acct", "")
+        rows.append({"id": sid, "source": "fosstodon", "title": strip_html(s.get("content", ""))[:120],
+                     "author": acct, "text": strip_html(s.get("content", ""))[:2000],
+                     "time_utc": s.get("created_at", ""),
+                     "url": s.get("url", "") or s.get("uri", "")})
+    return rows
+
+def opensky_planes():
+    seen, rows = load_ids(DATA / "planes.jsonl")
+    d = get("https://opensky-network.org/api/states/all?lamin=40&lomin=-10&lamax=60&lomax=30")
+    for st in (d.get("states") or [])[:PLANES_MAX]:
+        icao, ts = str(st[0]), st[4]
+        rid = f"{icao}:{ts}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "opensky", "title": (st[1] or icao).strip(),
+                     "country": st[2] or "", "longitude": st[5], "latitude": st[6],
+                     "altitude_m": float(st[7]) if st[7] is not None else 0.0,
+                     "velocity_mps": float(st[9]) if st[9] is not None else 0.0,
+                     "on_ground": bool(st[8]),
+                     "time_utc": datetime.fromtimestamp(ts, timezone.utc).isoformat() if ts else "",
+                     "url": "https://opensky-network.org/"})
+    return rows
+
+def nvd_cves():
+    seen, rows = load_ids(DATA / "cves.jsonl")
+    d = get("https://services.nvd.nist.gov/rest/json/cves/2.0?resultsPerPage=50")
+    for v in d.get("vulnerabilities", []):
+        c = v.get("cve", {})
+        cid = c.get("id", "")
+        if not cid or cid in seen:
+            continue
+        seen.add(cid)
+        desc = next((x.get("value", "") for x in c.get("descriptions", []) if x.get("lang") == "en"), "")
+        score = 0.0
+        for k in ("cvssMetricV31", "cvssMetricV30", "cvssMetricV2"):
+            m = (c.get("metrics") or {}).get(k) or []
+            if m:
+                score = float(((m[0].get("cvssData") or {}).get("baseScore")) or 0)
+                break
+        rows.append({"id": cid, "source": "nvd", "title": desc[:300],
+                     "cvss_score": score, "published": c.get("published", ""),
+                     "url": f"https://nvd.nist.gov/vuln/detail/{cid}"})
+    return rows
+
+def lobsters():
+    seen, rows = load_ids(DATA / "lobsters.jsonl")
+    for s in get("https://lobste.rs/hottest.json"):
+        sid = str(s.get("short_id", ""))
+        if not sid or sid in seen:
+            continue
+        seen.add(sid)
+        rows.append({"id": sid, "source": "lobsters", "title": s.get("title", ""),
+                     "url": s.get("url", "") or s.get("comments_url", ""),
+                     "score": int(s.get("score") or 0), "comments": int(s.get("comment_count") or 0),
+                     "tags": ", ".join(s.get("tags") or []), "time_utc": s.get("created_at", "")})
+    return rows
+
+def devto():
+    seen, rows = load_ids(DATA / "devto.jsonl")
+    for a in get("https://dev.to/api/articles?per_page=30"):
+        aid = str(a.get("id", ""))
+        if not aid or aid in seen:
+            continue
+        seen.add(aid)
+        rows.append({"id": aid, "source": "devto", "title": a.get("title", ""),
+                     "url": a.get("url", ""), "tags": ", ".join(a.get("tag_list") or []),
+                     "reactions": int(a.get("public_reactions_count") or 0),
+                     "time_utc": a.get("published_at", "")})
+    return rows
+
+def stack_questions():
+    seen, rows = load_ids(DATA / "stackoverflow.jsonl")
+    d = get("https://api.stackexchange.com/2.3/questions?site=stackoverflow&pagesize=30&order=desc&sort=activity")
+    for q in d.get("items", []):
+        qid = str(q.get("question_id", ""))
+        if not qid or qid in seen:
+            continue
+        seen.add(qid)
+        rows.append({"id": qid, "source": "stackexchange", "title": strip(q.get("title", "")),
+                     "url": q.get("link", ""), "score": int(q.get("score") or 0),
+                     "answers": int(q.get("answer_count") or 0),
+                     "time_utc": datetime.fromtimestamp(int(q.get("last_activity_date") or 0), timezone.utc).isoformat()})
+    return rows
+
+def mempool_blocks():
+    seen, rows = load_ids(DATA / "bitcoin_blocks.jsonl")
+    for b in get("https://mempool.space/api/blocks"):
+        bid = b.get("id", "")
+        if not bid or bid in seen:
+            continue
+        seen.add(bid)
+        rows.append({"id": bid, "source": "mempool", "title": f"block {b.get('height')}",
+                     "height": int(b.get("height") or 0), "tx_count": int(b.get("tx_count") or 0),
+                     "size": int(b.get("size") or 0), "timestamp": int(b.get("timestamp") or 0),
+                     "url": f"https://mempool.space/block/{bid}"})
+    return rows
+
+def wiki_pageviews():
+    # daily top 1000; yesterday is often not published yet, so walk back up to 5 days.
+    seen, rows = load_ids(DATA / "wiki_pageviews.jsonl")
+    import urllib.error
+    today = datetime.now(timezone.utc).date()
+    day, d = None, None
+    for back in range(1, 6):
+        cand = today.fromordinal(today.toordinal() - back)
+        try:
+            d = get(f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{cand.strftime('%Y/%m/%d')}")
+            day = cand
+            break
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+    if day is None:
+        return rows
+    if any(str(r.get("date")) == day.strftime("%Y-%m-%d") for r in rows):
+        return rows
+    for a in (d.get("items") or [{}])[0].get("articles", []):
+        title = a.get("article", "")
+        if not title or title == "Main_Page":
+            continue
+        rid = f"{day.strftime('%Y-%m-%d')}:{title}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "wikimedia_pageviews", "title": title.replace("_", " "),
+                     "views": int(a.get("views") or 0), "rank": int(a.get("rank") or 0),
+                     "date": day.strftime("%Y-%m-%d"),
+                     "url": "https://en.wikipedia.org/wiki/" + title})
+    return rows
+
+def cisa_kev():
+    # one big file (1,825 rows), refresh at most once per 24h
+    p = DATA / "cisa_kev.jsonl"
+    if p.exists() and (datetime.now(timezone.utc).timestamp() - p.stat().st_mtime) < 86400:
+        return list(load_ids(p)[1])
+    seen, rows = load_ids(p)
+    d = get("https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json")
+    for v in d.get("vulnerabilities", []):
+        cid = v.get("cveID", "")
+        if not cid or cid in seen:
+            continue
+        seen.add(cid)
+        rows.append({"id": cid, "source": "cisa_kev", "title": v.get("vulnerabilityName", ""),
+                     "vendor": v.get("vendorProject", ""), "product": v.get("product", ""),
+                     "date_added": v.get("dateAdded", ""), "ransomware": v.get("knownRansomwareCampaignUse", ""),
+                     "url": f"https://nvd.nist.gov/vuln/detail/{cid}"})
+    return rows
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -1587,6 +1751,15 @@ def main():
     for topic, url in TOPIC_FEEDS.items():
         safe(f"{topic}.jsonl", lambda t=topic, u=url: news_file(t, u))
     safe("wiki_recent.jsonl", wiki_recent)
+    safe("mastodon.jsonl", mastodon_live)
+    safe("planes.jsonl", opensky_planes)
+    safe("cves.jsonl", nvd_cves)
+    safe("lobsters.jsonl", lobsters)
+    safe("devto.jsonl", devto)
+    safe("stackoverflow.jsonl", stack_questions)
+    safe("bitcoin_blocks.jsonl", mempool_blocks)
+    safe("wiki_pageviews.jsonl", wiki_pageviews)
+    safe("cisa_kev.jsonl", cisa_kev)
     write_tick()
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
@@ -1607,7 +1780,9 @@ def main():
               "sec_tickers.jsonl", "uk_postcodes.jsonl", "inat_obs.jsonl", "gbif_species.jsonl",
               "ol_authors.jsonl", "city_pop.jsonl", "news_tech.jsonl", "news_world.jsonl",
               "news_science.jsonl", "news_money.jsonl", "news_health.jsonl", "news_ent.jsonl",
-              "wiki_recent.jsonl"]:
+              "wiki_recent.jsonl",
+              "mastodon.jsonl", "planes.jsonl", "cves.jsonl", "lobsters.jsonl", "devto.jsonl",
+              "stackoverflow.jsonl", "bitcoin_blocks.jsonl", "wiki_pageviews.jsonl", "cisa_kev.jsonl"]:
         assert (DATA / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

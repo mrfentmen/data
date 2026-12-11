@@ -80,3 +80,12 @@
 | `news_health.jsonl` | 50 | OK |
 | `news_ent.jsonl` | 27 | OK |
 | `wiki_recent.jsonl` | 80 | OK |
+| `mastodon.jsonl` | 20 | OK |
+| `planes.jsonl` | 100 | OK |
+| `cves.jsonl` | 50 | OK |
+| `lobsters.jsonl` | 25 | OK |
+| `devto.jsonl` | 30 | OK |
+| `stackoverflow.jsonl` | 30 | OK |
+| `bitcoin_blocks.jsonl` | 10 | OK |
+| `wiki_pageviews.jsonl` | 999 | OK |
+| `cisa_kev.jsonl` | 1825 | OK |

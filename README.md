@@ -123,4 +123,8 @@ by `id`).
 New datasets: `datasets/news_tech.jsonl`, `news_world.jsonl`,
 `news_science.jsonl`, `news_money.jsonl`, `news_health.jsonl`,
 `news_ent.jsonl` (BBC topic RSS feeds) and `datasets/wiki_recent.jsonl`
-(live Wikipedia edits).
+(live Wikipedia edits). Also `mastodon.jsonl` (live posts),
+`planes.jsonl` (live aircraft), `cves.jsonl` (security vulns), `lobsters.jsonl`,
+`devto.jsonl`, `stackoverflow.jsonl`, `bitcoin_blocks.jsonl`,
+`wiki_pageviews.jsonl` (daily top 1000) and `cisa_kev.jsonl` (exploited CVEs,
+refreshed once a day).
