@@ -79,6 +79,34 @@ All files live in the `datasets/` folder.
 | `datasets/gbif_species.jsonl` | Species matching "eagle" | GBIF API |
 | `datasets/ol_authors.jsonl` | Open Library authors (search "a", first 25) | Open Library API |
 | `datasets/city_pop.jsonl` | City populations, 25 rotating per day, grows each run | CountriesNow API |
+| `datasets/treasury_debt.jsonl` | US national debt, daily | Treasury Fiscal Data API |
+| `datasets/treasury_rates.jsonl` | Average interest rates on Treasury securities | Treasury Fiscal Data API |
+| `datasets/federal_register.jsonl` | Newest US federal rules and notices | Federal Register API |
+| `datasets/fda_recalls.jsonl` | Latest food/drug recall notices | openFDA API |
+| `datasets/clinical_trials.jsonl` | Medical studies: status, condition, start date | ClinicalTrials.gov API |
+| `datasets/uniprot_proteins.jsonl` | Protein records: organism, length | UniProt API |
+| `datasets/pubchem_compounds.jsonl` | Chemicals: formula, molecular weight | PubChem PUG REST |
+| `datasets/pubmed_papers.jsonl` | Latest biomedical papers: journal, authors | NCBI E-utilities |
+| `datasets/poetry.jsonl` | Random poems with full text | PoetryDB |
+| `datasets/jokes.jsonl` | Random jokes by category | JokeAPI |
+| `datasets/trivia.jsonl` | Quiz questions with answers | Open Trivia DB |
+| `datasets/mtg_cards.jsonl` | Random Magic: The Gathering cards + price | Scryfall API |
+| `datasets/game_deals.jsonl` | Game discounts: sale price, savings | CheapShark API |
+| `datasets/satellites.jsonl` | Orbital data for space stations (TLE) | CelesTrak |
+| `datasets/weather_alerts.jsonl` | Active US weather alerts (CA/TX/NY/FL) | NWS API |
+| `datasets/carbon_intensity.jsonl` | UK electricity grid carbon intensity, every 30 min | National Grid ESO |
+| `datasets/bluesky.jsonl` | Public Bluesky posts | Bluesky public API |
+| `datasets/wiki_otd.jsonl` | Wikipedia "on this day" events, daily | Wikimedia API |
+| `datasets/npm_packages.jsonl` | Popular npm packages | npm registry API |
+| `datasets/pypi_packages.jsonl` | New Python package releases, daily | PyPI RSS |
+| `datasets/crates_packages.jsonl` | Top Rust crates | crates.io API |
+| `datasets/docker_images.jsonl` | Updated official Docker images | Docker Hub API |
+| `datasets/dns_records.jsonl` | Live DNS records (A, MX) via DNS-over-HTTPS | Cloudflare DoH |
+| `datasets/translations.jsonl` | English phrases translated to ES/FR/DE | MyMemory API |
+| `datasets/picsum_photos.jsonl` | Random free photos: author, size | Picsum |
+| `datasets/hf_models.jsonl` | Most-downloaded Hugging Face models | Hugging Face API |
+| `datasets/fema_disasters.jsonl` | Latest US disaster declarations | FEMA API |
+| `datasets/buoy_readings.jsonl` | Ocean buoy: waves, water temp, wind | NOAA NDBC |
 
 ## Data quality
 
@@ -127,4 +155,9 @@ New datasets: `datasets/news_tech.jsonl`, `news_world.jsonl`,
 `planes.jsonl` (live aircraft), `cves.jsonl` (security vulns), `lobsters.jsonl`,
 `devto.jsonl`, `stackoverflow.jsonl`, `bitcoin_blocks.jsonl`,
 `wiki_pageviews.jsonl` (daily top 1000) and `cisa_kev.jsonl` (exploited CVEs,
-refreshed once a day).
+refreshed once a day). Batch 7 adds 28 more kinds: US debt and Treasury rates,
+federal rules, FDA recalls, clinical trials, proteins, chemicals, PubMed papers,
+poetry, jokes, trivia, Magic cards, game deals, satellite orbits, weather alerts,
+UK grid carbon, Bluesky posts, Wikipedia on-this-day, npm/PyPI/crates packages,
+Docker images, live DNS, translations, photos, Hugging Face models, FEMA disasters,
+and ocean buoy readings.

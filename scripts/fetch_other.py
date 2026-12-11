@@ -1672,6 +1672,501 @@ def cisa_kev():
                      "url": f"https://nvd.nist.gov/vuln/detail/{cid}"})
     return rows
 
+# NOTE batch 7 dead (tested, skipped not faked): Jikan anime (timeout x2), BGPView (timeout),
+# REST Countries (v3 deprecated), JPL CAD (timeout), Lemmy (404), OpenAlex (shared free budget),
+# Radio Browser (all mirrors 503 'no available server').
+
+def _hid(text):
+    return hashlib.sha256((text or "").encode()).hexdigest()[:16]
+
+def _f(v, default=0.0):
+    try:
+        return float(v)
+    except Exception:
+        return default
+
+def treasury_debt():
+    seen, rows = load_ids(DATA / "treasury_debt.jsonl")
+    d = get("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page%5Bsize%5D=5")
+    for r in d.get("data", []):
+        day = str(r.get("record_date", ""))
+        if not day or day in seen:
+            continue
+        seen.add(day)
+        rows.append({"id": day, "source": "treasury_fiscaldata", "title": f"US national debt {day}",
+                     "debt_usd": _f(r.get("tot_pub_debt_out_amt")), "date": day,
+                     "url": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/"})
+    return rows
+
+def treasury_rates():
+    seen, rows = load_ids(DATA / "treasury_rates.jsonl")
+    d = get("https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/avg_interest_rates?sort=-record_date&page%5Bsize%5D=20")
+    for r in d.get("data", []):
+        sec, day = str(r.get("security_desc", "")), str(r.get("record_date", ""))
+        rid = f"{day}:{sec}"
+        if not sec or not day or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "treasury_fiscaldata", "title": f"{sec} average rate {day}",
+                     "security": sec, "rate_pct": _f(r.get("avg_interest_rate_amt")), "date": day,
+                     "url": "https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/"})
+    return rows
+
+def federal_register():
+    seen, rows = load_ids(DATA / "federal_register.jsonl")
+    d = get("https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest")
+    for r in d.get("results", []):
+        num = str(r.get("document_number", ""))
+        if not num or num in seen:
+            continue
+        seen.add(num)
+        rows.append({"id": num, "source": "federal_register", "title": strip(r.get("title", "")),
+                     "doc_type": r.get("type", ""), "abstract": strip(r.get("abstract", ""))[:1000],
+                     "date": r.get("publication_date", ""), "url": r.get("html_url", "")})
+    return rows
+
+def fda_recalls():
+    seen, rows = load_ids(DATA / "fda_recalls.jsonl")
+    d = get("https://api.fda.gov/food/enforcement.json?limit=20")
+    for r in d.get("results", []):
+        num = str(r.get("recall_number", "")) or _hid(str(r.get("product_description", "")))
+        if not num or num in seen:
+            continue
+        seen.add(num)
+        rows.append({"id": num, "source": "openfda", "title": strip(r.get("product_description", ""))[:200],
+                     "firm": r.get("recalling_firm", ""), "reason": strip(r.get("reason_for_recall", ""))[:1000],
+                     "date": r.get("report_date", ""),
+                     "url": f"https://api.fda.gov/food/enforcement.json?search=recall_number:%22{num}%22"})
+    return rows
+
+def clinical_trials():
+    seen, rows = load_ids(DATA / "clinical_trials.jsonl")
+    d = get("https://clinicaltrials.gov/api/v2/studies?pageSize=20")
+    for s in d.get("studies", []):
+        p = s.get("protocolSection") or {}
+        im = p.get("identificationModule") or {}
+        nid = str(im.get("nctId", ""))
+        if not nid or nid in seen:
+            continue
+        seen.add(nid)
+        sm = p.get("statusModule") or {}
+        cm = p.get("conditionsModule") or {}
+        rows.append({"id": nid, "source": "clinicaltrials_gov", "title": strip(im.get("briefTitle", ""))[:300],
+                     "status": (sm.get("overallStatus") or ""), "condition": ", ".join(cm.get("conditions") or [])[:300],
+                     "start_date": (sm.get("startDateStruct") or {}).get("date", ""),
+                     "url": f"https://clinicaltrials.gov/study/{nid}"})
+    return rows
+
+def uniprot_proteins():
+    seen, rows = load_ids(DATA / "uniprot_proteins.jsonl")
+    terms = ["insulin", "hemoglobin", "p53", "collagen", "dopamine receptor"]
+    term = terms[datetime.now(timezone.utc).timetuple().tm_yday % len(terms)]
+    q = urllib.parse.urlencode({"query": term, "format": "json", "size": 20,
+                                "fields": "accession,protein_name,organism_name,length"})
+    d = get(f"https://rest.uniprot.org/uniprotkb/search?{q}")
+    for r in d.get("results", []):
+        acc = str(r.get("primaryAccession", ""))
+        if not acc or acc in seen:
+            continue
+        seen.add(acc)
+        pd = r.get("proteinDescription") or {}
+        name = ((pd.get("recommendedName") or {}).get("fullName") or {}).get("value") or acc
+        rows.append({"id": acc, "source": "uniprot", "title": strip(name)[:300],
+                     "organism": (r.get("organism") or {}).get("scientificName", ""),
+                     "length": int((r.get("sequence") or {}).get("length") or 0),
+                     "url": f"https://www.uniprot.org/uniprotkb/{acc}"})
+    return rows
+
+def pubchem_compounds():
+    seen, rows = load_ids(DATA / "pubchem_compounds.jsonl")
+    names = ["aspirin", "caffeine", "ibuprofen", "glucose", "ethanol", "penicillin", "nicotine", "morphine"]
+    for name in names:
+        try:
+            d = get(f"https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/name/{urllib.parse.quote(name)}"
+                    "/property/MolecularFormula,MolecularWeight,Title/JSON")
+        except Exception as ex:
+            print(f"pubchem {name} failed: {ex}"); continue
+        for r in (d.get("PropertyTable") or {}).get("Properties", []):
+            cid = str(r.get("CID", ""))
+            if not cid or cid in seen:
+                continue
+            seen.add(cid)
+            rows.append({"id": cid, "source": "pubchem", "title": strip(r.get("Title") or f"CID {cid}")[:200],
+                         "formula": r.get("MolecularFormula", ""), "molecular_weight": _f(r.get("MolecularWeight")),
+                         "url": f"https://pubchem.ncbi.nlm.nih.gov/compound/{cid}"})
+    return rows
+
+def pubmed_papers():
+    seen, rows = load_ids(DATA / "pubmed_papers.jsonl")
+    terms = ["cancer", "diabetes", "alzheimer", "malaria", "influenza"]
+    term = terms[datetime.now(timezone.utc).timetuple().tm_yday % len(terms)]
+    e = get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode(
+        {"db": "pubmed", "term": term, "retmode": "json", "retmax": 10, "sort": "date"}))
+    ids = (e.get("esearchresult") or {}).get("idlist") or []
+    if not ids:
+        return rows
+    s = get("https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=" + ",".join(ids))
+    res = s.get("result") or {}
+    for uid in res.get("uids", []):
+        r = res.get(uid) or {}
+        if uid in seen:
+            continue
+        seen.add(uid)
+        authors = ", ".join(a.get("name", "") for a in (r.get("authors") or [])[:3])
+        rows.append({"id": uid, "source": "pubmed", "title": strip(r.get("title", ""))[:300],
+                     "journal": r.get("fulljournalname") or r.get("source", ""),
+                     "pub_date": r.get("pubdate", ""), "authors": authors,
+                     "url": f"https://pubmed.ncbi.nlm.nih.gov/{uid}/"})
+    return rows
+
+def poetry():
+    seen, rows = load_ids(DATA / "poetry.jsonl")
+    d = get("https://poetrydb.org/random/3")
+    for p in d if isinstance(d, list) else []:
+        title, author = p.get("title", ""), p.get("author", "")
+        rid = _hid(title + "|" + author)
+        if not title or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "poetrydb", "title": title, "author": author,
+                     "lines": "\n".join(p.get("lines") or [])[:4000],
+                     "url": "https://poetrydb.org/author/" + urllib.parse.quote(author)})
+    return rows
+
+def jokes():
+    seen, rows = load_ids(DATA / "jokes.jsonl")
+    d = get("https://v2.jokeapi.dev/joke/Any?type=single&amount=3")
+    for j in d.get("jokes", []):
+        jid = str(j.get("id", ""))
+        if not jid or jid in seen:
+            continue
+        seen.add(jid)
+        rows.append({"id": jid, "source": "jokeapi", "title": (j.get("joke") or "")[:80],
+                     "category": j.get("category", ""), "joke": j.get("joke", ""),
+                     "url": "https://jokeapi.dev/"})
+    return rows
+
+def trivia():
+    seen, rows = load_ids(DATA / "trivia.jsonl")
+    d = get("https://opentdb.com/api.php?amount=5&type=multiple")
+    for q in d.get("results", []):
+        text = html.unescape(q.get("question", ""))
+        rid = _hid(text)
+        if not text or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "opentdb", "title": text[:200],
+                     "category": html.unescape(q.get("category", "")), "difficulty": q.get("difficulty", ""),
+                     "correct_answer": html.unescape(q.get("correct_answer", "")),
+                     "url": "https://opentdb.com/"})
+    return rows
+
+def mtg_cards():
+    seen, rows = load_ids(DATA / "mtg_cards.jsonl")
+    for _ in range(3):
+        try:
+            req = urllib.request.Request("https://api.scryfall.com/cards/random",
+                                         headers={"User-Agent": "data-pipeline/1.0 (github-actions)",
+                                                  "Accept": "application/json"})
+            c = json.loads(urllib.request.urlopen(req, timeout=30).read())
+        except Exception as ex:
+            print(f"scryfall failed: {ex}"); continue
+        cid = str(c.get("id", ""))
+        if not cid or cid in seen:
+            continue
+        seen.add(cid)
+        rows.append({"id": cid, "source": "scryfall", "title": c.get("name", ""),
+                     "set_name": c.get("set_name", ""), "rarity": c.get("rarity", ""),
+                     "mana_cost": c.get("mana_cost", ""), "price_usd": _f((c.get("prices") or {}).get("usd")),
+                     "url": c.get("scryfall_uri", "")})
+    return rows
+
+def game_deals():
+    seen, rows = load_ids(DATA / "game_deals.jsonl")
+    d = get("https://www.cheapshark.com/api/1.0/deals?pageSize=20&onSale=1")
+    for g in d if isinstance(d, list) else []:
+        did = str(g.get("dealID", ""))
+        if not did or did in seen:
+            continue
+        seen.add(did)
+        rows.append({"id": did, "source": "cheapshark", "title": g.get("title", ""),
+                     "store_id": str(g.get("storeID", "")), "sale_price": _f(g.get("salePrice")),
+                     "normal_price": _f(g.get("normalPrice")), "savings": _f(g.get("savings")),
+                     "url": f"https://www.cheapshark.com/redirect?dealID={did}"})
+    return rows
+
+def satellites():
+    seen, rows = load_ids(DATA / "satellites.jsonl")
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    d = get("https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=json")
+    for s in d if isinstance(d, list) else []:
+        norad = str(s.get("NORAD_CAT_ID", ""))
+        rid = f"{norad}:{today}"
+        if not norad or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "celestrak", "title": s.get("OBJECT_NAME", ""),
+                     "norad_id": int(norad), "epoch": s.get("EPOCH", ""),
+                     "mean_motion": _f(s.get("MEAN_MOTION")), "inclination": _f(s.get("INCLINATION")),
+                     "url": f"https://celestrak.org/satcat/records.php?CATNR={norad}"})
+    return rows
+
+def _nws(url):
+    req = urllib.request.Request(url, headers={
+        "User-Agent": "data-pipeline/1.0 (github-actions)", "Accept": "application/geo+json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+def weather_alerts():
+    seen, rows = load_ids(DATA / "weather_alerts.jsonl")
+    for area in ["CA", "TX", "NY", "FL"]:
+        try:
+            d = _nws(f"https://api.weather.gov/alerts/active?area={area}")
+        except Exception as ex:
+            print(f"alerts {area} failed: {ex}"); continue
+        for f in (d.get("features") or [])[:25]:
+            p = f.get("properties") or {}
+            aid = str(p.get("id", ""))
+            if not aid or aid in seen:
+                continue
+            seen.add(aid)
+            rows.append({"id": aid, "source": "nws", "title": p.get("event", ""),
+                         "area": strip(p.get("areaDesc", ""))[:300], "severity": p.get("severity", ""),
+                         "onset": p.get("onset", "") or "", "expires": p.get("expires", "") or "",
+                         "url": p.get("@id") or "https://www.weather.gov/alerts"})
+    return rows
+
+def carbon_intensity():
+    seen, rows = load_ids(DATA / "carbon_intensity.jsonl")
+    d = get("https://api.carbonintensity.org.uk/intensity")
+    for r in d.get("data", []):
+        t = r.get("from", "")
+        if not t or t in seen:
+            continue
+        seen.add(t)
+        inten = r.get("intensity") or {}
+        rows.append({"id": t, "source": "uk_carbon_intensity", "title": f"UK grid {t}",
+                     "intensity": _f(inten.get("actual") if inten.get("actual") is not None else inten.get("forecast")),
+                     "index": inten.get("index", ""), "time_utc": t,
+                     "url": "https://carbonintensity.org.uk/"})
+    return rows
+
+def bluesky():
+    seen, rows = load_ids(DATA / "bluesky.jsonl")
+    d = get("https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=bsky.app&limit=20")
+    for f in d.get("feed", []):
+        post = f.get("post") or {}
+        uri = str(post.get("uri", ""))
+        if not uri or uri in seen:
+            continue
+        seen.add(uri)
+        rec, author = post.get("record") or {}, post.get("author") or {}
+        handle = author.get("handle", "")
+        rkey = uri.rsplit("/", 1)[-1]
+        rows.append({"id": uri, "source": "bluesky", "title": strip(rec.get("text", ""))[:120],
+                     "author": handle, "text": strip(rec.get("text", ""))[:2000],
+                     "time_utc": post.get("indexedAt", ""),
+                     "url": f"https://bsky.app/profile/{handle}/post/{rkey}"})
+    return rows
+
+def wiki_otd():
+    p = DATA / "wiki_otd.jsonl"
+    if p.exists() and (datetime.now(timezone.utc).timestamp() - p.stat().st_mtime) < 86400:
+        return list(load_ids(p)[1])
+    seen, rows = load_ids(p)
+    day = datetime.now(timezone.utc)
+    d = get(f"https://api.wikimedia.org/feed/v1/wikipedia/en/onthisday/selected/{day.month}/{day.day}")
+    for e in d.get("selected", []):
+        text = strip(e.get("text", ""))
+        rid = _hid(text + str(e.get("year", "")))
+        if not text or rid in seen:
+            continue
+        seen.add(rid)
+        page = (e.get("pages") or [{}])[0]
+        title = page.get("title", "") or text[:80]
+        rows.append({"id": rid, "source": "wikimedia_otd", "title": title,
+                     "text": text[:2000], "year": str(e.get("year", "")),
+                     "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(title.replace(" ", "_"))})
+    return rows
+
+def npm_packages():
+    seen, rows = load_ids(DATA / "npm_packages.jsonl")
+    terms = ["ai", "react", "cli", "typescript", "database"]
+    term = terms[datetime.now(timezone.utc).timetuple().tm_yday % len(terms)]
+    d = get("https://registry.npmjs.org/-/v1/search?" + urllib.parse.urlencode({"text": term, "size": 20}))
+    for o in d.get("objects", []):
+        pkg = o.get("package") or {}
+        name, ver = pkg.get("name", ""), pkg.get("version", "")
+        rid = f"{name}@{ver}"
+        if not name or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "npm", "title": name, "version": ver,
+                     "description": (pkg.get("description") or "")[:500],
+                     "url": (pkg.get("links") or {}).get("npm", "")})
+    return rows
+
+def pypi_packages():
+    p = DATA / "pypi_packages.jsonl"
+    if p.exists() and (datetime.now(timezone.utc).timestamp() - p.stat().st_mtime) < 86400:
+        return list(load_ids(p)[1])
+    seen, rows = load_ids(p)
+    root = ET.fromstring(get("https://pypi.org/rss/updates.xml", binary=True))
+    for it in root.iter("item"):
+        link = it.findtext("link") or ""
+        rid = _hid(link)
+        if not link or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "pypi", "title": it.findtext("title") or "",
+                     "published": it.findtext("pubDate") or "", "url": link})
+    return rows
+
+def crates_packages():
+    seen, rows = load_ids(DATA / "crates_packages.jsonl")
+    d = get("https://crates.io/api/v1/crates?page=1&per_page=20&sort=downloads")
+    for c in d.get("crates", []):
+        name = c.get("id", "")
+        rid = f"{name}@{c.get('max_version', '')}"
+        if not name or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "crates_io", "title": c.get("name", name),
+                     "downloads": int(c.get("downloads") or 0),
+                     "description": (c.get("description") or "")[:500],
+                     "url": f"https://crates.io/crates/{name}"})
+    return rows
+
+def docker_images():
+    seen, rows = load_ids(DATA / "docker_images.jsonl")
+    d = get("https://hub.docker.com/v2/repositories/library/?page_size=20&ordering=last_updated")
+    for r in d.get("results", []):
+        name = r.get("name", "")
+        rid = f"{r.get('namespace', 'library')}/{name}"
+        if not name or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "docker_hub", "title": name,
+                     "pull_count": int(r.get("pull_count") or 0), "star_count": int(r.get("star_count") or 0),
+                     "description": (r.get("description") or "")[:500],
+                     "url": f"https://hub.docker.com/r/{rid}"})
+    return rows
+
+def _doh(name, typ):
+    req = urllib.request.Request(f"https://cloudflare-dns.com/dns-query?name={name}&type={typ}",
+                                 headers={"Accept": "application/dns-json",
+                                          "User-Agent": "data-pipeline/1.0 (github-actions)"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read())
+
+def dns_records():
+    seen, rows = load_ids(DATA / "dns_records.jsonl")
+    names = ["example.com", "github.com", "wikipedia.org", "cloudflare.com"]
+    kinds = {1: "A", 15: "MX", 28: "AAAA"}
+    for dom in names:
+        for typ in ["A", "MX"]:
+            try:
+                d = _doh(dom, typ)
+            except Exception as ex:
+                print(f"dns {dom}/{typ} failed: {ex}"); continue
+            for a in d.get("Answer") or []:
+                data = str(a.get("data", ""))
+                rid = _hid(f"{dom}:{typ}:{data}")
+                if not data or rid in seen:
+                    continue
+                seen.add(rid)
+                rows.append({"id": rid, "source": "cloudflare_doh", "title": dom,
+                             "record_type": kinds.get(a.get("type"), str(a.get("type", ""))),
+                             "data": data[:300], "ttl": int(a.get("TTL") or 0),
+                             "url": f"https://dns.google/query?name={dom}&type={typ}"})
+    return rows
+
+def translations():
+    seen, rows = load_ids(DATA / "translations.jsonl")
+    phrases = ["hello world", "good morning", "thank you"]
+    for pair in ["en|es", "en|fr", "en|de"]:
+        for q in phrases:
+            try:
+                d = get("https://api.mymemory.translated.net/get?" + urllib.parse.urlencode({"q": q, "langpair": pair}))
+            except Exception as ex:
+                print(f"translate {pair} failed: {ex}"); continue
+            out = strip((d.get("responseData") or {}).get("translatedText", ""))
+            rid = _hid(q + "|" + pair)
+            if not out or rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "mymemory", "title": f"{q} -> {out}"[:120],
+                         "query": q, "translation": out, "langpair": pair,
+                         "url": "https://mymemory.translated.net/"})
+    return rows
+
+def picsum_photos():
+    seen, rows = load_ids(DATA / "picsum_photos.jsonl")
+    d = get("https://picsum.photos/v2/list?page=1&limit=5")
+    for p in d if isinstance(d, list) else []:
+        pid = str(p.get("id", ""))
+        if not pid or pid in seen:
+            continue
+        seen.add(pid)
+        rows.append({"id": pid, "source": "picsum", "title": f"Photo by {p.get('author', '?')}",
+                     "author": p.get("author", ""), "width": int(p.get("width") or 0),
+                     "height": int(p.get("height") or 0), "url": p.get("download_url", "")})
+    return rows
+
+def hf_models():
+    seen, rows = load_ids(DATA / "hf_models.jsonl")
+    d = get("https://huggingface.co/api/models?limit=20&sort=downloads&direction=-1")
+    for m in d if isinstance(d, list) else []:
+        mid = m.get("id", "")
+        if not mid or mid in seen:
+            continue
+        seen.add(mid)
+        rows.append({"id": mid, "source": "huggingface", "title": mid,
+                     "likes": int(m.get("likes") or 0), "downloads": int(m.get("downloads") or 0),
+                     "task": m.get("pipeline_tag") or "",
+                     "url": f"https://huggingface.co/{mid}"})
+    return rows
+
+def fema_disasters():
+    seen, rows = load_ids(DATA / "fema_disasters.jsonl")
+    d = get("https://www.fema.gov/api/open/v2/DisasterDeclarationsSummaries?%24top=20&%24orderby=declarationDate%20desc")
+    for r in d.get("DisasterDeclarationsSummaries", []):
+        dn = str(r.get("disasterNumber", ""))
+        rid = _hid(f"{dn}:{r.get('designatedArea','')}:{r.get('declarationDate','')}")
+        if not dn or rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "fema", "title": r.get("declarationTitle", ""),
+                     "state": r.get("state", ""), "incident_type": r.get("incidentType", ""),
+                     "date": (r.get("declarationDate") or "")[:10],
+                     "url": f"https://www.fema.gov/disaster/{dn}"})
+    return rows
+
+def buoy_readings():
+    seen, rows = load_ids(DATA / "buoy_readings.jsonl")
+    stations = {"42002": "Gulf of Mexico", "44013": "Boston Harbor"}
+    for st, label in stations.items():
+        try:
+            txt = get_html(f"https://www.ndbc.noaa.gov/data/realtime2/{st}.txt")
+        except Exception as ex:
+            print(f"buoy {st} failed: {ex}"); continue
+        vals = [l.split() for l in txt.splitlines() if l.strip() and not l.startswith("#")]
+        if not vals:
+            continue
+        v = vals[0]
+        if len(v) < 19:
+            continue
+        rid = f"{st}:{v[0]}{v[1]}{v[2]}{v[3]}{v[4]}"
+        if rid in seen:
+            continue
+        seen.add(rid)
+        rows.append({"id": rid, "source": "ndbc", "title": label,
+                     "wave_height_m": _f(v[8]), "water_temp_c": _f(v[14]),
+                     "wind_speed_mps": _f(v[6]), "pressure_hpa": _f(v[12]),
+                     "time_utc": f"{v[0]}-{v[1]}-{v[2]}T{v[3]}:{v[4]}Z",
+                     "url": f"https://www.ndbc.noaa.gov/station_page.php?station={st}"})
+    return rows
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -1760,6 +2255,34 @@ def main():
     safe("bitcoin_blocks.jsonl", mempool_blocks)
     safe("wiki_pageviews.jsonl", wiki_pageviews)
     safe("cisa_kev.jsonl", cisa_kev)
+    safe("treasury_debt.jsonl", treasury_debt)
+    safe("treasury_rates.jsonl", treasury_rates)
+    safe("federal_register.jsonl", federal_register)
+    safe("fda_recalls.jsonl", fda_recalls)
+    safe("clinical_trials.jsonl", clinical_trials)
+    safe("uniprot_proteins.jsonl", uniprot_proteins)
+    safe("pubchem_compounds.jsonl", pubchem_compounds)
+    safe("pubmed_papers.jsonl", pubmed_papers)
+    safe("poetry.jsonl", poetry)
+    safe("jokes.jsonl", jokes)
+    safe("trivia.jsonl", trivia)
+    safe("mtg_cards.jsonl", mtg_cards)
+    safe("game_deals.jsonl", game_deals)
+    safe("satellites.jsonl", satellites)
+    safe("weather_alerts.jsonl", weather_alerts)
+    safe("carbon_intensity.jsonl", carbon_intensity)
+    safe("bluesky.jsonl", bluesky)
+    safe("wiki_otd.jsonl", wiki_otd)
+    safe("npm_packages.jsonl", npm_packages)
+    safe("pypi_packages.jsonl", pypi_packages)
+    safe("crates_packages.jsonl", crates_packages)
+    safe("docker_images.jsonl", docker_images)
+    safe("dns_records.jsonl", dns_records)
+    safe("translations.jsonl", translations)
+    safe("picsum_photos.jsonl", picsum_photos)
+    safe("hf_models.jsonl", hf_models)
+    safe("fema_disasters.jsonl", fema_disasters)
+    safe("buoy_readings.jsonl", buoy_readings)
     write_tick()
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
