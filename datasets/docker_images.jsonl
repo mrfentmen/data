@@ -36,3 +36,4 @@
 {"id": "library/composer", "source": "docker_hub", "title": "composer", "pull_count": 262716988, "star_count": 1129, "description": "Composer is a dependency manager written in and for PHP.", "url": "https://hub.docker.com/r/library/composer"}
 {"id": "library/adminer", "source": "docker_hub", "title": "adminer", "pull_count": 414724241, "star_count": 983, "description": "Database management in a single PHP file.", "url": "https://hub.docker.com/r/library/adminer"}
 {"id": "library/yourls", "source": "docker_hub", "title": "yourls", "pull_count": 24166558, "star_count": 321, "description": "YOURLS is a set of PHP scripts that will allow you to run Your Own URL Shortener.", "url": "https://hub.docker.com/r/library/yourls"}
+{"id": "library/dart", "source": "docker_hub", "title": "dart", "pull_count": 5280163, "star_count": 170, "description": "Dart is a client-optimized language for fast apps on any platform.", "url": "https://hub.docker.com/r/library/dart"}
