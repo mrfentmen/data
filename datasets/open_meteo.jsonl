@@ -1,230 +1,230 @@
-{"id": "new_york:2026-12-10T05:45", "source": "open_meteo", "title": "new york", "temperature_c": 3.3, "weather_code": 3, "time_utc": "2026-12-10T05:45"}
-{"id": "los_angeles:2026-12-10T05:45", "source": "open_meteo", "title": "los angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T05:45"}
-{"id": "chicago:2026-12-10T05:45", "source": "open_meteo", "title": "chicago", "temperature_c": -0.1, "weather_code": 0, "time_utc": "2026-12-10T05:45"}
-{"id": "london:2026-12-10T05:45", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 53, "time_utc": "2026-12-10T05:45"}
-{"id": "tokyo:2026-12-10T05:45", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.9, "weather_code": 51, "time_utc": "2026-12-10T05:45"}
-{"id": "new_york:2026-12-10T06:00", "source": "open_meteo", "title": "new york", "temperature_c": 3.1, "weather_code": 3, "time_utc": "2026-12-10T06:00"}
-{"id": "los_angeles:2026-12-10T06:00", "source": "open_meteo", "title": "los angeles", "temperature_c": 13.9, "weather_code": 0, "time_utc": "2026-12-10T06:00"}
-{"id": "chicago:2026-12-10T06:00", "source": "open_meteo", "title": "chicago", "temperature_c": -0.1, "weather_code": 0, "time_utc": "2026-12-10T06:00"}
-{"id": "london:2026-12-10T06:00", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 53, "time_utc": "2026-12-10T06:00"}
-{"id": "tokyo:2026-12-10T06:00", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:00"}
-{"id": "new_york:2026-12-10T06:15", "source": "open_meteo", "title": "new york", "temperature_c": 2.9, "weather_code": 3, "time_utc": "2026-12-10T06:15"}
-{"id": "los_angeles:2026-12-10T06:15", "source": "open_meteo", "title": "los angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T06:15"}
-{"id": "chicago:2026-12-10T06:15", "source": "open_meteo", "title": "chicago", "temperature_c": -0.1, "weather_code": 0, "time_utc": "2026-12-10T06:15"}
-{"id": "london:2026-12-10T06:15", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 51, "time_utc": "2026-12-10T06:15"}
-{"id": "tokyo:2026-12-10T06:15", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:15"}
-{"id": "new_york:2026-12-10T06:30", "source": "open_meteo", "title": "new york", "temperature_c": 3.3, "weather_code": 3, "time_utc": "2026-12-10T06:30"}
-{"id": "los_angeles:2026-12-10T06:30", "source": "open_meteo", "title": "los angeles", "temperature_c": 14.2, "weather_code": 0, "time_utc": "2026-12-10T06:30"}
-{"id": "chicago:2026-12-10T06:30", "source": "open_meteo", "title": "chicago", "temperature_c": -0.2, "weather_code": 1, "time_utc": "2026-12-10T06:30"}
-{"id": "london:2026-12-10T06:30", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 51, "time_utc": "2026-12-10T06:30"}
-{"id": "tokyo:2026-12-10T06:30", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:30"}
-{"id": "New York:2026-12-10T06:45", "source": "open_meteo", "title": "New York", "temperature_c": 3.0, "weather_code": 3, "time_utc": "2026-12-10T06:45"}
 {"id": "London:2026-12-10T06:45", "source": "open_meteo", "title": "London", "temperature_c": 11.1, "weather_code": 51, "time_utc": "2026-12-10T06:45"}
-{"id": "Los Angeles:2026-12-10T06:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T06:45"}
-{"id": "Tokyo:2026-12-10T06:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.0, "weather_code": 61, "time_utc": "2026-12-10T06:45"}
-{"id": "Paris:2026-12-10T06:45", "source": "open_meteo", "title": "Paris", "temperature_c": 11.3, "weather_code": 3, "time_utc": "2026-12-10T06:45"}
-{"id": "New York:2026-12-10T07:15", "source": "open_meteo", "title": "New York", "temperature_c": 2.8, "weather_code": 3, "time_utc": "2026-12-10T07:15"}
 {"id": "London:2026-12-10T07:15", "source": "open_meteo", "title": "London", "temperature_c": 11.3, "weather_code": 3, "time_utc": "2026-12-10T07:15"}
-{"id": "Los Angeles:2026-12-10T07:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.7, "weather_code": 0, "time_utc": "2026-12-10T07:15"}
-{"id": "Tokyo:2026-12-10T07:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 6.8, "weather_code": 61, "time_utc": "2026-12-10T07:15"}
-{"id": "Paris:2026-12-10T07:15", "source": "open_meteo", "title": "Paris", "temperature_c": 11.3, "weather_code": 3, "time_utc": "2026-12-10T07:15"}
-{"id": "New York:2026-12-10T08:15", "source": "open_meteo", "title": "New York", "temperature_c": 3.4, "weather_code": 3, "time_utc": "2026-12-10T08:15"}
 {"id": "London:2026-12-10T08:15", "source": "open_meteo", "title": "London", "temperature_c": 11.7, "weather_code": 55, "time_utc": "2026-12-10T08:15"}
-{"id": "Los Angeles:2026-12-10T08:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.4, "weather_code": 0, "time_utc": "2026-12-10T08:15"}
-{"id": "Tokyo:2026-12-10T08:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 6.6, "weather_code": 61, "time_utc": "2026-12-10T08:15"}
-{"id": "Paris:2026-12-10T08:15", "source": "open_meteo", "title": "Paris", "temperature_c": 11.2, "weather_code": 61, "time_utc": "2026-12-10T08:15"}
-{"id": "New York:2026-12-10T19:45", "source": "open_meteo", "title": "New York", "temperature_c": 10.6, "weather_code": 1, "time_utc": "2026-12-10T19:45"}
 {"id": "London:2026-12-10T19:45", "source": "open_meteo", "title": "London", "temperature_c": 11.0, "weather_code": 3, "time_utc": "2026-12-10T19:45"}
-{"id": "Los Angeles:2026-12-10T19:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.1, "weather_code": 0, "time_utc": "2026-12-10T19:45"}
-{"id": "Tokyo:2026-12-10T19:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T19:45"}
-{"id": "Paris:2026-12-10T19:45", "source": "open_meteo", "title": "Paris", "temperature_c": 11.0, "weather_code": 61, "time_utc": "2026-12-10T19:45"}
-{"id": "New York:2026-12-10T20:15", "source": "open_meteo", "title": "New York", "temperature_c": 10.2, "weather_code": 0, "time_utc": "2026-12-10T20:15"}
 {"id": "London:2026-12-10T20:15", "source": "open_meteo", "title": "London", "temperature_c": 10.9, "weather_code": 51, "time_utc": "2026-12-10T20:15"}
-{"id": "Los Angeles:2026-12-10T20:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.9, "weather_code": 0, "time_utc": "2026-12-10T20:15"}
-{"id": "Tokyo:2026-12-10T20:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T20:15"}
-{"id": "Paris:2026-12-10T20:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 61, "time_utc": "2026-12-10T20:15"}
-{"id": "New York:2026-12-10T20:30", "source": "open_meteo", "title": "New York", "temperature_c": 9.9, "weather_code": 0, "time_utc": "2026-12-10T20:30"}
 {"id": "London:2026-12-10T20:30", "source": "open_meteo", "title": "London", "temperature_c": 10.4, "weather_code": 55, "time_utc": "2026-12-10T20:30"}
-{"id": "Los Angeles:2026-12-10T20:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.6, "weather_code": 0, "time_utc": "2026-12-10T20:30"}
-{"id": "Tokyo:2026-12-10T20:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T20:30"}
-{"id": "Paris:2026-12-10T20:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 61, "time_utc": "2026-12-10T20:30"}
-{"id": "New York:2026-12-10T21:00", "source": "open_meteo", "title": "New York", "temperature_c": 9.2, "weather_code": 0, "time_utc": "2026-12-10T21:00"}
 {"id": "London:2026-12-10T21:00", "source": "open_meteo", "title": "London", "temperature_c": 10.1, "weather_code": 55, "time_utc": "2026-12-10T21:00"}
-{"id": "Los Angeles:2026-12-10T21:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.3, "weather_code": 0, "time_utc": "2026-12-10T21:00"}
-{"id": "Tokyo:2026-12-10T21:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T21:00"}
-{"id": "Paris:2026-12-10T21:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 61, "time_utc": "2026-12-10T21:00"}
-{"id": "New York:2026-12-10T21:15", "source": "open_meteo", "title": "New York", "temperature_c": 8.5, "weather_code": 0, "time_utc": "2026-12-10T21:15"}
 {"id": "London:2026-12-10T21:15", "source": "open_meteo", "title": "London", "temperature_c": 10.1, "weather_code": 3, "time_utc": "2026-12-10T21:15"}
-{"id": "Los Angeles:2026-12-10T21:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.6, "weather_code": 0, "time_utc": "2026-12-10T21:15"}
-{"id": "Tokyo:2026-12-10T21:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T21:15"}
-{"id": "Paris:2026-12-10T21:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 3, "time_utc": "2026-12-10T21:15"}
-{"id": "New York:2026-12-10T21:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.3, "weather_code": 0, "time_utc": "2026-12-10T21:45"}
 {"id": "London:2026-12-10T21:45", "source": "open_meteo", "title": "London", "temperature_c": 10.5, "weather_code": 3, "time_utc": "2026-12-10T21:45"}
-{"id": "Los Angeles:2026-12-10T21:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.8, "weather_code": 0, "time_utc": "2026-12-10T21:45"}
-{"id": "Tokyo:2026-12-10T21:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T21:45"}
-{"id": "Paris:2026-12-10T21:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.7, "weather_code": 3, "time_utc": "2026-12-10T21:45"}
-{"id": "New York:2026-12-10T22:00", "source": "open_meteo", "title": "New York", "temperature_c": 6.9, "weather_code": 0, "time_utc": "2026-12-10T22:00"}
 {"id": "London:2026-12-10T22:00", "source": "open_meteo", "title": "London", "temperature_c": 10.5, "weather_code": 3, "time_utc": "2026-12-10T22:00"}
-{"id": "Los Angeles:2026-12-10T22:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.9, "weather_code": 0, "time_utc": "2026-12-10T22:00"}
-{"id": "Tokyo:2026-12-10T22:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.6, "weather_code": 1, "time_utc": "2026-12-10T22:00"}
-{"id": "Paris:2026-12-10T22:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.6, "weather_code": 3, "time_utc": "2026-12-10T22:00"}
-{"id": "New York:2026-12-10T22:15", "source": "open_meteo", "title": "New York", "temperature_c": 6.6, "weather_code": 1, "time_utc": "2026-12-10T22:15"}
 {"id": "London:2026-12-10T22:15", "source": "open_meteo", "title": "London", "temperature_c": 10.5, "weather_code": 3, "time_utc": "2026-12-10T22:15"}
-{"id": "Los Angeles:2026-12-10T22:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.9, "weather_code": 0, "time_utc": "2026-12-10T22:15"}
-{"id": "Tokyo:2026-12-10T22:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.7, "weather_code": 1, "time_utc": "2026-12-10T22:15"}
-{"id": "Paris:2026-12-10T22:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.5, "weather_code": 3, "time_utc": "2026-12-10T22:15"}
-{"id": "New York:2026-12-10T22:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.3, "weather_code": 2, "time_utc": "2026-12-10T22:30"}
 {"id": "London:2026-12-10T22:30", "source": "open_meteo", "title": "London", "temperature_c": 10.7, "weather_code": 3, "time_utc": "2026-12-10T22:30"}
-{"id": "Los Angeles:2026-12-10T22:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.9, "weather_code": 0, "time_utc": "2026-12-10T22:30"}
-{"id": "Tokyo:2026-12-10T22:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.8, "weather_code": 1, "time_utc": "2026-12-10T22:30"}
-{"id": "Paris:2026-12-10T22:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.4, "weather_code": 3, "time_utc": "2026-12-10T22:30"}
-{"id": "New York:2026-12-10T23:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.8, "weather_code": 3, "time_utc": "2026-12-10T23:45"}
 {"id": "London:2026-12-10T23:45", "source": "open_meteo", "title": "London", "temperature_c": 10.8, "weather_code": 3, "time_utc": "2026-12-10T23:45"}
-{"id": "Los Angeles:2026-12-10T23:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.5, "weather_code": 0, "time_utc": "2026-12-10T23:45"}
-{"id": "Tokyo:2026-12-10T23:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 6.8, "weather_code": 1, "time_utc": "2026-12-10T23:45"}
-{"id": "Paris:2026-12-10T23:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.3, "weather_code": 3, "time_utc": "2026-12-10T23:45"}
-{"id": "New York:2026-12-11T00:00", "source": "open_meteo", "title": "New York", "temperature_c": 7.8, "weather_code": 3, "time_utc": "2026-12-11T00:00"}
 {"id": "London:2026-12-11T00:00", "source": "open_meteo", "title": "London", "temperature_c": 10.6, "weather_code": 3, "time_utc": "2026-12-11T00:00"}
-{"id": "Los Angeles:2026-12-11T00:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 25.5, "weather_code": 0, "time_utc": "2026-12-11T00:00"}
-{"id": "Tokyo:2026-12-11T00:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.1, "weather_code": 1, "time_utc": "2026-12-11T00:00"}
-{"id": "Paris:2026-12-11T00:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 3, "time_utc": "2026-12-11T00:00"}
-{"id": "New York:2026-12-11T00:15", "source": "open_meteo", "title": "New York", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T00:15"}
 {"id": "London:2026-12-11T00:15", "source": "open_meteo", "title": "London", "temperature_c": 10.3, "weather_code": 51, "time_utc": "2026-12-11T00:15"}
-{"id": "Los Angeles:2026-12-11T00:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 24.2, "weather_code": 0, "time_utc": "2026-12-11T00:15"}
-{"id": "Tokyo:2026-12-11T00:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.4, "weather_code": 1, "time_utc": "2026-12-11T00:15"}
-{"id": "Paris:2026-12-11T00:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 3, "time_utc": "2026-12-11T00:15"}
-{"id": "New York:2026-12-11T00:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.1, "weather_code": 3, "time_utc": "2026-12-11T00:30"}
 {"id": "London:2026-12-11T00:30", "source": "open_meteo", "title": "London", "temperature_c": 9.8, "weather_code": 51, "time_utc": "2026-12-11T00:30"}
-{"id": "Los Angeles:2026-12-11T00:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 21.8, "weather_code": 0, "time_utc": "2026-12-11T00:30"}
-{"id": "Tokyo:2026-12-11T00:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.8, "weather_code": 1, "time_utc": "2026-12-11T00:30"}
-{"id": "Paris:2026-12-11T00:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 3, "time_utc": "2026-12-11T00:30"}
-{"id": "New York:2026-12-11T00:45", "source": "open_meteo", "title": "New York", "temperature_c": 5.9, "weather_code": 3, "time_utc": "2026-12-11T00:45"}
 {"id": "London:2026-12-11T00:45", "source": "open_meteo", "title": "London", "temperature_c": 9.3, "weather_code": 51, "time_utc": "2026-12-11T00:45"}
-{"id": "Los Angeles:2026-12-11T00:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 20.6, "weather_code": 0, "time_utc": "2026-12-11T00:45"}
-{"id": "Tokyo:2026-12-11T00:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 8.1, "weather_code": 1, "time_utc": "2026-12-11T00:45"}
-{"id": "Paris:2026-12-11T00:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 2, "time_utc": "2026-12-11T00:45"}
-{"id": "New York:2026-12-11T01:00", "source": "open_meteo", "title": "New York", "temperature_c": 5.6, "weather_code": 1, "time_utc": "2026-12-11T01:00"}
 {"id": "London:2026-12-11T01:00", "source": "open_meteo", "title": "London", "temperature_c": 8.9, "weather_code": 51, "time_utc": "2026-12-11T01:00"}
-{"id": "Los Angeles:2026-12-11T01:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 19.7, "weather_code": 0, "time_utc": "2026-12-11T01:00"}
-{"id": "Tokyo:2026-12-11T01:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 8.4, "weather_code": 1, "time_utc": "2026-12-11T01:00"}
-{"id": "Paris:2026-12-11T01:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.1, "weather_code": 2, "time_utc": "2026-12-11T01:00"}
-{"id": "New York:2026-12-11T01:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.6, "weather_code": 1, "time_utc": "2026-12-11T01:15"}
 {"id": "London:2026-12-11T01:15", "source": "open_meteo", "title": "London", "temperature_c": 8.6, "weather_code": 51, "time_utc": "2026-12-11T01:15"}
-{"id": "Los Angeles:2026-12-11T01:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.9, "weather_code": 0, "time_utc": "2026-12-11T01:15"}
-{"id": "Tokyo:2026-12-11T01:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 8.7, "weather_code": 1, "time_utc": "2026-12-11T01:15"}
-{"id": "Paris:2026-12-11T01:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.1, "weather_code": 2, "time_utc": "2026-12-11T01:15"}
-{"id": "New York:2026-12-11T01:30", "source": "open_meteo", "title": "New York", "temperature_c": 7.7, "weather_code": 2, "time_utc": "2026-12-11T01:30"}
 {"id": "London:2026-12-11T01:30", "source": "open_meteo", "title": "London", "temperature_c": 8.4, "weather_code": 51, "time_utc": "2026-12-11T01:30"}
-{"id": "Los Angeles:2026-12-11T01:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.7, "weather_code": 0, "time_utc": "2026-12-11T01:30"}
-{"id": "Tokyo:2026-12-11T01:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.0, "weather_code": 1, "time_utc": "2026-12-11T01:30"}
-{"id": "Paris:2026-12-11T01:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 2, "time_utc": "2026-12-11T01:30"}
-{"id": "New York:2026-12-11T01:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.6, "weather_code": 3, "time_utc": "2026-12-11T01:45"}
 {"id": "London:2026-12-11T01:45", "source": "open_meteo", "title": "London", "temperature_c": 8.2, "weather_code": 51, "time_utc": "2026-12-11T01:45"}
-{"id": "Los Angeles:2026-12-11T01:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.3, "weather_code": 0, "time_utc": "2026-12-11T01:45"}
-{"id": "Tokyo:2026-12-11T01:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.3, "weather_code": 1, "time_utc": "2026-12-11T01:45"}
-{"id": "Paris:2026-12-11T01:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.9, "weather_code": 2, "time_utc": "2026-12-11T01:45"}
-{"id": "New York:2026-12-11T02:00", "source": "open_meteo", "title": "New York", "temperature_c": 7.5, "weather_code": 3, "time_utc": "2026-12-11T02:00"}
 {"id": "London:2026-12-11T02:00", "source": "open_meteo", "title": "London", "temperature_c": 8.4, "weather_code": 3, "time_utc": "2026-12-11T02:00"}
-{"id": "Los Angeles:2026-12-11T02:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.0, "weather_code": 0, "time_utc": "2026-12-11T02:00"}
-{"id": "Tokyo:2026-12-11T02:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.6, "weather_code": 1, "time_utc": "2026-12-11T02:00"}
-{"id": "Paris:2026-12-11T02:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:00"}
-{"id": "New York:2026-12-11T02:15", "source": "open_meteo", "title": "New York", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T02:15"}
 {"id": "London:2026-12-11T02:15", "source": "open_meteo", "title": "London", "temperature_c": 7.9, "weather_code": 3, "time_utc": "2026-12-11T02:15"}
-{"id": "Los Angeles:2026-12-11T02:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.7, "weather_code": 0, "time_utc": "2026-12-11T02:15"}
-{"id": "Tokyo:2026-12-11T02:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.9, "weather_code": 1, "time_utc": "2026-12-11T02:15"}
-{"id": "Paris:2026-12-11T02:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:15"}
-{"id": "New York:2026-12-11T02:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.8, "weather_code": 3, "time_utc": "2026-12-11T02:30"}
 {"id": "London:2026-12-11T02:30", "source": "open_meteo", "title": "London", "temperature_c": 7.9, "weather_code": 3, "time_utc": "2026-12-11T02:30"}
-{"id": "Los Angeles:2026-12-11T02:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.0, "weather_code": 0, "time_utc": "2026-12-11T02:30"}
-{"id": "Tokyo:2026-12-11T02:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.2, "weather_code": 1, "time_utc": "2026-12-11T02:30"}
-{"id": "Paris:2026-12-11T02:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:30"}
-{"id": "New York:2026-12-11T02:45", "source": "open_meteo", "title": "New York", "temperature_c": 6.9, "weather_code": 3, "time_utc": "2026-12-11T02:45"}
 {"id": "London:2026-12-11T02:45", "source": "open_meteo", "title": "London", "temperature_c": 7.9, "weather_code": 3, "time_utc": "2026-12-11T02:45"}
-{"id": "Los Angeles:2026-12-11T02:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.9, "weather_code": 0, "time_utc": "2026-12-11T02:45"}
-{"id": "Tokyo:2026-12-11T02:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.5, "weather_code": 0, "time_utc": "2026-12-11T02:45"}
-{"id": "Paris:2026-12-11T02:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:45"}
-{"id": "New York:2026-12-11T03:00", "source": "open_meteo", "title": "New York", "temperature_c": 6.9, "weather_code": 2, "time_utc": "2026-12-11T03:00"}
 {"id": "London:2026-12-11T03:00", "source": "open_meteo", "title": "London", "temperature_c": 7.9, "weather_code": 3, "time_utc": "2026-12-11T03:00"}
-{"id": "Los Angeles:2026-12-11T03:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.7, "weather_code": 0, "time_utc": "2026-12-11T03:00"}
-{"id": "Tokyo:2026-12-11T03:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.8, "weather_code": 0, "time_utc": "2026-12-11T03:00"}
-{"id": "Paris:2026-12-11T03:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T03:00"}
-{"id": "New York:2026-12-11T03:15", "source": "open_meteo", "title": "New York", "temperature_c": 6.6, "weather_code": 3, "time_utc": "2026-12-11T03:15"}
 {"id": "London:2026-12-11T03:15", "source": "open_meteo", "title": "London", "temperature_c": 7.7, "weather_code": 3, "time_utc": "2026-12-11T03:15"}
-{"id": "Los Angeles:2026-12-11T03:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.4, "weather_code": 0, "time_utc": "2026-12-11T03:15"}
-{"id": "Tokyo:2026-12-11T03:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.1, "weather_code": 0, "time_utc": "2026-12-11T03:15"}
-{"id": "Paris:2026-12-11T03:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T03:15"}
-{"id": "New York:2026-12-11T03:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.7, "weather_code": 3, "time_utc": "2026-12-11T03:30"}
 {"id": "London:2026-12-11T03:30", "source": "open_meteo", "title": "London", "temperature_c": 7.6, "weather_code": 3, "time_utc": "2026-12-11T03:30"}
-{"id": "Los Angeles:2026-12-11T03:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.1, "weather_code": 0, "time_utc": "2026-12-11T03:30"}
-{"id": "Tokyo:2026-12-11T03:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.4, "weather_code": 0, "time_utc": "2026-12-11T03:30"}
-{"id": "Paris:2026-12-11T03:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T03:30"}
-{"id": "New York:2026-12-11T03:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.2, "weather_code": 3, "time_utc": "2026-12-11T03:45"}
 {"id": "London:2026-12-11T03:45", "source": "open_meteo", "title": "London", "temperature_c": 7.5, "weather_code": 3, "time_utc": "2026-12-11T03:45"}
-{"id": "Los Angeles:2026-12-11T03:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.6, "weather_code": 0, "time_utc": "2026-12-11T03:45"}
-{"id": "Tokyo:2026-12-11T03:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.6, "weather_code": 0, "time_utc": "2026-12-11T03:45"}
-{"id": "Paris:2026-12-11T03:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T03:45"}
-{"id": "New York:2026-12-11T04:00", "source": "open_meteo", "title": "New York", "temperature_c": 7.0, "weather_code": 3, "time_utc": "2026-12-11T04:00"}
 {"id": "London:2026-12-11T04:00", "source": "open_meteo", "title": "London", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T04:00"}
-{"id": "Los Angeles:2026-12-11T04:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.4, "weather_code": 0, "time_utc": "2026-12-11T04:00"}
-{"id": "Tokyo:2026-12-11T04:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.8, "weather_code": 0, "time_utc": "2026-12-11T04:00"}
-{"id": "Paris:2026-12-11T04:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T04:00"}
-{"id": "New York:2026-12-11T04:15", "source": "open_meteo", "title": "New York", "temperature_c": 6.8, "weather_code": 3, "time_utc": "2026-12-11T04:15"}
 {"id": "London:2026-12-11T04:15", "source": "open_meteo", "title": "London", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T04:15"}
-{"id": "Los Angeles:2026-12-11T04:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.5, "weather_code": 0, "time_utc": "2026-12-11T04:15"}
-{"id": "Tokyo:2026-12-11T04:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.0, "weather_code": 0, "time_utc": "2026-12-11T04:15"}
-{"id": "Paris:2026-12-11T04:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T04:15"}
-{"id": "New York:2026-12-11T04:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.6, "weather_code": 3, "time_utc": "2026-12-11T04:30"}
 {"id": "London:2026-12-11T04:30", "source": "open_meteo", "title": "London", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T04:30"}
-{"id": "Los Angeles:2026-12-11T04:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.0, "weather_code": 0, "time_utc": "2026-12-11T04:30"}
-{"id": "Tokyo:2026-12-11T04:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.2, "weather_code": 0, "time_utc": "2026-12-11T04:30"}
-{"id": "Paris:2026-12-11T04:30", "source": "open_meteo", "title": "Paris", "temperature_c": 9.9, "weather_code": 3, "time_utc": "2026-12-11T04:30"}
-{"id": "New York:2026-12-11T04:45", "source": "open_meteo", "title": "New York", "temperature_c": 6.1, "weather_code": 1, "time_utc": "2026-12-11T04:45"}
 {"id": "London:2026-12-11T04:45", "source": "open_meteo", "title": "London", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T04:45"}
-{"id": "Los Angeles:2026-12-11T04:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.0, "weather_code": 0, "time_utc": "2026-12-11T04:45"}
-{"id": "Tokyo:2026-12-11T04:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.3, "weather_code": 0, "time_utc": "2026-12-11T04:45"}
-{"id": "Paris:2026-12-11T04:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.8, "weather_code": 3, "time_utc": "2026-12-11T04:45"}
-{"id": "New York:2026-12-11T05:00", "source": "open_meteo", "title": "New York", "temperature_c": 5.8, "weather_code": 0, "time_utc": "2026-12-11T05:00"}
 {"id": "London:2026-12-11T05:00", "source": "open_meteo", "title": "London", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T05:00"}
-{"id": "Los Angeles:2026-12-11T05:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.8, "weather_code": 0, "time_utc": "2026-12-11T05:00"}
-{"id": "Tokyo:2026-12-11T05:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.4, "weather_code": 1, "time_utc": "2026-12-11T05:00"}
-{"id": "Paris:2026-12-11T05:00", "source": "open_meteo", "title": "Paris", "temperature_c": 9.6, "weather_code": 3, "time_utc": "2026-12-11T05:00"}
-{"id": "New York:2026-12-11T05:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-11T05:15"}
 {"id": "London:2026-12-11T05:15", "source": "open_meteo", "title": "London", "temperature_c": 7.1, "weather_code": 3, "time_utc": "2026-12-11T05:15"}
-{"id": "Los Angeles:2026-12-11T05:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.8, "weather_code": 0, "time_utc": "2026-12-11T05:15"}
-{"id": "Tokyo:2026-12-11T05:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.3, "weather_code": 2, "time_utc": "2026-12-11T05:15"}
-{"id": "Paris:2026-12-11T05:15", "source": "open_meteo", "title": "Paris", "temperature_c": 9.5, "weather_code": 3, "time_utc": "2026-12-11T05:15"}
-{"id": "New York:2026-12-11T05:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.3, "weather_code": 1, "time_utc": "2026-12-11T05:30"}
 {"id": "London:2026-12-11T05:30", "source": "open_meteo", "title": "London", "temperature_c": 7.1, "weather_code": 3, "time_utc": "2026-12-11T05:30"}
-{"id": "Los Angeles:2026-12-11T05:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.0, "weather_code": 0, "time_utc": "2026-12-11T05:30"}
-{"id": "Tokyo:2026-12-11T05:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.2, "weather_code": 2, "time_utc": "2026-12-11T05:30"}
-{"id": "Paris:2026-12-11T05:30", "source": "open_meteo", "title": "Paris", "temperature_c": 9.5, "weather_code": 3, "time_utc": "2026-12-11T05:30"}
-{"id": "New York:2026-12-11T05:45", "source": "open_meteo", "title": "New York", "temperature_c": 6.0, "weather_code": 3, "time_utc": "2026-12-11T05:45"}
 {"id": "London:2026-12-11T05:45", "source": "open_meteo", "title": "London", "temperature_c": 7.1, "weather_code": 3, "time_utc": "2026-12-11T05:45"}
-{"id": "Los Angeles:2026-12-11T05:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.9, "weather_code": 0, "time_utc": "2026-12-11T05:45"}
-{"id": "Tokyo:2026-12-11T05:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.2, "weather_code": 2, "time_utc": "2026-12-11T05:45"}
-{"id": "Paris:2026-12-11T05:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.5, "weather_code": 3, "time_utc": "2026-12-11T05:45"}
-{"id": "New York:2026-12-11T06:00", "source": "open_meteo", "title": "New York", "temperature_c": 6.0, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
 {"id": "London:2026-12-11T06:00", "source": "open_meteo", "title": "London", "temperature_c": 7.0, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
-{"id": "Los Angeles:2026-12-11T06:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.6, "weather_code": 0, "time_utc": "2026-12-11T06:00"}
-{"id": "Tokyo:2026-12-11T06:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.1, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
-{"id": "Paris:2026-12-11T06:00", "source": "open_meteo", "title": "Paris", "temperature_c": 9.6, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
-{"id": "New York:2026-12-11T08:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.5, "weather_code": 3, "time_utc": "2026-12-11T08:15"}
 {"id": "London:2026-12-11T08:15", "source": "open_meteo", "title": "London", "temperature_c": 6.0, "weather_code": 1, "time_utc": "2026-12-11T08:15"}
-{"id": "Los Angeles:2026-12-11T08:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.4, "weather_code": 0, "time_utc": "2026-12-11T08:15"}
-{"id": "Tokyo:2026-12-11T08:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.3, "weather_code": 2, "time_utc": "2026-12-11T08:15"}
-{"id": "Paris:2026-12-11T08:15", "source": "open_meteo", "title": "Paris", "temperature_c": 9.3, "weather_code": 3, "time_utc": "2026-12-11T08:15"}
-{"id": "New York:2026-12-11T09:30", "source": "open_meteo", "title": "New York", "temperature_c": 5.5, "weather_code": 3, "time_utc": "2026-12-11T09:30"}
 {"id": "London:2026-12-11T09:30", "source": "open_meteo", "title": "London", "temperature_c": 6.0, "weather_code": 1, "time_utc": "2026-12-11T09:30"}
-{"id": "Los Angeles:2026-12-11T09:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.1, "weather_code": 0, "time_utc": "2026-12-11T09:30"}
-{"id": "Tokyo:2026-12-11T09:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.8, "weather_code": 2, "time_utc": "2026-12-11T09:30"}
-{"id": "Paris:2026-12-11T09:30", "source": "open_meteo", "title": "Paris", "temperature_c": 9.3, "weather_code": 3, "time_utc": "2026-12-11T09:30"}
-{"id": "New York:2026-12-11T09:45", "source": "open_meteo", "title": "New York", "temperature_c": 5.4, "weather_code": 3, "time_utc": "2026-12-11T09:45"}
 {"id": "London:2026-12-11T09:45", "source": "open_meteo", "title": "London", "temperature_c": 6.0, "weather_code": 1, "time_utc": "2026-12-11T09:45"}
-{"id": "Los Angeles:2026-12-11T09:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.0, "weather_code": 0, "time_utc": "2026-12-11T09:45"}
-{"id": "Tokyo:2026-12-11T09:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.8, "weather_code": 2, "time_utc": "2026-12-11T09:45"}
-{"id": "Paris:2026-12-11T09:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.2, "weather_code": 61, "time_utc": "2026-12-11T09:45"}
-{"id": "New York:2026-12-11T10:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.1, "weather_code": 3, "time_utc": "2026-12-11T10:15"}
 {"id": "London:2026-12-11T10:15", "source": "open_meteo", "title": "London", "temperature_c": 6.0, "weather_code": 2, "time_utc": "2026-12-11T10:15"}
+{"id": "Los Angeles:2026-12-10T06:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T06:45"}
+{"id": "Los Angeles:2026-12-10T07:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.7, "weather_code": 0, "time_utc": "2026-12-10T07:15"}
+{"id": "Los Angeles:2026-12-10T08:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.4, "weather_code": 0, "time_utc": "2026-12-10T08:15"}
+{"id": "Los Angeles:2026-12-10T19:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.1, "weather_code": 0, "time_utc": "2026-12-10T19:45"}
+{"id": "Los Angeles:2026-12-10T20:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.9, "weather_code": 0, "time_utc": "2026-12-10T20:15"}
+{"id": "Los Angeles:2026-12-10T20:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.6, "weather_code": 0, "time_utc": "2026-12-10T20:30"}
+{"id": "Los Angeles:2026-12-10T21:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.3, "weather_code": 0, "time_utc": "2026-12-10T21:00"}
+{"id": "Los Angeles:2026-12-10T21:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.6, "weather_code": 0, "time_utc": "2026-12-10T21:15"}
+{"id": "Los Angeles:2026-12-10T21:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.8, "weather_code": 0, "time_utc": "2026-12-10T21:45"}
+{"id": "Los Angeles:2026-12-10T22:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.9, "weather_code": 0, "time_utc": "2026-12-10T22:00"}
+{"id": "Los Angeles:2026-12-10T22:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.9, "weather_code": 0, "time_utc": "2026-12-10T22:15"}
+{"id": "Los Angeles:2026-12-10T22:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 27.9, "weather_code": 0, "time_utc": "2026-12-10T22:30"}
+{"id": "Los Angeles:2026-12-10T23:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 26.5, "weather_code": 0, "time_utc": "2026-12-10T23:45"}
+{"id": "Los Angeles:2026-12-11T00:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 25.5, "weather_code": 0, "time_utc": "2026-12-11T00:00"}
+{"id": "Los Angeles:2026-12-11T00:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 24.2, "weather_code": 0, "time_utc": "2026-12-11T00:15"}
+{"id": "Los Angeles:2026-12-11T00:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 21.8, "weather_code": 0, "time_utc": "2026-12-11T00:30"}
+{"id": "Los Angeles:2026-12-11T00:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 20.6, "weather_code": 0, "time_utc": "2026-12-11T00:45"}
+{"id": "Los Angeles:2026-12-11T01:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 19.7, "weather_code": 0, "time_utc": "2026-12-11T01:00"}
+{"id": "Los Angeles:2026-12-11T01:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.9, "weather_code": 0, "time_utc": "2026-12-11T01:15"}
+{"id": "Los Angeles:2026-12-11T01:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.7, "weather_code": 0, "time_utc": "2026-12-11T01:30"}
+{"id": "Los Angeles:2026-12-11T01:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.3, "weather_code": 0, "time_utc": "2026-12-11T01:45"}
+{"id": "Los Angeles:2026-12-11T02:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.0, "weather_code": 0, "time_utc": "2026-12-11T02:00"}
+{"id": "Los Angeles:2026-12-11T02:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.7, "weather_code": 0, "time_utc": "2026-12-11T02:15"}
+{"id": "Los Angeles:2026-12-11T02:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 18.0, "weather_code": 0, "time_utc": "2026-12-11T02:30"}
+{"id": "Los Angeles:2026-12-11T02:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.9, "weather_code": 0, "time_utc": "2026-12-11T02:45"}
+{"id": "Los Angeles:2026-12-11T03:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.7, "weather_code": 0, "time_utc": "2026-12-11T03:00"}
+{"id": "Los Angeles:2026-12-11T03:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.4, "weather_code": 0, "time_utc": "2026-12-11T03:15"}
+{"id": "Los Angeles:2026-12-11T03:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 17.1, "weather_code": 0, "time_utc": "2026-12-11T03:30"}
+{"id": "Los Angeles:2026-12-11T03:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.6, "weather_code": 0, "time_utc": "2026-12-11T03:45"}
+{"id": "Los Angeles:2026-12-11T04:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.4, "weather_code": 0, "time_utc": "2026-12-11T04:00"}
+{"id": "Los Angeles:2026-12-11T04:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.5, "weather_code": 0, "time_utc": "2026-12-11T04:15"}
+{"id": "Los Angeles:2026-12-11T04:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.0, "weather_code": 0, "time_utc": "2026-12-11T04:30"}
+{"id": "Los Angeles:2026-12-11T04:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 16.0, "weather_code": 0, "time_utc": "2026-12-11T04:45"}
+{"id": "Los Angeles:2026-12-11T05:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.8, "weather_code": 0, "time_utc": "2026-12-11T05:00"}
+{"id": "Los Angeles:2026-12-11T05:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.8, "weather_code": 0, "time_utc": "2026-12-11T05:15"}
+{"id": "Los Angeles:2026-12-11T05:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.0, "weather_code": 0, "time_utc": "2026-12-11T05:30"}
+{"id": "Los Angeles:2026-12-11T05:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.9, "weather_code": 0, "time_utc": "2026-12-11T05:45"}
+{"id": "Los Angeles:2026-12-11T06:00", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 14.6, "weather_code": 0, "time_utc": "2026-12-11T06:00"}
+{"id": "Los Angeles:2026-12-11T08:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.4, "weather_code": 0, "time_utc": "2026-12-11T08:15"}
+{"id": "Los Angeles:2026-12-11T09:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.1, "weather_code": 0, "time_utc": "2026-12-11T09:30"}
+{"id": "Los Angeles:2026-12-11T09:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 13.0, "weather_code": 0, "time_utc": "2026-12-11T09:45"}
 {"id": "Los Angeles:2026-12-11T10:15", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 12.6, "weather_code": 0, "time_utc": "2026-12-11T10:15"}
-{"id": "Tokyo:2026-12-11T10:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.7, "weather_code": 2, "time_utc": "2026-12-11T10:15"}
+{"id": "New York:2026-12-10T06:45", "source": "open_meteo", "title": "New York", "temperature_c": 3.0, "weather_code": 3, "time_utc": "2026-12-10T06:45"}
+{"id": "New York:2026-12-10T07:15", "source": "open_meteo", "title": "New York", "temperature_c": 2.8, "weather_code": 3, "time_utc": "2026-12-10T07:15"}
+{"id": "New York:2026-12-10T08:15", "source": "open_meteo", "title": "New York", "temperature_c": 3.4, "weather_code": 3, "time_utc": "2026-12-10T08:15"}
+{"id": "New York:2026-12-10T19:45", "source": "open_meteo", "title": "New York", "temperature_c": 10.6, "weather_code": 1, "time_utc": "2026-12-10T19:45"}
+{"id": "New York:2026-12-10T20:15", "source": "open_meteo", "title": "New York", "temperature_c": 10.2, "weather_code": 0, "time_utc": "2026-12-10T20:15"}
+{"id": "New York:2026-12-10T20:30", "source": "open_meteo", "title": "New York", "temperature_c": 9.9, "weather_code": 0, "time_utc": "2026-12-10T20:30"}
+{"id": "New York:2026-12-10T21:00", "source": "open_meteo", "title": "New York", "temperature_c": 9.2, "weather_code": 0, "time_utc": "2026-12-10T21:00"}
+{"id": "New York:2026-12-10T21:15", "source": "open_meteo", "title": "New York", "temperature_c": 8.5, "weather_code": 0, "time_utc": "2026-12-10T21:15"}
+{"id": "New York:2026-12-10T21:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.3, "weather_code": 0, "time_utc": "2026-12-10T21:45"}
+{"id": "New York:2026-12-10T22:00", "source": "open_meteo", "title": "New York", "temperature_c": 6.9, "weather_code": 0, "time_utc": "2026-12-10T22:00"}
+{"id": "New York:2026-12-10T22:15", "source": "open_meteo", "title": "New York", "temperature_c": 6.6, "weather_code": 1, "time_utc": "2026-12-10T22:15"}
+{"id": "New York:2026-12-10T22:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.3, "weather_code": 2, "time_utc": "2026-12-10T22:30"}
+{"id": "New York:2026-12-10T23:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.8, "weather_code": 3, "time_utc": "2026-12-10T23:45"}
+{"id": "New York:2026-12-11T00:00", "source": "open_meteo", "title": "New York", "temperature_c": 7.8, "weather_code": 3, "time_utc": "2026-12-11T00:00"}
+{"id": "New York:2026-12-11T00:15", "source": "open_meteo", "title": "New York", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T00:15"}
+{"id": "New York:2026-12-11T00:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.1, "weather_code": 3, "time_utc": "2026-12-11T00:30"}
+{"id": "New York:2026-12-11T00:45", "source": "open_meteo", "title": "New York", "temperature_c": 5.9, "weather_code": 3, "time_utc": "2026-12-11T00:45"}
+{"id": "New York:2026-12-11T01:00", "source": "open_meteo", "title": "New York", "temperature_c": 5.6, "weather_code": 1, "time_utc": "2026-12-11T01:00"}
+{"id": "New York:2026-12-11T01:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.6, "weather_code": 1, "time_utc": "2026-12-11T01:15"}
+{"id": "New York:2026-12-11T01:30", "source": "open_meteo", "title": "New York", "temperature_c": 7.7, "weather_code": 2, "time_utc": "2026-12-11T01:30"}
+{"id": "New York:2026-12-11T01:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.6, "weather_code": 3, "time_utc": "2026-12-11T01:45"}
+{"id": "New York:2026-12-11T02:00", "source": "open_meteo", "title": "New York", "temperature_c": 7.5, "weather_code": 3, "time_utc": "2026-12-11T02:00"}
+{"id": "New York:2026-12-11T02:15", "source": "open_meteo", "title": "New York", "temperature_c": 7.4, "weather_code": 3, "time_utc": "2026-12-11T02:15"}
+{"id": "New York:2026-12-11T02:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.8, "weather_code": 3, "time_utc": "2026-12-11T02:30"}
+{"id": "New York:2026-12-11T02:45", "source": "open_meteo", "title": "New York", "temperature_c": 6.9, "weather_code": 3, "time_utc": "2026-12-11T02:45"}
+{"id": "New York:2026-12-11T03:00", "source": "open_meteo", "title": "New York", "temperature_c": 6.9, "weather_code": 2, "time_utc": "2026-12-11T03:00"}
+{"id": "New York:2026-12-11T03:15", "source": "open_meteo", "title": "New York", "temperature_c": 6.6, "weather_code": 3, "time_utc": "2026-12-11T03:15"}
+{"id": "New York:2026-12-11T03:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.7, "weather_code": 3, "time_utc": "2026-12-11T03:30"}
+{"id": "New York:2026-12-11T03:45", "source": "open_meteo", "title": "New York", "temperature_c": 7.2, "weather_code": 3, "time_utc": "2026-12-11T03:45"}
+{"id": "New York:2026-12-11T04:00", "source": "open_meteo", "title": "New York", "temperature_c": 7.0, "weather_code": 3, "time_utc": "2026-12-11T04:00"}
+{"id": "New York:2026-12-11T04:15", "source": "open_meteo", "title": "New York", "temperature_c": 6.8, "weather_code": 3, "time_utc": "2026-12-11T04:15"}
+{"id": "New York:2026-12-11T04:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.6, "weather_code": 3, "time_utc": "2026-12-11T04:30"}
+{"id": "New York:2026-12-11T04:45", "source": "open_meteo", "title": "New York", "temperature_c": 6.1, "weather_code": 1, "time_utc": "2026-12-11T04:45"}
+{"id": "New York:2026-12-11T05:00", "source": "open_meteo", "title": "New York", "temperature_c": 5.8, "weather_code": 0, "time_utc": "2026-12-11T05:00"}
+{"id": "New York:2026-12-11T05:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-11T05:15"}
+{"id": "New York:2026-12-11T05:30", "source": "open_meteo", "title": "New York", "temperature_c": 6.3, "weather_code": 1, "time_utc": "2026-12-11T05:30"}
+{"id": "New York:2026-12-11T05:45", "source": "open_meteo", "title": "New York", "temperature_c": 6.0, "weather_code": 3, "time_utc": "2026-12-11T05:45"}
+{"id": "New York:2026-12-11T06:00", "source": "open_meteo", "title": "New York", "temperature_c": 6.0, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
+{"id": "New York:2026-12-11T08:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.5, "weather_code": 3, "time_utc": "2026-12-11T08:15"}
+{"id": "New York:2026-12-11T09:30", "source": "open_meteo", "title": "New York", "temperature_c": 5.5, "weather_code": 3, "time_utc": "2026-12-11T09:30"}
+{"id": "New York:2026-12-11T09:45", "source": "open_meteo", "title": "New York", "temperature_c": 5.4, "weather_code": 3, "time_utc": "2026-12-11T09:45"}
+{"id": "New York:2026-12-11T10:15", "source": "open_meteo", "title": "New York", "temperature_c": 5.1, "weather_code": 3, "time_utc": "2026-12-11T10:15"}
+{"id": "Paris:2026-12-10T06:45", "source": "open_meteo", "title": "Paris", "temperature_c": 11.3, "weather_code": 3, "time_utc": "2026-12-10T06:45"}
+{"id": "Paris:2026-12-10T07:15", "source": "open_meteo", "title": "Paris", "temperature_c": 11.3, "weather_code": 3, "time_utc": "2026-12-10T07:15"}
+{"id": "Paris:2026-12-10T08:15", "source": "open_meteo", "title": "Paris", "temperature_c": 11.2, "weather_code": 61, "time_utc": "2026-12-10T08:15"}
+{"id": "Paris:2026-12-10T19:45", "source": "open_meteo", "title": "Paris", "temperature_c": 11.0, "weather_code": 61, "time_utc": "2026-12-10T19:45"}
+{"id": "Paris:2026-12-10T20:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 61, "time_utc": "2026-12-10T20:15"}
+{"id": "Paris:2026-12-10T20:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 61, "time_utc": "2026-12-10T20:30"}
+{"id": "Paris:2026-12-10T21:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 61, "time_utc": "2026-12-10T21:00"}
+{"id": "Paris:2026-12-10T21:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.8, "weather_code": 3, "time_utc": "2026-12-10T21:15"}
+{"id": "Paris:2026-12-10T21:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.7, "weather_code": 3, "time_utc": "2026-12-10T21:45"}
+{"id": "Paris:2026-12-10T22:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.6, "weather_code": 3, "time_utc": "2026-12-10T22:00"}
+{"id": "Paris:2026-12-10T22:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.5, "weather_code": 3, "time_utc": "2026-12-10T22:15"}
+{"id": "Paris:2026-12-10T22:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.4, "weather_code": 3, "time_utc": "2026-12-10T22:30"}
+{"id": "Paris:2026-12-10T23:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.3, "weather_code": 3, "time_utc": "2026-12-10T23:45"}
+{"id": "Paris:2026-12-11T00:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 3, "time_utc": "2026-12-11T00:00"}
+{"id": "Paris:2026-12-11T00:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 3, "time_utc": "2026-12-11T00:15"}
+{"id": "Paris:2026-12-11T00:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 3, "time_utc": "2026-12-11T00:30"}
+{"id": "Paris:2026-12-11T00:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.2, "weather_code": 2, "time_utc": "2026-12-11T00:45"}
+{"id": "Paris:2026-12-11T01:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.1, "weather_code": 2, "time_utc": "2026-12-11T01:00"}
+{"id": "Paris:2026-12-11T01:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.1, "weather_code": 2, "time_utc": "2026-12-11T01:15"}
+{"id": "Paris:2026-12-11T01:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 2, "time_utc": "2026-12-11T01:30"}
+{"id": "Paris:2026-12-11T01:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.9, "weather_code": 2, "time_utc": "2026-12-11T01:45"}
+{"id": "Paris:2026-12-11T02:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:00"}
+{"id": "Paris:2026-12-11T02:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:15"}
+{"id": "Paris:2026-12-11T02:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:30"}
+{"id": "Paris:2026-12-11T02:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T02:45"}
+{"id": "Paris:2026-12-11T03:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T03:00"}
+{"id": "Paris:2026-12-11T03:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T03:15"}
+{"id": "Paris:2026-12-11T03:30", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T03:30"}
+{"id": "Paris:2026-12-11T03:45", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T03:45"}
+{"id": "Paris:2026-12-11T04:00", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 61, "time_utc": "2026-12-11T04:00"}
+{"id": "Paris:2026-12-11T04:15", "source": "open_meteo", "title": "Paris", "temperature_c": 10.0, "weather_code": 3, "time_utc": "2026-12-11T04:15"}
+{"id": "Paris:2026-12-11T04:30", "source": "open_meteo", "title": "Paris", "temperature_c": 9.9, "weather_code": 3, "time_utc": "2026-12-11T04:30"}
+{"id": "Paris:2026-12-11T04:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.8, "weather_code": 3, "time_utc": "2026-12-11T04:45"}
+{"id": "Paris:2026-12-11T05:00", "source": "open_meteo", "title": "Paris", "temperature_c": 9.6, "weather_code": 3, "time_utc": "2026-12-11T05:00"}
+{"id": "Paris:2026-12-11T05:15", "source": "open_meteo", "title": "Paris", "temperature_c": 9.5, "weather_code": 3, "time_utc": "2026-12-11T05:15"}
+{"id": "Paris:2026-12-11T05:30", "source": "open_meteo", "title": "Paris", "temperature_c": 9.5, "weather_code": 3, "time_utc": "2026-12-11T05:30"}
+{"id": "Paris:2026-12-11T05:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.5, "weather_code": 3, "time_utc": "2026-12-11T05:45"}
+{"id": "Paris:2026-12-11T06:00", "source": "open_meteo", "title": "Paris", "temperature_c": 9.6, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
+{"id": "Paris:2026-12-11T08:15", "source": "open_meteo", "title": "Paris", "temperature_c": 9.3, "weather_code": 3, "time_utc": "2026-12-11T08:15"}
+{"id": "Paris:2026-12-11T09:30", "source": "open_meteo", "title": "Paris", "temperature_c": 9.3, "weather_code": 3, "time_utc": "2026-12-11T09:30"}
+{"id": "Paris:2026-12-11T09:45", "source": "open_meteo", "title": "Paris", "temperature_c": 9.2, "weather_code": 61, "time_utc": "2026-12-11T09:45"}
 {"id": "Paris:2026-12-11T10:15", "source": "open_meteo", "title": "Paris", "temperature_c": 9.3, "weather_code": 61, "time_utc": "2026-12-11T10:15"}
+{"id": "Tokyo:2026-12-10T06:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.0, "weather_code": 61, "time_utc": "2026-12-10T06:45"}
+{"id": "Tokyo:2026-12-10T07:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 6.8, "weather_code": 61, "time_utc": "2026-12-10T07:15"}
+{"id": "Tokyo:2026-12-10T08:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 6.6, "weather_code": 61, "time_utc": "2026-12-10T08:15"}
+{"id": "Tokyo:2026-12-10T19:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T19:45"}
+{"id": "Tokyo:2026-12-10T20:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T20:15"}
+{"id": "Tokyo:2026-12-10T20:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T20:30"}
+{"id": "Tokyo:2026-12-10T21:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T21:00"}
+{"id": "Tokyo:2026-12-10T21:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T21:15"}
+{"id": "Tokyo:2026-12-10T21:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.5, "weather_code": 1, "time_utc": "2026-12-10T21:45"}
+{"id": "Tokyo:2026-12-10T22:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.6, "weather_code": 1, "time_utc": "2026-12-10T22:00"}
+{"id": "Tokyo:2026-12-10T22:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.7, "weather_code": 1, "time_utc": "2026-12-10T22:15"}
+{"id": "Tokyo:2026-12-10T22:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 5.8, "weather_code": 1, "time_utc": "2026-12-10T22:30"}
+{"id": "Tokyo:2026-12-10T23:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 6.8, "weather_code": 1, "time_utc": "2026-12-10T23:45"}
+{"id": "Tokyo:2026-12-11T00:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.1, "weather_code": 1, "time_utc": "2026-12-11T00:00"}
+{"id": "Tokyo:2026-12-11T00:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.4, "weather_code": 1, "time_utc": "2026-12-11T00:15"}
+{"id": "Tokyo:2026-12-11T00:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 7.8, "weather_code": 1, "time_utc": "2026-12-11T00:30"}
+{"id": "Tokyo:2026-12-11T00:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 8.1, "weather_code": 1, "time_utc": "2026-12-11T00:45"}
+{"id": "Tokyo:2026-12-11T01:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 8.4, "weather_code": 1, "time_utc": "2026-12-11T01:00"}
+{"id": "Tokyo:2026-12-11T01:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 8.7, "weather_code": 1, "time_utc": "2026-12-11T01:15"}
+{"id": "Tokyo:2026-12-11T01:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.0, "weather_code": 1, "time_utc": "2026-12-11T01:30"}
+{"id": "Tokyo:2026-12-11T01:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.3, "weather_code": 1, "time_utc": "2026-12-11T01:45"}
+{"id": "Tokyo:2026-12-11T02:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.6, "weather_code": 1, "time_utc": "2026-12-11T02:00"}
+{"id": "Tokyo:2026-12-11T02:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 9.9, "weather_code": 1, "time_utc": "2026-12-11T02:15"}
+{"id": "Tokyo:2026-12-11T02:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.2, "weather_code": 1, "time_utc": "2026-12-11T02:30"}
+{"id": "Tokyo:2026-12-11T02:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.5, "weather_code": 0, "time_utc": "2026-12-11T02:45"}
+{"id": "Tokyo:2026-12-11T03:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.8, "weather_code": 0, "time_utc": "2026-12-11T03:00"}
+{"id": "Tokyo:2026-12-11T03:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.1, "weather_code": 0, "time_utc": "2026-12-11T03:15"}
+{"id": "Tokyo:2026-12-11T03:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.4, "weather_code": 0, "time_utc": "2026-12-11T03:30"}
+{"id": "Tokyo:2026-12-11T03:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.6, "weather_code": 0, "time_utc": "2026-12-11T03:45"}
+{"id": "Tokyo:2026-12-11T04:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.8, "weather_code": 0, "time_utc": "2026-12-11T04:00"}
+{"id": "Tokyo:2026-12-11T04:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.0, "weather_code": 0, "time_utc": "2026-12-11T04:15"}
+{"id": "Tokyo:2026-12-11T04:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.2, "weather_code": 0, "time_utc": "2026-12-11T04:30"}
+{"id": "Tokyo:2026-12-11T04:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.3, "weather_code": 0, "time_utc": "2026-12-11T04:45"}
+{"id": "Tokyo:2026-12-11T05:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.4, "weather_code": 1, "time_utc": "2026-12-11T05:00"}
+{"id": "Tokyo:2026-12-11T05:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.3, "weather_code": 2, "time_utc": "2026-12-11T05:15"}
+{"id": "Tokyo:2026-12-11T05:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.2, "weather_code": 2, "time_utc": "2026-12-11T05:30"}
+{"id": "Tokyo:2026-12-11T05:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.2, "weather_code": 2, "time_utc": "2026-12-11T05:45"}
+{"id": "Tokyo:2026-12-11T06:00", "source": "open_meteo", "title": "Tokyo", "temperature_c": 12.1, "weather_code": 3, "time_utc": "2026-12-11T06:00"}
+{"id": "Tokyo:2026-12-11T08:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 11.3, "weather_code": 2, "time_utc": "2026-12-11T08:15"}
+{"id": "Tokyo:2026-12-11T09:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.8, "weather_code": 2, "time_utc": "2026-12-11T09:30"}
+{"id": "Tokyo:2026-12-11T09:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.8, "weather_code": 2, "time_utc": "2026-12-11T09:45"}
+{"id": "Tokyo:2026-12-11T10:15", "source": "open_meteo", "title": "Tokyo", "temperature_c": 10.7, "weather_code": 2, "time_utc": "2026-12-11T10:15"}
+{"id": "chicago:2026-12-10T05:45", "source": "open_meteo", "title": "chicago", "temperature_c": -0.1, "weather_code": 0, "time_utc": "2026-12-10T05:45"}
+{"id": "chicago:2026-12-10T06:00", "source": "open_meteo", "title": "chicago", "temperature_c": -0.1, "weather_code": 0, "time_utc": "2026-12-10T06:00"}
+{"id": "chicago:2026-12-10T06:15", "source": "open_meteo", "title": "chicago", "temperature_c": -0.1, "weather_code": 0, "time_utc": "2026-12-10T06:15"}
+{"id": "chicago:2026-12-10T06:30", "source": "open_meteo", "title": "chicago", "temperature_c": -0.2, "weather_code": 1, "time_utc": "2026-12-10T06:30"}
+{"id": "london:2026-12-10T05:45", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 53, "time_utc": "2026-12-10T05:45"}
+{"id": "london:2026-12-10T06:00", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 53, "time_utc": "2026-12-10T06:00"}
+{"id": "london:2026-12-10T06:15", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 51, "time_utc": "2026-12-10T06:15"}
+{"id": "london:2026-12-10T06:30", "source": "open_meteo", "title": "london", "temperature_c": 11.2, "weather_code": 51, "time_utc": "2026-12-10T06:30"}
+{"id": "los_angeles:2026-12-10T05:45", "source": "open_meteo", "title": "los angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T05:45"}
+{"id": "los_angeles:2026-12-10T06:00", "source": "open_meteo", "title": "los angeles", "temperature_c": 13.9, "weather_code": 0, "time_utc": "2026-12-10T06:00"}
+{"id": "los_angeles:2026-12-10T06:15", "source": "open_meteo", "title": "los angeles", "temperature_c": 14.0, "weather_code": 0, "time_utc": "2026-12-10T06:15"}
+{"id": "los_angeles:2026-12-10T06:30", "source": "open_meteo", "title": "los angeles", "temperature_c": 14.2, "weather_code": 0, "time_utc": "2026-12-10T06:30"}
+{"id": "new_york:2026-12-10T05:45", "source": "open_meteo", "title": "new york", "temperature_c": 3.3, "weather_code": 3, "time_utc": "2026-12-10T05:45"}
+{"id": "new_york:2026-12-10T06:00", "source": "open_meteo", "title": "new york", "temperature_c": 3.1, "weather_code": 3, "time_utc": "2026-12-10T06:00"}
+{"id": "new_york:2026-12-10T06:15", "source": "open_meteo", "title": "new york", "temperature_c": 2.9, "weather_code": 3, "time_utc": "2026-12-10T06:15"}
+{"id": "new_york:2026-12-10T06:30", "source": "open_meteo", "title": "new york", "temperature_c": 3.3, "weather_code": 3, "time_utc": "2026-12-10T06:30"}
+{"id": "tokyo:2026-12-10T05:45", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.9, "weather_code": 51, "time_utc": "2026-12-10T05:45"}
+{"id": "tokyo:2026-12-10T06:00", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:00"}
+{"id": "tokyo:2026-12-10T06:15", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:15"}
+{"id": "tokyo:2026-12-10T06:30", "source": "open_meteo", "title": "tokyo", "temperature_c": 6.8, "weather_code": 51, "time_utc": "2026-12-10T06:30"}
