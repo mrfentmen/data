@@ -82,3 +82,4 @@
 {"id": "steam:5391090", "source": "steam_store", "title": "大赢家", "category": "new_releases", "discount_percent": 20, "final_price_cents": 479, "currency": "USD", "url": "https://store.steampowered.com/app/5391090/"}
 {"id": "steam:4980420", "source": "steam_store", "title": "It's All Ogre", "category": "new_releases", "discount_percent": 10, "final_price_cents": 719, "currency": "USD", "url": "https://store.steampowered.com/app/4980420/"}
 {"id": "steam:5561280", "source": "steam_store", "title": "Sitry & Chami Desktop Pet", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5561280/"}
+{"id": "steam:3156770", "source": "steam_store", "title": "Witchfire", "category": "top_sellers", "discount_percent": 30, "final_price_cents": 2799, "currency": "USD", "url": "https://store.steampowered.com/app/3156770/"}
