@@ -182,6 +182,8 @@ def main(strict):
     except Exception:
         state = {}
     now = time.time()
+    total_new = 0
+    checked = 0
     lines, ok = ["# Data quality", "", "| File | Rows | Status | Last fetch | New rows |", "|---|---|---|---|---|"], True
     for name, req in SCHEMA.items():
         p = DATA / name
@@ -197,9 +199,13 @@ def main(strict):
         age = now - ts if ts else None
         ago = "—" if age is None else (f"{age/60:.0f}m" if age < 3600 else f"{age/3600:.1f}h")
         fresh = f"{st.get('n', 0)}" if isinstance(st, dict) else "—"
+        checked += 1
+        if isinstance(st, dict):
+            total_new += int(st.get("n", 0))
         lines.append(f"| `{name}` | {rows} | {status} | {ago} | {fresh} |")
         for e in errors[:5]:
             lines.append(f"- `{name}`: {e}")
+    lines[2:2] = [f"{checked} files checked, {total_new} new rows on the last fetch", ""]
     (ROOT / "DATA_QUALITY.md").write_text("\n".join(lines) + "\n")
     print("OK" if ok else "FAIL - see DATA_QUALITY.md")
     if not ok:

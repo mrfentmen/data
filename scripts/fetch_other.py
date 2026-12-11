@@ -49,19 +49,34 @@ def strip(t):
 def write(name, rows):
     DATA.mkdir(parents=True, exist_ok=True)
     p = DATA / name
-    old_ids = set()
+    old_ids, old_rows = set(), []
     if p.exists():
         try:
-            old_ids, _ = load_ids(p)
+            old_ids, old_rows = load_ids(p)
         except Exception:
-            old_ids = set()
-    new = 0
+            pass
+    # one row per id, fetcher order kept
+    uniq, have = [], set()
     for r in rows:
+        rid = str(r.get("id"))
+        if rid in have:
+            continue
+        have.add(rid); uniq.append(r)
+    # never drop a row we already had, even if this fetch returned less
+    uniq += [r for r in old_rows if str(r.get("id")) not in have]
+    new = 0
+    for r in uniq:
         if str(r.get("id")) not in old_ids:
             new += 1
             TICK.append({**r, "file": name})
-    p.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
-    print(f"{name}: {len(rows)} (+{new} new)")
+    text = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in uniq)
+    try:
+        same = p.exists() and p.read_text() == text
+    except Exception:
+        same = False
+    if not same:
+        p.write_text(text)
+    print(f"{name}: {len(uniq)} (+{new} new){'' if not same else ' unchanged'}")
     return new
 
 def write_tick():
