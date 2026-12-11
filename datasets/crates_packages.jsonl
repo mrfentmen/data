@@ -178,3 +178,4 @@
 {"id": "windows_i686_msvc@0.53.1", "source": "crates_io", "title": "windows_i686_msvc", "downloads": 1348805305, "description": "Import lib for Windows", "url": "https://crates.io/crates/windows_i686_msvc"}
 {"id": "windows_i686_gnu@0.53.1", "source": "crates_io", "title": "windows_i686_gnu", "downloads": 1346634921, "description": "Import lib for Windows", "url": "https://crates.io/crates/windows_i686_gnu"}
 {"id": "winnow@1.0.5", "source": "crates_io", "title": "winnow", "downloads": 1342480660, "description": "A byte-oriented, zero-copy, parser combinators library", "url": "https://crates.io/crates/winnow"}
+{"id": "tracing-attributes@0.1.32", "source": "crates_io", "title": "tracing-attributes", "downloads": 1030082087, "description": "Procedural macro attributes for automatically instrumenting functions.\n", "url": "https://crates.io/crates/tracing-attributes"}
