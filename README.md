@@ -125,7 +125,7 @@ Result written to `DATA_QUALITY.md` each run.
 
 ## Schedule
 
-Not continuous. Runs every 15 minutes (`*/15 * * * *`; GitHub may delay under load), plus a manual button:
+Not continuous. A local agent runs every 5 minutes; GitHub Actions (`*/5`, often delayed) is backup only. Each dataset has its own refresh clock (5-10 min, reference lists 30-60 min, jittered per file name) so sources fire at different moments instead of all at once. `DATA_QUALITY.md` shows the last fetch time and how many rows that fetch added. A manual button:
 Actions tab -> **Fetch data** -> **Run workflow**.
 
 Each run: fetch -> check data -> save -> commit data back to this repo by `github-actions[bot]`. If check fails, nothing is committed.
