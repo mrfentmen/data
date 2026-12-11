@@ -1,0 +1,15 @@
+{"id": "decfeb763e0bfc7b", "source": "cloudflare_doh", "title": "example.com", "record_type": "A", "data": "104.20.23.154", "ttl": 96, "url": "https://dns.google/query?name=example.com&type=A"}
+{"id": "570be79ba25f139a", "source": "cloudflare_doh", "title": "example.com", "record_type": "A", "data": "172.66.147.243", "ttl": 96, "url": "https://dns.google/query?name=example.com&type=A"}
+{"id": "134690cb0cf9c9e4", "source": "cloudflare_doh", "title": "example.com", "record_type": "MX", "data": "0 .", "ttl": 101, "url": "https://dns.google/query?name=example.com&type=MX"}
+{"id": "9c296cf21ff723cc", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "140.82.112.3", "ttl": 47, "url": "https://dns.google/query?name=github.com&type=A"}
+{"id": "b507d00003f9ff98", "source": "cloudflare_doh", "title": "github.com", "record_type": "MX", "data": "0 github-com.mail.protection.outlook.com.", "ttl": 300, "url": "https://dns.google/query?name=github.com&type=MX"}
+{"id": "ea7a60de2c022a33", "source": "cloudflare_doh", "title": "wikipedia.org", "record_type": "A", "data": "208.80.154.224", "ttl": 51, "url": "https://dns.google/query?name=wikipedia.org&type=A"}
+{"id": "b90396d75992b6e1", "source": "cloudflare_doh", "title": "wikipedia.org", "record_type": "MX", "data": "10 mx-in1001.wikimedia.org.", "ttl": 300, "url": "https://dns.google/query?name=wikipedia.org&type=MX"}
+{"id": "d5fd5b134c293482", "source": "cloudflare_doh", "title": "wikipedia.org", "record_type": "MX", "data": "10 mx-in2001.wikimedia.org.", "ttl": 300, "url": "https://dns.google/query?name=wikipedia.org&type=MX"}
+{"id": "21abd9289856563a", "source": "cloudflare_doh", "title": "cloudflare.com", "record_type": "A", "data": "104.16.132.229", "ttl": 172, "url": "https://dns.google/query?name=cloudflare.com&type=A"}
+{"id": "9ae66a165b2e3248", "source": "cloudflare_doh", "title": "cloudflare.com", "record_type": "A", "data": "104.16.133.229", "ttl": 172, "url": "https://dns.google/query?name=cloudflare.com&type=A"}
+{"id": "e9cebbdc3e883230", "source": "cloudflare_doh", "title": "cloudflare.com", "record_type": "MX", "data": "5 mxa-canary.global.inbound.cf-emailsecurity.net.", "ttl": 1715, "url": "https://dns.google/query?name=cloudflare.com&type=MX"}
+{"id": "c1a8c83ddf6105a4", "source": "cloudflare_doh", "title": "cloudflare.com", "record_type": "MX", "data": "5 mxb-canary.global.inbound.cf-emailsecurity.net.", "ttl": 1715, "url": "https://dns.google/query?name=cloudflare.com&type=MX"}
+{"id": "c8df6c404e531f22", "source": "cloudflare_doh", "title": "cloudflare.com", "record_type": "MX", "data": "10 mxa.global.inbound.cf-emailsecurity.net.", "ttl": 1715, "url": "https://dns.google/query?name=cloudflare.com&type=MX"}
+{"id": "309151d2a28f3e6c", "source": "cloudflare_doh", "title": "cloudflare.com", "record_type": "MX", "data": "10 mxb.global.inbound.cf-emailsecurity.net.", "ttl": 1715, "url": "https://dns.google/query?name=cloudflare.com&type=MX"}
+{"id": "40c131ecefc49fb6", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "140.82.114.4", "ttl": 22, "url": "https://dns.google/query?name=github.com&type=A"}
