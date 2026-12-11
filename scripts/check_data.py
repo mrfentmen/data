@@ -2,11 +2,12 @@
 """Check every *.jsonl in datasets/. Malformed = bad JSON line, dup id,
 missing required field, wrong type, empty file. Exit 1 if any malformed.
 Writes DATA_QUALITY.md."""
-import json, sys
+import json, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "datasets"
+STATE = ROOT.parent / "data-agent" / "refresh.json"
 
 # file -> required fields (id + source always)
 SCHEMA = {
@@ -176,17 +177,24 @@ def check(path, required):
     return rows, errors
 
 def main(strict):
-    lines, ok = ["# Data quality", "", "| File | Rows | Status |", "|---|---|---|"], True
+    try:
+        state = json.loads(STATE.read_text())
+    except Exception:
+        state = {}
+    now = time.time()
+    lines, ok = ["# Data quality", "", "| File | Rows | Status | Last fetch |", "|---|---|---|---|"], True
     for name, req in SCHEMA.items():
         p = DATA / name
         if not p.exists():
-            lines.append(f"| `{name}` | — | MISSING FILE |")
+            lines.append(f"| `{name}` | — | MISSING FILE | — |")
             ok = False
             continue
         rows, errors = check(p, req)
         status = "OK" if not errors else f"FAIL: {errors[0]}"
         if errors: ok = False
-        lines.append(f"| `{name}` | {rows} | {status} |")
+        age = now - float(state.get(name, 0)) if name in state else None
+        ago = "—" if age is None else (f"{age/3600:.1f}h" if age >= 3600 else f"{age/60:.0f}m")
+        lines.append(f"| `{name}` | {rows} | {status} | {ago} |")
         for e in errors[:5]:
             lines.append(f"- `{name}`: {e}")
     (ROOT / "DATA_QUALITY.md").write_text("\n".join(lines) + "\n")

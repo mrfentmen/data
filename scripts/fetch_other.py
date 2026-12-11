@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Public no-signup sources. Stdlib only, except YouTube captions (yt-dlp).
 Env caps: FETCH_LIMIT (default 50), YT_CAPTION_VIDEOS (default 3 per run)."""
-import hashlib, html, json, math, os, re, urllib.request, urllib.parse
+import hashlib, html, json, math, os, re, time, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -2300,11 +2300,48 @@ def devto_comments():
                          "url": (a.get("url", "") or "") + "#comments"})
     return rows
 
+# ---- refresh clocks: each file fires on its own schedule, not all every 5 min ----
+REFRESH = {
+    "cisa_kev.jsonl": 86400, "wiki_otd.jsonl": 86400, "pypi_packages.jsonl": 86400,
+    "pokemon.jsonl": 86400, "dog_breeds.jsonl": 86400, "cat_tags.jsonl": 86400,
+    "coffees.jsonl": 86400, "beers.jsonl": 86400, "gbif_species.jsonl": 86400,
+    "rickmorty_chars.jsonl": 86400, "ghibli_films.jsonl": 86400, "exoplanets.jsonl": 86400,
+    "nobel_prizes.jsonl": 86400, "nobel_laureates.jsonl": 86400, "sec_tickers.jsonl": 86400,
+    "holidays.jsonl": 86400, "movie_scripts.jsonl": 86400, "nasa_images.jsonl": 86400,
+    "pubchem_compounds.jsonl": 86400, "satellites.jsonl": 86400, "treasury_rates.jsonl": 86400,
+    "wiki_day.jsonl": 86400, "uniprot_proteins.jsonl": 86400,
+    "words.jsonl": 3600, "quotes.jsonl": 3600, "world_stats.jsonl": 3600, "books.jsonl": 3600,
+    "music.jsonl": 3600, "money_rates.jsonl": 3600, "places.jsonl": 3600,
+    "crates_packages.jsonl": 3600, "hf_models.jsonl": 3600, "game_deals.jsonl": 3600,
+    "github_repos.jsonl": 3600, "federal_register.jsonl": 3600, "clinical_trials.jsonl": 3600,
+    "fda_recalls.jsonl": 3600, "fema_disasters.jsonl": 3600, "bluesky.jsonl": 3600,
+    "translations.jsonl": 3600, "treasury_debt.jsonl": 3600, "city_pop.jsonl": 3600,
+    "inat_obs.jsonl": 3600, "picsum_photos.jsonl": 3600, "youtube.jsonl": 3600,
+    "asteroids.jsonl": 900, "sports_scores.jsonl": 900, "stock_prices.jsonl": 900,
+    "tv_episodes.jsonl": 900, "stock_news.jsonl": 900, "air_quality.jsonl": 900,
+}
+STATE = ROOT.parent / "data-agent" / "refresh.json"
+
 def safe(name, fn):
+    """Fetch at most once per REFRESH interval per file; state lives outside the repo."""
+    try:
+        state = json.loads(STATE.read_text())
+    except Exception:
+        state = {}
+    now = time.time()
+    if now - float(state.get(name, 0)) < REFRESH.get(name, 300):
+        return
     try:
         write(name, fn())
     except Exception as e:
         print(f"{name} failed: {e} (keeping old file if any)")
+        return
+    state[name] = now
+    try:
+        STATE.parent.mkdir(parents=True, exist_ok=True)
+        STATE.write_text(json.dumps(state))
+    except Exception:
+        pass
 
 def main():
     write("wikipedia.jsonl", wiki())
