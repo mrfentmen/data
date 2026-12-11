@@ -125,6 +125,13 @@ SCHEMA = {
     "hf_models.jsonl": ["id", "source", "title", "likes", "downloads", "task", "url"],
     "fema_disasters.jsonl": ["id", "source", "title", "state", "incident_type", "date", "url"],
     "buoy_readings.jsonl": ["id", "source", "title", "wave_height_m", "water_temp_c", "wind_speed_mps", "time_utc", "url"],
+    "bsky_replies.jsonl": ["id", "source", "title", "author", "text", "parent", "time_utc", "url"],
+    "mastodon_replies.jsonl": ["id", "source", "title", "author", "text", "parent", "time_utc", "url"],
+    "lemmy_comments.jsonl": ["id", "source", "title", "author", "text", "community", "time_utc", "url"],
+    "lobsters_comments.jsonl": ["id", "source", "title", "author", "text", "story_id", "score", "time_utc", "url"],
+    "stack_comments.jsonl": ["id", "source", "title", "author", "text", "post_id", "score", "time_utc", "url"],
+    "github_comments.jsonl": ["id", "source", "title", "author", "text", "repo", "time_utc", "url"],
+    "devto_comments.jsonl": ["id", "source", "title", "author", "text", "article_id", "time_utc", "url"],
 }
 
 NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", "weather_code",
@@ -139,7 +146,8 @@ NUMERIC = {"score", "created_utc", "descendants", "magnitude", "temperature_c", 
            "altitude_m", "velocity_mps",
            "debt_usd", "rate_pct", "length", "molecular_weight", "sale_price", "normal_price", "savings",
            "norad_id", "mean_motion", "inclination", "intensity", "downloads", "width",
-           "likes", "pull_count", "star_count", "water_temp_c", "wind_speed_mps", "ttl"}
+           "likes", "pull_count", "star_count", "water_temp_c", "wind_speed_mps", "ttl",
+           "post_id"}
 
 def check(path, required):
     errors, rows, ids = [], 0, set()

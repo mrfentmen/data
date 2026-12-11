@@ -2167,6 +2167,139 @@ def buoy_readings():
                      "url": f"https://www.ndbc.noaa.gov/station_page.php?station={st}"})
     return rows
 
+# ---- batch 8: comment streams (no key, live-tested 2026-12-11) ----
+# X/Twitter, Instagram, TikTok, Facebook and YouTube comments need a registered or paid
+# API key. Reddit .json returns 403 to this host. Not added, not faked.
+
+def _bsky_walk(nodes, out):
+    for n in nodes or []:
+        p = n.get("post") or {}
+        if p:
+            out.append(p)
+        _bsky_walk(n.get("replies"), out)
+    return out
+
+def bsky_replies():
+    seen, rows = load_ids(DATA / "bsky_replies.jsonl")
+    feed = "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot"
+    d = get("https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?" + urllib.parse.urlencode({"feed": feed, "limit": 10}))
+    for f in d.get("feed", [])[:3]:
+        parent = f.get("post") or {}
+        ptxt = strip((parent.get("record") or {}).get("text", ""))[:100]
+        t = get("https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?" + urllib.parse.urlencode(
+            {"uri": parent.get("uri", ""), "depth": 2, "parentHeight": 0}))
+        for p in _bsky_walk([t.get("thread") or {}], []):
+            uri = str(p.get("uri", ""))
+            if not uri or uri in seen:
+                continue
+            seen.add(uri)
+            author = (p.get("author") or {}).get("handle", "")
+            rows.append({"id": uri, "source": "bluesky", "title": ptxt, "author": author,
+                         "text": strip((p.get("record") or {}).get("text", ""))[:2000],
+                         "parent": parent.get("uri", ""), "time_utc": p.get("indexedAt", ""),
+                         "url": f"https://bsky.app/profile/{author}/post/{uri.rsplit('/', 1)[-1]}"})
+    return rows
+
+def mastodon_replies():
+    seen, rows = load_ids(DATA / "mastodon_replies.jsonl")
+    statuses = []
+    for url in ("https://fosstodon.org/api/v1/timelines/public?limit=40",
+                "https://fosstodon.org/api/v1/timelines/tag/linux?limit=40"):
+        for s in get(url):
+            if (s.get("replies_count") or 0) > 0 and all(s.get("id") != x.get("id") for x in statuses):
+                statuses.append(s)
+    for s in statuses[:4]:
+        ctx = get(f"https://fosstodon.org/api/v1/statuses/{s['id']}/context")
+        ptxt = strip_html(s.get("content", ""))[:100]
+        for r in ctx.get("descendants") or []:
+            rid = str(r.get("id", ""))
+            if not rid or rid in seen:
+                continue
+            seen.add(rid)
+            rows.append({"id": rid, "source": "mastodon", "title": ptxt,
+                         "author": (r.get("account") or {}).get("acct", ""),
+                         "text": strip_html(r.get("content", ""))[:2000], "parent": str(s["id"]),
+                         "time_utc": r.get("created_at", ""), "url": r.get("url", "") or r.get("uri", "")})
+    return rows
+
+def lemmy_comments():
+    seen, rows = load_ids(DATA / "lemmy_comments.jsonl")
+    d = get("https://lemmy.world/api/v3/comment/list?limit=50&sort=New&type_=All")
+    for it in d.get("comments", []):
+        c = it.get("comment") or {}
+        cid = str(c.get("id", ""))
+        if not cid or cid in seen:
+            continue
+        seen.add(cid)
+        rows.append({"id": cid, "source": "lemmy", "title": strip((it.get("post") or {}).get("name", ""))[:200],
+                     "author": (it.get("creator") or {}).get("name", ""),
+                     "text": strip(c.get("content", ""))[:2000],
+                     "community": (it.get("community") or {}).get("name", ""),
+                     "time_utc": c.get("published", ""),
+                     "url": c.get("ap_id", "") or f"https://lemmy.world/comment/{cid}"})
+    return rows
+
+def lobsters_comments():
+    seen, rows = load_ids(DATA / "lobsters_comments.jsonl")
+    for st in get("https://lobste.rs/hottest.json")[:5]:
+        d = get(f"https://lobste.rs/s/{st.get('short_id', '')}.json")
+        for c in d.get("comments", []):
+            cid = str(c.get("short_id", ""))
+            if not cid or cid in seen:
+                continue
+            seen.add(cid)
+            rows.append({"id": cid, "source": "lobsters", "title": strip(d.get("title", ""))[:200],
+                         "author": c.get("commenting_user", ""), "text": strip(c.get("comment_plain", ""))[:2000],
+                         "story_id": str(d.get("short_id", "")), "score": int(c.get("score") or 0),
+                         "time_utc": c.get("created_at", ""), "url": c.get("short_id_url", "")})
+    return rows
+
+def stack_comments():
+    seen, rows = load_ids(DATA / "stack_comments.jsonl")
+    d = get("https://api.stackexchange.com/2.3/comments?site=stackoverflow&pagesize=50&order=desc&sort=creation&filter=withbody")
+    for c in d.get("items", []):
+        cid = str(c.get("comment_id", ""))
+        if not cid or cid in seen:
+            continue
+        seen.add(cid)
+        rows.append({"id": cid, "source": "stackexchange", "title": strip(c.get("body", ""))[:120],
+                     "author": (c.get("owner") or {}).get("display_name", ""),
+                     "text": strip_html(c.get("body", ""))[:2000],
+                     "post_id": int(c.get("post_id") or 0), "score": int(c.get("score") or 0),
+                     "time_utc": datetime.fromtimestamp(int(c.get("creation_date") or 0), timezone.utc).isoformat(),
+                     "url": c.get("link", "") or f"https://stackoverflow.com/questions/{c.get('post_id')}"})
+    return rows
+
+def github_comments():
+    seen, rows = load_ids(DATA / "github_comments.jsonl")
+    for repo in ("facebook/react", "python/cpython"):
+        for c in get(f"https://api.github.com/repos/{repo}/issues/comments?sort=created&direction=desc&per_page=20"):
+            cid = str(c.get("id", ""))
+            if not cid or cid in seen:
+                continue
+            seen.add(cid)
+            rows.append({"id": cid, "source": "github", "title": strip(c.get("body", ""))[:120],
+                         "author": (c.get("user") or {}).get("login", ""),
+                         "text": strip(c.get("body", ""))[:2000], "repo": repo,
+                         "time_utc": c.get("created_at", ""), "url": c.get("html_url", "")})
+    return rows
+
+def devto_comments():
+    seen, rows = load_ids(DATA / "devto_comments.jsonl")
+    for a in get("https://dev.to/api/articles?per_page=5"):
+        aid = str(a.get("id", ""))
+        for c in get(f"https://dev.to/api/comments?a_id={aid}"):
+            cid = str(c.get("id_code", ""))
+            if not cid or cid in seen:
+                continue
+            seen.add(cid)
+            u = c.get("user") or {}
+            rows.append({"id": cid, "source": "devto", "title": strip_html(c.get("body_html", ""))[:120],
+                         "author": u.get("name", ""), "text": strip_html(c.get("body_html", ""))[:2000],
+                         "article_id": aid, "time_utc": c.get("created_at", ""),
+                         "url": (a.get("url", "") or "") + "#comments"})
+    return rows
+
 def safe(name, fn):
     try:
         write(name, fn())
@@ -2283,6 +2416,13 @@ def main():
     safe("hf_models.jsonl", hf_models)
     safe("fema_disasters.jsonl", fema_disasters)
     safe("buoy_readings.jsonl", buoy_readings)
+    safe("bsky_replies.jsonl", bsky_replies)
+    safe("mastodon_replies.jsonl", mastodon_replies)
+    safe("lemmy_comments.jsonl", lemmy_comments)
+    safe("lobsters_comments.jsonl", lobsters_comments)
+    safe("stack_comments.jsonl", stack_comments)
+    safe("github_comments.jsonl", github_comments)
+    safe("devto_comments.jsonl", devto_comments)
     write_tick()
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
@@ -2305,7 +2445,9 @@ def main():
               "news_science.jsonl", "news_money.jsonl", "news_health.jsonl", "news_ent.jsonl",
               "wiki_recent.jsonl",
               "mastodon.jsonl", "planes.jsonl", "cves.jsonl", "lobsters.jsonl", "devto.jsonl",
-              "stackoverflow.jsonl", "bitcoin_blocks.jsonl", "wiki_pageviews.jsonl", "cisa_kev.jsonl"]:
+              "stackoverflow.jsonl", "bitcoin_blocks.jsonl", "wiki_pageviews.jsonl", "cisa_kev.jsonl",
+              "bsky_replies.jsonl", "mastodon_replies.jsonl", "lemmy_comments.jsonl", "lobsters_comments.jsonl",
+              "stack_comments.jsonl", "github_comments.jsonl", "devto_comments.jsonl"]:
         assert (DATA / f).stat().st_size > 0, f"empty: {f}"
 
 if __name__ == "__main__":

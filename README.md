@@ -10,6 +10,13 @@ All files live in the `datasets/` folder.
 |---|---|---|
 | `datasets/hacker_news.jsonl` | Top 100 HN stories, refreshed each run | [Hacker News Firebase API](https://github.com/HackerNews/API) |
 | `datasets/hacker_news_comments.jsonl` | HN comments, grows each run | Same |
+| `datasets/bsky_replies.jsonl` | Bluesky replies on trending posts | Same |
+| `datasets/mastodon_replies.jsonl` | Mastodon replies on active posts | Same |
+| `datasets/lemmy_comments.jsonl` | Lemmy comments, newest first | Same |
+| `datasets/lobsters_comments.jsonl` | Lobsters comments on hot stories | Same |
+| `datasets/stack_comments.jsonl` | Stack Overflow comments | Same |
+| `datasets/github_comments.jsonl` | GitHub issue comments (react, cpython) | Same |
+| `datasets/devto_comments.jsonl` | dev.to article comments | Same |
 | `datasets/wikipedia.jsonl` | Random Wikipedia articles (intro text), refreshed each run | [Wikipedia API](https://www.mediawiki.org/wiki/API) |
 | `datasets/open_library.jsonl` | Trending books | [Open Library API](https://openlibrary.org/dev/docs/api) |
 | `datasets/internet_archive.jsonl` | Most-downloaded texts | [Internet Archive API](https://archive.org/services/search/beta/) |
@@ -160,4 +167,7 @@ federal rules, FDA recalls, clinical trials, proteins, chemicals, PubMed papers,
 poetry, jokes, trivia, Magic cards, game deals, satellite orbits, weather alerts,
 UK grid carbon, Bluesky posts, Wikipedia on-this-day, npm/PyPI/crates packages,
 Docker images, live DNS, translations, photos, Hugging Face models, FEMA disasters,
-and ocean buoy readings.
+and ocean buoy readings. Batch 8 adds comment streams: Bluesky replies, Mastodon
+replies, Lemmy comments, Lobsters comments, Stack Overflow comments, GitHub issue
+comments and dev.to comments. X/Twitter, Instagram, TikTok, Facebook and YouTube
+comments need an API key, so they are not included.
