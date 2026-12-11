@@ -2,6 +2,7 @@
 """Public no-signup sources. Stdlib only, except YouTube captions (yt-dlp).
 Env caps: FETCH_LIMIT (default 50), YT_CAPTION_VIDEOS (default 3 per run)."""
 import hashlib, html, json, math, os, re, time, urllib.request, urllib.parse
+from concurrent.futures import ThreadPoolExecutor, as_completed
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
@@ -2343,26 +2344,47 @@ REFRESH = {
 }
 STATE = ROOT.parent / "data-agent" / "refresh.json"
 
+JOBS = []
+
 def safe(name, fn):
-    """Fetch at most once per interval, spread per file so sources fire at different times."""
+    """Queue a fetch; run_jobs() fires them in parallel and writes serially."""
+    JOBS.append((name, fn))
+
+def run_jobs():
     try:
         state = json.loads(STATE.read_text())
     except Exception:
         state = {}
     now = time.time()
-    prev = state.get(name)
-    last = float(prev.get("t", 0)) if isinstance(prev, dict) else float(prev or 0)
-    base = REFRESH.get(name, 300)
-    # jitter: each file waits base..2*base, keyed by its name, so they never all fire together
-    wait = base + int(hashlib.sha256(name.encode()).hexdigest()[:4], 16) % base
-    if now - last < wait:
-        return
-    try:
-        new = write(name, fn())
-        state[name] = {"t": now, "n": new, "ok": True}
-    except Exception as e:
-        print(f"{name} failed: {e} (keeping old file if any)")
-        state[name] = {"t": now, "n": 0, "ok": False}
+    due = []
+    for name, fn in JOBS:
+        prev = state.get(name)
+        last = float(prev.get("t", 0)) if isinstance(prev, dict) else float(prev or 0)
+        base = REFRESH.get(name, 300)
+        # jitter: each file waits base..2*base, keyed by its name, so they never all fire together
+        wait = base + int(hashlib.sha256(name.encode()).hexdigest()[:4], 16) % base
+        if now - last >= wait:
+            due.append((name, fn))
+    results = {}
+    with ThreadPoolExecutor(max_workers=8) as ex:
+        futs = {ex.submit(fn): name for name, fn in due}
+        for fut in as_completed(futs):
+            name = futs[fut]
+            try:
+                results[name] = fut.result()
+            except Exception as e:
+                print(f"{name} failed: {e} (keeping old file if any)")
+                results[name] = e
+    for name, fn in due:
+        r = results.get(name)
+        if isinstance(r, Exception):
+            state[name] = {"t": time.time(), "n": 0, "ok": False}
+            continue
+        try:
+            new = write(name, r or [])
+            state[name] = {"t": time.time(), "n": new, "ok": True}
+        except Exception as e:
+            print(f"{name} write failed: {e}")
     try:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state))
@@ -2486,6 +2508,7 @@ def main():
     safe("stack_comments.jsonl", stack_comments)
     safe("github_comments.jsonl", github_comments)
     safe("devto_comments.jsonl", devto_comments)
+    run_jobs()
     write_tick()
     for f in ["wikipedia.jsonl", "open_library.jsonl", "internet_archive.jsonl", "rss.jsonl",
               "arxiv.jsonl", "usgs_earthquakes.jsonl", "open_meteo.jsonl", "world_stats.jsonl",
