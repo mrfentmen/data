@@ -55,11 +55,14 @@ def write(name, rows):
             old_ids, _ = load_ids(p)
         except Exception:
             old_ids = set()
+    new = 0
     for r in rows:
         if str(r.get("id")) not in old_ids:
+            new += 1
             TICK.append({**r, "file": name})
     p.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
-    print(f"{name}: {len(rows)}")
+    print(f"{name}: {len(rows)} (+{new} new)")
+    return new
 
 def write_tick():
     """One new file per run: runs/YYYY-MM-DD/HHMM.jsonl with only this run's new rows."""
@@ -1714,7 +1717,8 @@ def treasury_rates():
 
 def federal_register():
     seen, rows = load_ids(DATA / "federal_register.jsonl")
-    d = get("https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest")
+    page = 1 + int(time.time() // 300) % 5
+    d = get(f"https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&page={page}")
     for r in d.get("results", []):
         num = str(r.get("document_number", ""))
         if not num or num in seen:
@@ -2024,7 +2028,8 @@ def pypi_packages():
 
 def crates_packages():
     seen, rows = load_ids(DATA / "crates_packages.jsonl")
-    d = get("https://crates.io/api/v1/crates?page=1&per_page=20&sort=downloads")
+    page = 1 + int(time.time() // 300) % 10
+    d = get(f"https://crates.io/api/v1/crates?page={page}&per_page=20&sort=downloads")
     for c in d.get("crates", []):
         name = c.get("id", "")
         rid = f"{name}@{c.get('max_version', '')}"
@@ -2115,7 +2120,7 @@ def picsum_photos():
 
 def hf_models():
     seen, rows = load_ids(DATA / "hf_models.jsonl")
-    d = get("https://huggingface.co/api/models?limit=20&sort=downloads&direction=-1")
+    d = get("https://huggingface.co/api/models?limit=20&sort=lastModified&direction=-1")
     for m in d if isinstance(d, list) else []:
         mid = m.get("id", "")
         if not mid or mid in seen:
@@ -2256,7 +2261,8 @@ def lobsters_comments():
 
 def stack_comments():
     seen, rows = load_ids(DATA / "stack_comments.jsonl")
-    d = get("https://api.stackexchange.com/2.3/comments?site=stackoverflow&pagesize=50&order=desc&sort=creation&filter=withbody")
+    page = 1 + int(time.time() // 300) % 5
+    d = get(f"https://api.stackexchange.com/2.3/comments?site=stackoverflow&pagesize=50&page={page}&order=desc&sort=creation&filter=withbody")
     for c in d.get("items", []):
         cid = str(c.get("comment_id", ""))
         if not cid or cid in seen:
@@ -2302,41 +2308,46 @@ def devto_comments():
 
 # ---- refresh clocks: each file fires on its own schedule, not all every 5 min ----
 REFRESH = {
-    "cisa_kev.jsonl": 86400, "wiki_otd.jsonl": 86400, "pypi_packages.jsonl": 86400,
-    "pokemon.jsonl": 86400, "dog_breeds.jsonl": 86400, "cat_tags.jsonl": 86400,
-    "coffees.jsonl": 86400, "beers.jsonl": 86400, "gbif_species.jsonl": 86400,
-    "rickmorty_chars.jsonl": 86400, "ghibli_films.jsonl": 86400, "exoplanets.jsonl": 86400,
-    "nobel_prizes.jsonl": 86400, "nobel_laureates.jsonl": 86400, "sec_tickers.jsonl": 86400,
-    "holidays.jsonl": 86400, "movie_scripts.jsonl": 86400, "nasa_images.jsonl": 86400,
-    "pubchem_compounds.jsonl": 86400, "satellites.jsonl": 86400, "treasury_rates.jsonl": 86400,
-    "wiki_day.jsonl": 86400, "uniprot_proteins.jsonl": 86400,
-    "words.jsonl": 3600, "quotes.jsonl": 3600, "world_stats.jsonl": 3600, "books.jsonl": 3600,
-    "music.jsonl": 3600, "money_rates.jsonl": 3600, "places.jsonl": 3600,
-    "crates_packages.jsonl": 3600, "hf_models.jsonl": 3600, "game_deals.jsonl": 3600,
-    "github_repos.jsonl": 3600, "federal_register.jsonl": 3600, "clinical_trials.jsonl": 3600,
-    "fda_recalls.jsonl": 3600, "fema_disasters.jsonl": 3600, "bluesky.jsonl": 3600,
-    "translations.jsonl": 3600, "treasury_debt.jsonl": 3600, "city_pop.jsonl": 3600,
-    "inat_obs.jsonl": 3600, "picsum_photos.jsonl": 3600, "youtube.jsonl": 3600,
-    "asteroids.jsonl": 900, "sports_scores.jsonl": 900, "stock_prices.jsonl": 900,
-    "tv_episodes.jsonl": 900, "stock_news.jsonl": 900, "air_quality.jsonl": 900,
+    "cisa_kev.jsonl": 1800, "wiki_otd.jsonl": 1800, "pypi_packages.jsonl": 1800,
+    "pokemon.jsonl": 1800, "dog_breeds.jsonl": 1800, "cat_tags.jsonl": 1800,
+    "coffees.jsonl": 1800, "beers.jsonl": 1800, "gbif_species.jsonl": 1800,
+    "rickmorty_chars.jsonl": 1800, "ghibli_films.jsonl": 1800, "exoplanets.jsonl": 1800,
+    "nobel_prizes.jsonl": 1800, "nobel_laureates.jsonl": 1800, "sec_tickers.jsonl": 1800,
+    "holidays.jsonl": 1800, "movie_scripts.jsonl": 1800, "nasa_images.jsonl": 1800,
+    "pubchem_compounds.jsonl": 1800, "satellites.jsonl": 1800, "treasury_rates.jsonl": 1800,
+    "wiki_day.jsonl": 1800, "uniprot_proteins.jsonl": 1800,
+    "words.jsonl": 300, "quotes.jsonl": 300, "world_stats.jsonl": 300, "books.jsonl": 300,
+    "music.jsonl": 300, "money_rates.jsonl": 300, "places.jsonl": 300,
+    "crates_packages.jsonl": 300, "hf_models.jsonl": 300, "game_deals.jsonl": 300,
+    "github_repos.jsonl": 300, "federal_register.jsonl": 300, "clinical_trials.jsonl": 300,
+    "fda_recalls.jsonl": 300, "fema_disasters.jsonl": 300, "bluesky.jsonl": 300,
+    "translations.jsonl": 300, "treasury_debt.jsonl": 300, "city_pop.jsonl": 300,
+    "inat_obs.jsonl": 300, "picsum_photos.jsonl": 300, "youtube.jsonl": 300,
+    "asteroids.jsonl": 300, "sports_scores.jsonl": 300, "stock_prices.jsonl": 300,
+    "tv_episodes.jsonl": 300, "stock_news.jsonl": 300, "air_quality.jsonl": 300,
 }
 STATE = ROOT.parent / "data-agent" / "refresh.json"
 
 def safe(name, fn):
-    """Fetch at most once per REFRESH interval per file; state lives outside the repo."""
+    """Fetch at most once per interval, spread per file so sources fire at different times."""
     try:
         state = json.loads(STATE.read_text())
     except Exception:
         state = {}
     now = time.time()
-    if now - float(state.get(name, 0)) < REFRESH.get(name, 300):
+    prev = state.get(name)
+    last = float(prev.get("t", 0)) if isinstance(prev, dict) else float(prev or 0)
+    base = REFRESH.get(name, 300)
+    # jitter: each file waits base..2*base, keyed by its name, so they never all fire together
+    wait = base + int(hashlib.sha256(name.encode()).hexdigest()[:4], 16) % base
+    if now - last < wait:
         return
     try:
-        write(name, fn())
+        new = write(name, fn())
+        state[name] = {"t": now, "n": new, "ok": True}
     except Exception as e:
         print(f"{name} failed: {e} (keeping old file if any)")
-        return
-    state[name] = now
+        state[name] = {"t": now, "n": 0, "ok": False}
     try:
         STATE.parent.mkdir(parents=True, exist_ok=True)
         STATE.write_text(json.dumps(state))

@@ -182,19 +182,22 @@ def main(strict):
     except Exception:
         state = {}
     now = time.time()
-    lines, ok = ["# Data quality", "", "| File | Rows | Status | Last fetch |", "|---|---|---|---|"], True
+    lines, ok = ["# Data quality", "", "| File | Rows | Status | Last fetch | New rows |", "|---|---|---|---|---|"], True
     for name, req in SCHEMA.items():
         p = DATA / name
         if not p.exists():
-            lines.append(f"| `{name}` | — | MISSING FILE | — |")
+            lines.append(f"| `{name}` | — | MISSING FILE | — | — |")
             ok = False
             continue
         rows, errors = check(p, req)
         status = "OK" if not errors else f"FAIL: {errors[0]}"
         if errors: ok = False
-        age = now - float(state.get(name, 0)) if name in state else None
-        ago = "—" if age is None else (f"{age/3600:.1f}h" if age >= 3600 else f"{age/60:.0f}m")
-        lines.append(f"| `{name}` | {rows} | {status} | {ago} |")
+        st = state.get(name)
+        ts = float(st.get("t", 0)) if isinstance(st, dict) else float(st or 0)
+        age = now - ts if ts else None
+        ago = "—" if age is None else (f"{age/60:.0f}m" if age < 3600 else f"{age/3600:.1f}h")
+        fresh = f"{st.get('n', 0)}" if isinstance(st, dict) else "—"
+        lines.append(f"| `{name}` | {rows} | {status} | {ago} | {fresh} |")
         for e in errors[:5]:
             lines.append(f"- `{name}`: {e}")
     (ROOT / "DATA_QUALITY.md").write_text("\n".join(lines) + "\n")
