@@ -12,6 +12,17 @@ N_STORIES = 100
 N_COMMENT_STORIES = int(os.environ.get("HN_COMMENT_STORIES", "200"))
 MAX_NEW = int(os.environ.get("HN_MAX_COMMENTS", "3000"))
 
+# --- optional GitHub token: raises 60 req/hr to 5000 ---
+_GH = os.environ.get("GITHUB_TOKEN", "").strip()
+if _GH:
+    class _Auth(urllib.request.BaseHandler):
+        def http_request(self, req):
+            if "api.github.com" in req.full_url:
+                req.add_header("Authorization", "Bearer " + _GH)
+            return req
+        https_request = http_request
+    urllib.request.install_opener(urllib.request.build_opener(_Auth()))
+
 def get(url, tries=3):
     last = None
     for _ in range(tries):

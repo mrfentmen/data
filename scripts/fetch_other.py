@@ -25,6 +25,17 @@ TOPIC_FEEDS = {
 }
 TICK = []  # rows new this run, dumped to runs/YYYY-MM-DD/HHMM.jsonl at end of main
 
+# --- optional GitHub token: raises 60 req/hr to 5000 ---
+_GH = os.environ.get("GITHUB_TOKEN", "").strip()
+if _GH:
+    class _Auth(urllib.request.BaseHandler):
+        def http_request(self, req):
+            if "api.github.com" in req.full_url:
+                req.add_header("Authorization", "Bearer " + _GH)
+            return req
+        https_request = http_request
+    urllib.request.install_opener(urllib.request.build_opener(_Auth()))
+
 def get(url, binary=False):
     req = urllib.request.Request(url, headers={"User-Agent": "data-pipeline/1.0 (github-actions)"})
     with urllib.request.urlopen(req, timeout=30) as r:
@@ -2366,8 +2377,11 @@ def run_jobs():
         if now - last >= wait:
             due.append((name, fn))
     results = {}
-    with ThreadPoolExecutor(max_workers=8) as ex:
-        futs = {ex.submit(fn): name for name, fn in due}
+    with ThreadPoolExecutor(max_workers=6) as ex:
+        futs = {}
+        for name, fn in due:
+            futs[ex.submit(fn)] = name
+            time.sleep(0.35)  # stagger: stop many requests hitting one host at once
         for fut in as_completed(futs):
             name = futs[fut]
             try:
