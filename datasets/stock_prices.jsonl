@@ -167,3 +167,4 @@
 {"id": "NVDA:1797022800", "source": "yahoo_finance", "title": "NVDA $127.53", "symbol": "NVDA", "price_usd": 127.53, "currency": "USD", "timestamp": 1797022800, "url": "https://finance.yahoo.com/quote/NVDA"}
 {"id": "META:1797022801", "source": "yahoo_finance", "title": "META $687.34", "symbol": "META", "price_usd": 687.34, "currency": "USD", "timestamp": 1797022801, "url": "https://finance.yahoo.com/quote/META"}
 {"id": "JPM:1797022799", "source": "yahoo_finance", "title": "JPM $302.915", "symbol": "JPM", "price_usd": 302.915, "currency": "USD", "timestamp": 1797022799, "url": "https://finance.yahoo.com/quote/JPM"}
+{"id": "JPM:1797022802", "source": "yahoo_finance", "title": "JPM $302.9", "symbol": "JPM", "price_usd": 302.9, "currency": "USD", "timestamp": 1797022802, "url": "https://finance.yahoo.com/quote/JPM"}
