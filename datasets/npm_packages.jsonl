@@ -39,3 +39,5 @@
 {"id": "eslint-plugin-react@7.37.5", "source": "npm", "title": "eslint-plugin-react", "version": "7.37.5", "description": "React specific linting rules for ESLint", "url": "https://www.npmjs.com/package/eslint-plugin-react"}
 {"id": "@mdx-js/react@3.1.1", "source": "npm", "title": "@mdx-js/react", "version": "3.1.1", "description": "React context for MDX", "url": "https://www.npmjs.com/package/@mdx-js/react"}
 {"id": "@types/react-dom@19.3.0", "source": "npm", "title": "@types/react-dom", "version": "19.3.0", "description": "TypeScript definitions for react-dom", "url": "https://www.npmjs.com/package/@types/react-dom"}
+{"id": "lucide-react@1.91.0", "source": "npm", "title": "lucide-react", "version": "1.91.0", "description": "A Lucide icon library package for React applications.", "url": "https://www.npmjs.com/package/lucide-react"}
+{"id": "@vitejs/plugin-react@6.3.1", "source": "npm", "title": "@vitejs/plugin-react", "version": "6.3.1", "description": "The default Vite plugin for React projects", "url": "https://www.npmjs.com/package/@vitejs/plugin-react"}
