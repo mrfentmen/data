@@ -202,3 +202,4 @@
 {"id": "form_urlencoded@1.2.3", "source": "crates_io", "title": "form_urlencoded", "downloads": 1112670233, "description": "Parser and serializer for the application/x-www-form-urlencoded syntax, as used by HTML forms.", "url": "https://crates.io/crates/form_urlencoded"}
 {"id": "indexmap@2.15.0", "source": "crates_io", "title": "indexmap", "downloads": 2110029493, "description": "A hash table with consistent order and fast iteration.", "url": "https://crates.io/crates/indexmap"}
 {"id": "tokio@1.54.2", "source": "crates_io", "title": "tokio", "downloads": 1335229189, "description": "An event-driven, non-blocking I/O platform for writing asynchronous I/O\nbacked applications.\n", "url": "https://crates.io/crates/tokio"}
+{"id": "walkdir@3.1.1", "source": "crates_io", "title": "walkdir", "downloads": 872484471, "description": "Recursively walk a directory.", "url": "https://crates.io/crates/walkdir"}
