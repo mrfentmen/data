@@ -10,3 +10,6 @@
 {"id": "Washington DC:2026-12-13", "source": "open_meteo_flood", "title": "Washington DC river", "city": "Washington DC", "discharge_m3s": 0.61, "date": "2026-12-13", "url": "https://open-meteo.com/"}
 {"id": "Nashville:2026-12-13", "source": "open_meteo_flood", "title": "Nashville river", "city": "Nashville", "discharge_m3s": 272.53, "date": "2026-12-13", "url": "https://open-meteo.com/"}
 {"id": "St Louis:2026-12-13", "source": "open_meteo_flood", "title": "St Louis river", "city": "St Louis", "discharge_m3s": 6901.4, "date": "2026-12-13", "url": "https://open-meteo.com/"}
+{"id": "Washington DC:2026-12-14", "source": "open_meteo_flood", "title": "Washington DC river", "city": "Washington DC", "discharge_m3s": 0.33, "date": "2026-12-14", "url": "https://open-meteo.com/"}
+{"id": "Nashville:2026-12-14", "source": "open_meteo_flood", "title": "Nashville river", "city": "Nashville", "discharge_m3s": 284.1, "date": "2026-12-14", "url": "https://open-meteo.com/"}
+{"id": "St Louis:2026-12-14", "source": "open_meteo_flood", "title": "St Louis river", "city": "St Louis", "discharge_m3s": 6366.95, "date": "2026-12-14", "url": "https://open-meteo.com/"}

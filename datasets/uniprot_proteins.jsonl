@@ -18,3 +18,23 @@
 {"id": "Q9JHR7", "source": "uniprot", "title": "Insulin-degrading enzyme", "organism": "Mus musculus", "length": 1019, "url": "https://www.uniprot.org/uniprotkb/Q9JHR7"}
 {"id": "Q24K02", "source": "uniprot", "title": "Insulin-degrading enzyme", "organism": "Bos taurus", "length": 1019, "url": "https://www.uniprot.org/uniprotkb/Q24K02"}
 {"id": "P35559", "source": "uniprot", "title": "Insulin-degrading enzyme", "organism": "Rattus norvegicus", "length": 1019, "url": "https://www.uniprot.org/uniprotkb/P35559"}
+{"id": "P68871", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Homo sapiens", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P68871"}
+{"id": "P02042", "source": "uniprot", "title": "Hemoglobin subunit delta", "organism": "Homo sapiens", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02042"}
+{"id": "P02100", "source": "uniprot", "title": "Hemoglobin subunit epsilon", "organism": "Homo sapiens", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02100"}
+{"id": "P69892", "source": "uniprot", "title": "Hemoglobin subunit gamma-2", "organism": "Homo sapiens", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P69892"}
+{"id": "P02008", "source": "uniprot", "title": "Hemoglobin subunit zeta", "organism": "Homo sapiens", "length": 142, "url": "https://www.uniprot.org/uniprotkb/P02008"}
+{"id": "P69891", "source": "uniprot", "title": "Hemoglobin subunit gamma-1", "organism": "Homo sapiens", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P69891"}
+{"id": "P69905", "source": "uniprot", "title": "Hemoglobin subunit alpha", "organism": "Homo sapiens", "length": 142, "url": "https://www.uniprot.org/uniprotkb/P69905"}
+{"id": "P11517", "source": "uniprot", "title": "Hemoglobin subunit beta-2", "organism": "Rattus norvegicus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P11517"}
+{"id": "P02091", "source": "uniprot", "title": "Hemoglobin subunit beta-1", "organism": "Rattus norvegicus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02091"}
+{"id": "P02089", "source": "uniprot", "title": "Hemoglobin subunit beta-2", "organism": "Mus musculus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02089"}
+{"id": "P02088", "source": "uniprot", "title": "Hemoglobin subunit beta-1", "organism": "Mus musculus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02088"}
+{"id": "P01966", "source": "uniprot", "title": "Hemoglobin subunit alpha", "organism": "Bos taurus", "length": 142, "url": "https://www.uniprot.org/uniprotkb/P01966"}
+{"id": "P02070", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Bos taurus", "length": 145, "url": "https://www.uniprot.org/uniprotkb/P02070"}
+{"id": "P02094", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Mesocricetus auratus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02094"}
+{"id": "B3EWR7", "source": "uniprot", "title": "Hemoglobin cathodic subunit alpha", "organism": "Ophisurus serpens", "length": 142, "url": "https://www.uniprot.org/uniprotkb/B3EWR7"}
+{"id": "P84792", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Aythya fuligula", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P84792"}
+{"id": "P83479", "source": "uniprot", "title": "Hemoglobin cathodic subunit alpha", "organism": "Conger conger", "length": 143, "url": "https://www.uniprot.org/uniprotkb/P83479"}
+{"id": "P68225", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Macaca nemestrina", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P68225"}
+{"id": "P04244", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Panthera pardus orientalis", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P04244"}
+{"id": "P60524", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Canis lupus familiaris", "length": 146, "url": "https://www.uniprot.org/uniprotkb/P60524"}
