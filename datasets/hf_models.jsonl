@@ -710,3 +710,11 @@
 {"id": "blmq/MyAwesomeModel-TestRepo", "source": "huggingface", "title": "blmq/MyAwesomeModel-TestRepo", "likes": 0, "downloads": 0, "task": "feature-extraction", "url": "https://huggingface.co/blmq/MyAwesomeModel-TestRepo"}
 {"id": "Animateus/gemma-4-E4B-pl-cs-en-GGUF", "source": "huggingface", "title": "Animateus/gemma-4-E4B-pl-cs-en-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/Animateus/gemma-4-E4B-pl-cs-en-GGUF"}
 {"id": "AlihanCelik/arac-ustasi-ai", "source": "huggingface", "title": "AlihanCelik/arac-ustasi-ai", "likes": 1, "downloads": 227, "task": "", "url": "https://huggingface.co/AlihanCelik/arac-ustasi-ai"}
+{"id": "SaumyaGupta-99/spliceformer-models", "source": "huggingface", "title": "SaumyaGupta-99/spliceformer-models", "likes": 0, "downloads": 0, "task": "token-classification", "url": "https://huggingface.co/SaumyaGupta-99/spliceformer-models"}
+{"id": "efeisot/minicpm5-15b-a2.5b-exl3", "source": "huggingface", "title": "efeisot/minicpm5-15b-a2.5b-exl3", "likes": 1, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/efeisot/minicpm5-15b-a2.5b-exl3"}
+{"id": "learner1119/act-posco-r2s-v6-grp-s015-l05-round-joint27-80k", "source": "huggingface", "title": "learner1119/act-posco-r2s-v6-grp-s015-l05-round-joint27-80k", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/learner1119/act-posco-r2s-v6-grp-s015-l05-round-joint27-80k"}
+{"id": "arthu1/X5-run", "source": "huggingface", "title": "arthu1/X5-run", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/arthu1/X5-run"}
+{"id": "arthu1/X5", "source": "huggingface", "title": "arthu1/X5", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/arthu1/X5"}
+{"id": "North-ML1/Wind-Flame-2.0", "source": "huggingface", "title": "North-ML1/Wind-Flame-2.0", "likes": 0, "downloads": 0, "task": "fill-mask", "url": "https://huggingface.co/North-ML1/Wind-Flame-2.0"}
+{"id": "North-ML1/Wind-Flame-code", "source": "huggingface", "title": "North-ML1/Wind-Flame-code", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/North-ML1/Wind-Flame-code"}
+{"id": "yslan/o-intermediate-model", "source": "huggingface", "title": "yslan/o-intermediate-model", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/yslan/o-intermediate-model"}
