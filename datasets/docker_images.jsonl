@@ -51,3 +51,4 @@
 {"id": "library/nginx", "source": "docker_hub", "title": "nginx", "pull_count": 13714675657, "star_count": 21448, "description": "Official build of Nginx.", "url": "https://hub.docker.com/r/library/nginx"}
 {"id": "library/httpd", "source": "docker_hub", "title": "httpd", "pull_count": 4768927722, "star_count": 4935, "description": "The Apache HTTP Server Project", "url": "https://hub.docker.com/r/library/httpd"}
 {"id": "library/satosa", "source": "docker_hub", "title": "satosa", "pull_count": 624502, "star_count": 16, "description": "SATOSA translates between auth protocols such as SAML2, OpenID Connect, and OAuth2.", "url": "https://hub.docker.com/r/library/satosa"}
+{"id": "library/registry", "source": "docker_hub", "title": "registry", "pull_count": 1807747648, "star_count": 4200, "description": "Distribution implementation for storing and distributing of container images and artifacts", "url": "https://hub.docker.com/r/library/registry"}
