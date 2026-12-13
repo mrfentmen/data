@@ -227,3 +227,5 @@
 {"id": "steam:5521210", "source": "steam_store", "title": "Tiny Patch", "category": "new_releases", "discount_percent": 10, "final_price_cents": 450, "currency": "USD", "url": "https://store.steampowered.com/app/5521210/"}
 {"id": "steam:5210380", "source": "steam_store", "title": "Columbiad: To The Moon", "category": "new_releases", "discount_percent": 15, "final_price_cents": 221, "currency": "USD", "url": "https://store.steampowered.com/app/5210380/"}
 {"id": "steam:5617830", "source": "steam_store", "title": "你摆我猜", "category": "new_releases", "discount_percent": 0, "final_price_cents": 200, "currency": "USD", "url": "https://store.steampowered.com/app/5617830/"}
+{"id": "steam:4882620", "source": "steam_store", "title": "InfiniteConflict", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4882620/"}
+{"id": "steam:5557100", "source": "steam_store", "title": "フィルネティアの魔法雑貨店", "category": "new_releases", "discount_percent": 40, "final_price_cents": 479, "currency": "USD", "url": "https://store.steampowered.com/app/5557100/"}
