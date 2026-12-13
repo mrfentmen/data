@@ -41,3 +41,23 @@
 {"id": "@types/react-dom@19.3.0", "source": "npm", "title": "@types/react-dom", "version": "19.3.0", "description": "TypeScript definitions for react-dom", "url": "https://www.npmjs.com/package/@types/react-dom"}
 {"id": "lucide-react@1.91.0", "source": "npm", "title": "lucide-react", "version": "1.91.0", "description": "A Lucide icon library package for React applications.", "url": "https://www.npmjs.com/package/lucide-react"}
 {"id": "@vitejs/plugin-react@6.3.1", "source": "npm", "title": "@vitejs/plugin-react", "version": "6.3.1", "description": "The default Vite plugin for React projects", "url": "https://www.npmjs.com/package/@vitejs/plugin-react"}
+{"id": "cli@1.0.1", "source": "npm", "title": "cli", "version": "1.0.1", "description": "A tool for rapidly building command line apps", "url": "https://www.npmjs.com/package/cli"}
+{"id": "cli-cursor@5.0.0", "source": "npm", "title": "cli-cursor", "version": "5.0.0", "description": "Toggle the CLI cursor", "url": "https://www.npmjs.com/package/cli-cursor"}
+{"id": "@expo/cli@58.1.25", "source": "npm", "title": "@expo/cli", "version": "58.1.25", "description": "The Expo CLI", "url": "https://www.npmjs.com/package/@expo/cli"}
+{"id": "webpack-cli@7.3.3", "source": "npm", "title": "webpack-cli", "version": "7.3.3", "description": "CLI for webpack & friends", "url": "https://www.npmjs.com/package/webpack-cli"}
+{"id": "@angular/cli@22.3.1", "source": "npm", "title": "@angular/cli", "version": "22.3.1", "description": "CLI tool for Angular", "url": "https://www.npmjs.com/package/@angular/cli"}
+{"id": "@angular-devkit/schematics-cli@22.3.1", "source": "npm", "title": "@angular-devkit/schematics-cli", "version": "22.3.1", "description": "Angular Schematics - CLI", "url": "https://www.npmjs.com/package/@angular-devkit/schematics-cli"}
+{"id": "@swc/cli@0.8.2", "source": "npm", "title": "@swc/cli", "version": "0.8.2", "description": "CLI for the swc project", "url": "https://www.npmjs.com/package/@swc/cli"}
+{"id": "postcss-cli@12.0.0", "source": "npm", "title": "postcss-cli", "version": "12.0.0", "description": "CLI for PostCSS", "url": "https://www.npmjs.com/package/postcss-cli"}
+{"id": "sequelize-cli@6.6.5", "source": "npm", "title": "sequelize-cli", "version": "6.6.5", "description": "The Sequelize CLI", "url": "https://www.npmjs.com/package/sequelize-cli"}
+{"id": "@playwright/cli@0.1.26", "source": "npm", "title": "@playwright/cli", "version": "0.1.26", "description": "Playwright CLI", "url": "https://www.npmjs.com/package/@playwright/cli"}
+{"id": "cli-table3@0.6.5", "source": "npm", "title": "cli-table3", "version": "0.6.5", "description": "Pretty unicode tables for the command line. Based on the original cli-table.", "url": "https://www.npmjs.com/package/cli-table3"}
+{"id": "cli-table@0.3.11", "source": "npm", "title": "cli-table", "version": "0.3.11", "description": "Pretty unicode tables for the CLI", "url": "https://www.npmjs.com/package/cli-table"}
+{"id": "@module-federation/cli@2.9.7", "source": "npm", "title": "@module-federation/cli", "version": "2.9.7", "description": "Module Federation CLI", "url": "https://www.npmjs.com/package/@module-federation/cli"}
+{"id": "@formatjs/cli@6.23.4", "source": "npm", "title": "@formatjs/cli", "version": "6.23.4", "description": "A CLI for formatjs.", "url": "https://www.npmjs.com/package/@formatjs/cli"}
+{"id": "@rspack/cli@2.3.7", "source": "npm", "title": "@rspack/cli", "version": "2.3.7", "description": "CLI for rspack", "url": "https://www.npmjs.com/package/@rspack/cli"}
+{"id": "@react-native-community/cli@21.1.2", "source": "npm", "title": "@react-native-community/cli", "version": "21.1.2", "description": "React Native CLI", "url": "https://www.npmjs.com/package/@react-native-community/cli"}
+{"id": "@depot/cli@0.0.1-cli.2.103.48", "source": "npm", "title": "@depot/cli", "version": "0.0.1-cli.2.103.48", "description": "Depot CLI", "url": "https://www.npmjs.com/package/@depot/cli"}
+{"id": "argue-cli@3.2.1", "source": "npm", "title": "argue-cli", "version": "3.2.1", "description": "A thin and strongly typed CLI arguments parser for Node.js.", "url": "https://www.npmjs.com/package/argue-cli"}
+{"id": "i18next-cli@1.98.0", "source": "npm", "title": "i18next-cli", "version": "1.98.0", "description": "A unified, high-performance i18next CLI.", "url": "https://www.npmjs.com/package/i18next-cli"}
+{"id": "@sanity/cli-core@3.19.0", "source": "npm", "title": "@sanity/cli-core", "version": "3.19.0", "description": "Sanity CLI core package", "url": "https://www.npmjs.com/package/@sanity/cli-core"}

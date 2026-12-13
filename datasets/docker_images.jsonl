@@ -55,3 +55,4 @@
 {"id": "library/phpmyadmin", "source": "docker_hub", "title": "phpmyadmin", "pull_count": 103939532, "star_count": 1152, "description": "phpMyAdmin - A web interface for MySQL and MariaDB.", "url": "https://hub.docker.com/r/library/phpmyadmin"}
 {"id": "library/friendica", "source": "docker_hub", "title": "friendica", "pull_count": 6575375, "star_count": 124, "description": "Welcome to the free social web.", "url": "https://hub.docker.com/r/library/friendica"}
 {"id": "library/matomo", "source": "docker_hub", "title": "matomo", "pull_count": 141839267, "star_count": 361, "description": "Matomo is the leading open-source analytics platform that gives you more than powerful analytics.", "url": "https://hub.docker.com/r/library/matomo"}
+{"id": "library/monica", "source": "docker_hub", "title": "monica", "pull_count": 14784571, "star_count": 230, "description": "Monica – the Personal Relationship Manager.", "url": "https://hub.docker.com/r/library/monica"}
