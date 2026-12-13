@@ -867,3 +867,13 @@
 {"id": "ryaluous/Ikaro2", "source": "huggingface", "title": "ryaluous/Ikaro2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ryaluous/Ikaro2"}
 {"id": "zoarag/umina", "source": "huggingface", "title": "zoarag/umina", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/umina"}
 {"id": "geocketa/angelomaiota", "source": "huggingface", "title": "geocketa/angelomaiota", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/geocketa/angelomaiota"}
+{"id": "FataLabs/Rho1", "source": "huggingface", "title": "FataLabs/Rho1", "likes": 0, "downloads": 0, "task": "text-classification", "url": "https://huggingface.co/FataLabs/Rho1"}
+{"id": "Suraj527/Qwen3.5-9B-StructExtract-bf16", "source": "huggingface", "title": "Suraj527/Qwen3.5-9B-StructExtract-bf16", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Suraj527/Qwen3.5-9B-StructExtract-bf16"}
+{"id": "AdaSakur2/Hiroki-Style-LoRA-Anima", "source": "huggingface", "title": "AdaSakur2/Hiroki-Style-LoRA-Anima", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/AdaSakur2/Hiroki-Style-LoRA-Anima"}
+{"id": "felsager/fineart_nist_bs32", "source": "huggingface", "title": "felsager/fineart_nist_bs32", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/felsager/fineart_nist_bs32"}
+{"id": "RTorney/Qwen4-35B-A3B-Tarkh-v2", "source": "huggingface", "title": "RTorney/Qwen4-35B-A3B-Tarkh-v2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/RTorney/Qwen4-35B-A3B-Tarkh-v2"}
+{"id": "suryansh1914/Wiki-1.5B-8K-Checkpoints", "source": "huggingface", "title": "suryansh1914/Wiki-1.5B-8K-Checkpoints", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/suryansh1914/Wiki-1.5B-8K-Checkpoints"}
+{"id": "Dhairya11/lipreading-grid", "source": "huggingface", "title": "Dhairya11/lipreading-grid", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Dhairya11/lipreading-grid"}
+{"id": "EfazAhmed/coms4705-goemotions-bert-checkpoints", "source": "huggingface", "title": "EfazAhmed/coms4705-goemotions-bert-checkpoints", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/EfazAhmed/coms4705-goemotions-bert-checkpoints"}
+{"id": "MUC-HeTong/MOSAIC-ASR", "source": "huggingface", "title": "MUC-HeTong/MOSAIC-ASR", "likes": 0, "downloads": 0, "task": "automatic-speech-recognition", "url": "https://huggingface.co/MUC-HeTong/MOSAIC-ASR"}
+{"id": "RaulMermans/virtual-insanity", "source": "huggingface", "title": "RaulMermans/virtual-insanity", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/RaulMermans/virtual-insanity"}
