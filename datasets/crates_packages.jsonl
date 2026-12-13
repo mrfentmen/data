@@ -204,3 +204,4 @@
 {"id": "tokio@1.54.2", "source": "crates_io", "title": "tokio", "downloads": 1335229189, "description": "An event-driven, non-blocking I/O platform for writing asynchronous I/O\nbacked applications.\n", "url": "https://crates.io/crates/tokio"}
 {"id": "walkdir@3.1.1", "source": "crates_io", "title": "walkdir", "downloads": 872484471, "description": "Recursively walk a directory.", "url": "https://crates.io/crates/walkdir"}
 {"id": "socket2@0.6.7", "source": "crates_io", "title": "socket2", "downloads": 1661393344, "description": "Utilities for handling networking sockets with a maximal amount of configuration\npossible intended.\n", "url": "https://crates.io/crates/socket2"}
+{"id": "itertools@0.16.0", "source": "crates_io", "title": "itertools", "downloads": 2054673881, "description": "Extra iterator adaptors, iterator methods, free functions, and macros.", "url": "https://crates.io/crates/itertools"}
