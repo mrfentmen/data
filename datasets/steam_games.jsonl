@@ -311,3 +311,5 @@
 {"id": "steam:4097660", "source": "steam_store", "title": "The Wonderland Killings", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1999, "currency": "USD", "url": "https://store.steampowered.com/app/4097660/"}
 {"id": "steam:2658840", "source": "steam_store", "title": "Carsick Carventure", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/2658840/"}
 {"id": "steam:5568180", "source": "steam_store", "title": "Kingdom of Embers", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1999, "currency": "USD", "url": "https://store.steampowered.com/app/5568180/"}
+{"id": "steam:2743260", "source": "steam_store", "title": "Nowhere", "category": "new_releases", "discount_percent": 0, "final_price_cents": 1199, "currency": "USD", "url": "https://store.steampowered.com/app/2743260/"}
+{"id": "steam:4690580", "source": "steam_store", "title": "Astral Industrial Complex", "category": "new_releases", "discount_percent": 0, "final_price_cents": 800, "currency": "USD", "url": "https://store.steampowered.com/app/4690580/"}
