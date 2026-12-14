@@ -48,3 +48,5 @@
 {"id": "sec:TM", "source": "sec_edgar", "title": "TOYOTA MOTOR CORP/", "ticker": "TM", "cik": 1094517, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1094517"}
 {"id": "sec:IBM", "source": "sec_edgar", "title": "INTERNATIONAL BUSINESS MACHINES CORP", "ticker": "IBM", "cik": 51143, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=51143"}
 {"id": "sec:CRWD", "source": "sec_edgar", "title": "CrowdStrike Holdings, Inc.", "ticker": "CRWD", "cik": 1535527, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1535527"}
+{"id": "sec:TXN", "source": "sec_edgar", "title": "TEXAS INSTRUMENTS INC", "ticker": "TXN", "cik": 97476, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97476"}
+{"id": "sec:NFLX", "source": "sec_edgar", "title": "NETFLIX INC", "ticker": "NFLX", "cik": 1065280, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065280"}
