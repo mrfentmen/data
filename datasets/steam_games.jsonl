@@ -399,3 +399,6 @@
 {"id": "steam:4271470", "source": "steam_store", "title": "Cosmo Leap", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4271470/"}
 {"id": "steam:5589330", "source": "steam_store", "title": "Dokimon Frontier", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5589330/"}
 {"id": "steam:2359740", "source": "steam_store", "title": "Adults Only", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/2359740/"}
+{"id": "steam:4382360", "source": "steam_store", "title": "Lucky Sip", "category": "new_releases", "discount_percent": 10, "final_price_cents": 629, "currency": "USD", "url": "https://store.steampowered.com/app/4382360/"}
+{"id": "steam:5303410", "source": "steam_store", "title": "Freeway Fever", "category": "new_releases", "discount_percent": 10, "final_price_cents": 1079, "currency": "USD", "url": "https://store.steampowered.com/app/5303410/"}
+{"id": "steam:4826100", "source": "steam_store", "title": "Bakery Simulator Online", "category": "new_releases", "discount_percent": 20, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/4826100/"}
