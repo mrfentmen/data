@@ -207,3 +207,4 @@
 {"id": "itertools@0.16.0", "source": "crates_io", "title": "itertools", "downloads": 2054673881, "description": "Extra iterator adaptors, iterator methods, free functions, and macros.", "url": "https://crates.io/crates/itertools"}
 {"id": "autocfg@1.5.2", "source": "crates_io", "title": "autocfg", "downloads": 1740351438, "description": "Automatic cfg for Rust compiler features", "url": "https://crates.io/crates/autocfg"}
 {"id": "tracing@0.1.45", "source": "crates_io", "title": "tracing", "downloads": 1191340159, "description": "Application-level tracing for Rust.\n", "url": "https://crates.io/crates/tracing"}
+{"id": "tracing-subscriber@0.3.24", "source": "crates_io", "title": "tracing-subscriber", "downloads": 844252545, "description": "Utilities for implementing and composing `tracing` subscribers.\n", "url": "https://crates.io/crates/tracing-subscriber"}
