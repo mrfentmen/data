@@ -397,3 +397,5 @@
 {"id": "steam:3359700", "source": "steam_store", "title": "Runes & Revenue", "category": "new_releases", "discount_percent": 15, "final_price_cents": 849, "currency": "USD", "url": "https://store.steampowered.com/app/3359700/"}
 {"id": "steam:4884550", "source": "steam_store", "title": "Kins", "category": "new_releases", "discount_percent": 20, "final_price_cents": 639, "currency": "USD", "url": "https://store.steampowered.com/app/4884550/"}
 {"id": "steam:4271470", "source": "steam_store", "title": "Cosmo Leap", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4271470/"}
+{"id": "steam:5589330", "source": "steam_store", "title": "Dokimon Frontier", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5589330/"}
+{"id": "steam:2359740", "source": "steam_store", "title": "Adults Only", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/2359740/"}
