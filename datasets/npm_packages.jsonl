@@ -113,3 +113,5 @@
 {"id": "@tursodatabase/database@0.8.4", "source": "npm", "title": "@tursodatabase/database", "version": "0.8.4", "description": "<p align=\"center\">   <h1 align=\"center\">Turso Database for JavaScript in Node</h1> </p>", "url": "https://www.npmjs.com/package/@tursodatabase/database"}
 {"id": "lowdb@8.0.3", "source": "npm", "title": "lowdb", "version": "8.0.3", "description": "Small JSON database for Node", "url": "https://www.npmjs.com/package/lowdb"}
 {"id": "@supabase/realtime-js@2.120.1", "source": "npm", "title": "@supabase/realtime-js", "version": "2.120.1", "description": "Listen to realtime updates to your PostgreSQL database", "url": "https://www.npmjs.com/package/@supabase/realtime-js"}
+{"id": "oci-database@2.150.0", "source": "npm", "title": "oci-database", "version": "2.150.0", "description": "OCI NodeJS client for Database", "url": "https://www.npmjs.com/package/oci-database"}
+{"id": "@stacksjs/database@0.75.849", "source": "npm", "title": "@stacksjs/database", "version": "0.75.849", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
