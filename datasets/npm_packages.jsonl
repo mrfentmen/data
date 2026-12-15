@@ -115,3 +115,4 @@
 {"id": "@supabase/realtime-js@2.120.1", "source": "npm", "title": "@supabase/realtime-js", "version": "2.120.1", "description": "Listen to realtime updates to your PostgreSQL database", "url": "https://www.npmjs.com/package/@supabase/realtime-js"}
 {"id": "oci-database@2.150.0", "source": "npm", "title": "oci-database", "version": "2.150.0", "description": "OCI NodeJS client for Database", "url": "https://www.npmjs.com/package/oci-database"}
 {"id": "@stacksjs/database@0.75.849", "source": "npm", "title": "@stacksjs/database", "version": "0.75.849", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
+{"id": "@stacksjs/database@0.75.850", "source": "npm", "title": "@stacksjs/database", "version": "0.75.850", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
