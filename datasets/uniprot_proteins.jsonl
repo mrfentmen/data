@@ -78,3 +78,23 @@
 {"id": "P12110", "source": "uniprot", "title": "Collagen alpha-2(VI) chain", "organism": "Homo sapiens", "length": 1019, "url": "https://www.uniprot.org/uniprotkb/P12110"}
 {"id": "P12111", "source": "uniprot", "title": "Collagen alpha-3(VI) chain", "organism": "Homo sapiens", "length": 3177, "url": "https://www.uniprot.org/uniprotkb/P12111"}
 {"id": "P20849", "source": "uniprot", "title": "Collagen alpha-1(IX) chain", "organism": "Homo sapiens", "length": 921, "url": "https://www.uniprot.org/uniprotkb/P20849"}
+{"id": "P14416", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Homo sapiens", "length": 443, "url": "https://www.uniprot.org/uniprotkb/P14416"}
+{"id": "P21917", "source": "uniprot", "title": "Dopamine receptor D4", "organism": "Homo sapiens", "length": 419, "url": "https://www.uniprot.org/uniprotkb/P21917"}
+{"id": "P21728", "source": "uniprot", "title": "Dopamine receptor D1", "organism": "Homo sapiens", "length": 446, "url": "https://www.uniprot.org/uniprotkb/P21728"}
+{"id": "P21918", "source": "uniprot", "title": "Dopamine receptor D5", "organism": "Homo sapiens", "length": 477, "url": "https://www.uniprot.org/uniprotkb/P21918"}
+{"id": "P35462", "source": "uniprot", "title": "Dopamine receptor D3", "organism": "Homo sapiens", "length": 400, "url": "https://www.uniprot.org/uniprotkb/P35462"}
+{"id": "P25115", "source": "uniprot", "title": "Dopamine receptor D5", "organism": "Rattus norvegicus", "length": 475, "url": "https://www.uniprot.org/uniprotkb/P25115"}
+{"id": "Q8BLD9", "source": "uniprot", "title": "Dopamine receptor D5", "organism": "Mus musculus", "length": 478, "url": "https://www.uniprot.org/uniprotkb/Q8BLD9"}
+{"id": "P30729", "source": "uniprot", "title": "Dopamine receptor D4", "organism": "Rattus norvegicus", "length": 387, "url": "https://www.uniprot.org/uniprotkb/P30729"}
+{"id": "P51436", "source": "uniprot", "title": "Dopamine receptor D4", "organism": "Mus musculus", "length": 387, "url": "https://www.uniprot.org/uniprotkb/P51436"}
+{"id": "P30728", "source": "uniprot", "title": "Dopamine receptor D3", "organism": "Mus musculus", "length": 446, "url": "https://www.uniprot.org/uniprotkb/P30728"}
+{"id": "P20288", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Bos taurus", "length": 444, "url": "https://www.uniprot.org/uniprotkb/P20288"}
+{"id": "P61168", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Mus musculus", "length": 444, "url": "https://www.uniprot.org/uniprotkb/P61168"}
+{"id": "P61169", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Rattus norvegicus", "length": 444, "url": "https://www.uniprot.org/uniprotkb/P61169"}
+{"id": "P19020", "source": "uniprot", "title": "Dopamine receptor D3", "organism": "Rattus norvegicus", "length": 446, "url": "https://www.uniprot.org/uniprotkb/P19020"}
+{"id": "P18901", "source": "uniprot", "title": "Dopamine receptor D1", "organism": "Rattus norvegicus", "length": 446, "url": "https://www.uniprot.org/uniprotkb/P18901"}
+{"id": "P60026", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Pan troglodytes", "length": 443, "url": "https://www.uniprot.org/uniprotkb/P60026"}
+{"id": "O77680", "source": "uniprot", "title": "Dopamine receptor D1", "organism": "Macaca mulatta", "length": 446, "url": "https://www.uniprot.org/uniprotkb/O77680"}
+{"id": "Q6TLI9", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Mustela putorius furo", "length": 443, "url": "https://www.uniprot.org/uniprotkb/Q6TLI9"}
+{"id": "O73810", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Meleagris gallopavo", "length": 436, "url": "https://www.uniprot.org/uniprotkb/O73810"}
+{"id": "Q9GJU1", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Canis lupus familiaris", "length": 443, "url": "https://www.uniprot.org/uniprotkb/Q9GJU1"}
