@@ -3114,3 +3114,12 @@
 {"id": "flintglass/Gemma-4-E4B-PrismK8s-GGUF", "source": "huggingface", "title": "flintglass/Gemma-4-E4B-PrismK8s-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/flintglass/Gemma-4-E4B-PrismK8s-GGUF"}
 {"id": "hoangp111/dlm", "source": "huggingface", "title": "hoangp111/dlm", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/hoangp111/dlm"}
 {"id": "mradermacher/gemma-4-31B-it-ariadne-i1-GGUF", "source": "huggingface", "title": "mradermacher/gemma-4-31B-it-ariadne-i1-GGUF", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/mradermacher/gemma-4-31B-it-ariadne-i1-GGUF"}
+{"id": "cis-lmu/glotlid", "source": "huggingface", "title": "cis-lmu/glotlid", "likes": 115, "downloads": 347474, "task": "text-classification", "url": "https://huggingface.co/cis-lmu/glotlid"}
+{"id": "3p3r/aegis-firewall-aio-image-heavy", "source": "huggingface", "title": "3p3r/aegis-firewall-aio-image-heavy", "likes": 0, "downloads": 0, "task": "text-classification", "url": "https://huggingface.co/3p3r/aegis-firewall-aio-image-heavy"}
+{"id": "Bleepest/phase2-v2-b4b2", "source": "huggingface", "title": "Bleepest/phase2-v2-b4b2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Bleepest/phase2-v2-b4b2"}
+{"id": "1bit-MONSTER/Qwen3-Coder-30B-A3B-Q4_0-H32-GGUF", "source": "huggingface", "title": "1bit-MONSTER/Qwen3-Coder-30B-A3B-Q4_0-H32-GGUF", "likes": 1, "downloads": 334, "task": "text-generation", "url": "https://huggingface.co/1bit-MONSTER/Qwen3-Coder-30B-A3B-Q4_0-H32-GGUF"}
+{"id": "dirkdan/s3l1e_lora", "source": "huggingface", "title": "dirkdan/s3l1e_lora", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/dirkdan/s3l1e_lora"}
+{"id": "Brandonhag/AI", "source": "huggingface", "title": "Brandonhag/AI", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Brandonhag/AI"}
+{"id": "oriel9p/MedUPS-Qwen36-27B-GRPO-Midstream", "source": "huggingface", "title": "oriel9p/MedUPS-Qwen36-27B-GRPO-Midstream", "likes": 1, "downloads": 24, "task": "text-generation", "url": "https://huggingface.co/oriel9p/MedUPS-Qwen36-27B-GRPO-Midstream"}
+{"id": "hx168/punctuator", "source": "huggingface", "title": "hx168/punctuator", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/hx168/punctuator"}
+{"id": "nazarverhun/aikkoma-extract", "source": "huggingface", "title": "nazarverhun/aikkoma-extract", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/nazarverhun/aikkoma-extract"}
