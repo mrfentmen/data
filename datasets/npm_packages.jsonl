@@ -138,3 +138,4 @@
 {"id": "@posthog/ai@8.24.10", "source": "npm", "title": "@posthog/ai", "version": "8.24.10", "description": "PostHog Node.js AI integrations", "url": "https://www.npmjs.com/package/@posthog/ai"}
 {"id": "venice-ai-sdk-provider@3.1.1", "source": "npm", "title": "venice-ai-sdk-provider", "version": "3.1.1", "description": "Venice AI provider for the Vercel AI SDK", "url": "https://www.npmjs.com/package/venice-ai-sdk-provider"}
 {"id": "@tanstack/ai-utils@1.1.0", "source": "npm", "title": "@tanstack/ai-utils", "version": "1.1.0", "description": "Shared TypeScript utilities for TanStack AI provider adapters and runtime packages.", "url": "https://www.npmjs.com/package/@tanstack/ai-utils"}
+{"id": "@fission-ai/openspec@2.4.1", "source": "npm", "title": "@fission-ai/openspec", "version": "2.4.1", "description": "AI-native system for spec-driven development", "url": "https://www.npmjs.com/package/@fission-ai/openspec"}
