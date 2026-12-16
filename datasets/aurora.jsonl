@@ -465,3 +465,4 @@
 {"id": "aurora:2026-12-16T07:18:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2026-12-16T07:18:00Z", "max_probability": 31.0, "mean_probability": 1.8090546347452425, "url": "https://www.swpc.noaa.gov/"}
 {"id": "aurora:2026-12-16T07:28:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2026-12-16T07:28:00Z", "max_probability": 30.0, "mean_probability": 1.75, "url": "https://www.swpc.noaa.gov/"}
 {"id": "aurora:2026-12-16T07:38:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2026-12-16T07:38:00Z", "max_probability": 31.0, "mean_probability": 1.802133210558625, "url": "https://www.swpc.noaa.gov/"}
+{"id": "aurora:2026-12-16T07:48:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2026-12-16T07:48:00Z", "max_probability": 31.0, "mean_probability": 1.8171424186617557, "url": "https://www.swpc.noaa.gov/"}
