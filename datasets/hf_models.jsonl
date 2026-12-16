@@ -3200,3 +3200,10 @@
 {"id": "ASD1SAD12/MyAwesomeModel-TestRepo", "source": "huggingface", "title": "ASD1SAD12/MyAwesomeModel-TestRepo", "likes": 0, "downloads": 0, "task": "feature-extraction", "url": "https://huggingface.co/ASD1SAD12/MyAwesomeModel-TestRepo"}
 {"id": "guajardo/s25autostudio-npu-pack", "source": "huggingface", "title": "guajardo/s25autostudio-npu-pack", "likes": 0, "downloads": 18, "task": "", "url": "https://huggingface.co/guajardo/s25autostudio-npu-pack"}
 {"id": "mradermacher/cloudmini-3.3-GGUF", "source": "huggingface", "title": "mradermacher/cloudmini-3.3-GGUF", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/mradermacher/cloudmini-3.3-GGUF"}
+{"id": "MohammadGholizadeh/Qwen2.5-7B-Instruct-owl-gen5-s43", "source": "huggingface", "title": "MohammadGholizadeh/Qwen2.5-7B-Instruct-owl-gen5-s43", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/MohammadGholizadeh/Qwen2.5-7B-Instruct-owl-gen5-s43"}
+{"id": "darioooooo0o/unispec-v1", "source": "huggingface", "title": "darioooooo0o/unispec-v1", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/darioooooo0o/unispec-v1"}
+{"id": "VBoussot/TotalSegmentator-KonfAI", "source": "huggingface", "title": "VBoussot/TotalSegmentator-KonfAI", "likes": 0, "downloads": 1820, "task": "image-segmentation", "url": "https://huggingface.co/VBoussot/TotalSegmentator-KonfAI"}
+{"id": "VBoussot/ImpactSynth", "source": "huggingface", "title": "VBoussot/ImpactSynth", "likes": 0, "downloads": 1209, "task": "image-to-image", "url": "https://huggingface.co/VBoussot/ImpactSynth"}
+{"id": "Pladdra/ben_small", "source": "huggingface", "title": "Pladdra/ben_small", "likes": 0, "downloads": 25, "task": "", "url": "https://huggingface.co/Pladdra/ben_small"}
+{"id": "Gibrail765/Agro_Ulaweng", "source": "huggingface", "title": "Gibrail765/Agro_Ulaweng", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Gibrail765/Agro_Ulaweng"}
+{"id": "Gibrail765/Nexus_Ulaweng", "source": "huggingface", "title": "Gibrail765/Nexus_Ulaweng", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Gibrail765/Nexus_Ulaweng"}
