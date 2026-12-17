@@ -26,3 +26,17 @@
 {"id": "exo:Kepler-383 c", "source": "nasa_exoplanet_archive", "title": "Kepler-383 c", "orbital_period_days": 31.2009333, "temp_k": 420.0, "mass_earth": 0.0, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
 {"id": "exo:Kepler-1652 b", "source": "nasa_exoplanet_archive", "title": "Kepler-1652 b", "orbital_period_days": 38.09824, "temp_k": 288.0, "mass_earth": 0.0, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
 {"id": "exo:HD 191939 f", "source": "nasa_exoplanet_archive", "title": "HD 191939 f", "orbital_period_days": 2200.0, "temp_k": 125.0, "mass_earth": 660.0, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:WASP-12 b", "source": "nasa_exoplanet_archive", "title": "WASP-12 b", "orbital_period_days": 1.09, "temp_k": 2510.0, "mass_earth": 444.962, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:K2-22 b", "source": "nasa_exoplanet_archive", "title": "K2-22 b", "orbital_period_days": 0.381078, "temp_k": 2100.0, "mass_earth": 444.962, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:WASP-19 b", "source": "nasa_exoplanet_archive", "title": "WASP-19 b", "orbital_period_days": 0.78883942, "temp_k": 2067.0, "mass_earth": 354.06262, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:55 Cnc e", "source": "nasa_exoplanet_archive", "title": "55 Cnc e", "orbital_period_days": 0.7365437, "temp_k": 1958.0, "mass_earth": 7.81, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:KELT-8 b", "source": "nasa_exoplanet_archive", "title": "KELT-8 b", "orbital_period_days": 3.24406, "temp_k": 1675.0, "mass_earth": 275.55861, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:HD 209458 b", "source": "nasa_exoplanet_archive", "title": "HD 209458 b", "orbital_period_days": 3.52475, "temp_k": 1484.0, "mass_earth": 0.0, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:HAT-P-1 b", "source": "nasa_exoplanet_archive", "title": "HAT-P-1 b", "orbital_period_days": 4.46, "temp_k": 1320.0, "mass_earth": 168.4499, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:WASP-47 b", "source": "nasa_exoplanet_archive", "title": "WASP-47 b", "orbital_period_days": 4.1591409, "temp_k": 1275.0, "mass_earth": 359.1479, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:HD 189733 b", "source": "nasa_exoplanet_archive", "title": "HD 189733 b", "orbital_period_days": 2.22, "temp_k": 1200.0, "mass_earth": 362.3262, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:WASP-6 b", "source": "nasa_exoplanet_archive", "title": "WASP-6 b", "orbital_period_days": 3.36, "temp_k": 1150.0, "mass_earth": 158.915, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:HAT-P-12 b", "source": "nasa_exoplanet_archive", "title": "HAT-P-12 b", "orbital_period_days": 3.21, "temp_k": 960.0, "mass_earth": 66.7443, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:WASP-80 b", "source": "nasa_exoplanet_archive", "title": "WASP-80 b", "orbital_period_days": 3.06785952, "temp_k": 600.0, "mass_earth": 0.0, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:GJ 1132 b", "source": "nasa_exoplanet_archive", "title": "GJ 1132 b", "orbital_period_days": 1.62893, "temp_k": 409.0, "mass_earth": 1.62, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
+{"id": "exo:WASP-47 c", "source": "nasa_exoplanet_archive", "title": "WASP-47 c", "orbital_period_days": 572.0, "temp_k": 247.0, "mass_earth": 394.1092, "url": "https://exoplanetarchive.ipac.caltech.edu/"}
