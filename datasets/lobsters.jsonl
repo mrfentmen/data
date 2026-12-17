@@ -284,3 +284,4 @@
 {"id": "too2sp", "source": "lobsters", "title": "Writing a debugger for ArkScript", "url": "https://lexp.lt/posts/writing_a_debugger_for_arkscript/", "score": 1, "comments": 0, "tags": "compilers, debugging", "time_utc": "2026-12-17T06:12:57.323-06:00"}
 {"id": "epyska", "source": "lobsters", "title": "Introducing HTC, The Haskell Typechecker", "url": "https://artingh.com/posts/introducing-htc/index.html", "score": 1, "comments": 0, "tags": "haskell", "time_utc": "2026-12-17T06:36:56.096-06:00"}
 {"id": "aqplag", "source": "lobsters", "title": "A deep dive into Rex", "url": "https://flaviocopes.com/rex/", "score": 1, "comments": 1, "tags": "programming", "time_utc": "2026-12-17T07:53:33.748-06:00"}
+{"id": "7c6klc", "source": "lobsters", "title": "Correct Software II: What Went Wrong", "url": "https://brooker.co.za/blog/2026/12/08/incorrectness.html", "score": 1, "comments": 1, "tags": "formalmethods, practices, rust", "time_utc": "2026-12-17T08:30:04.689-06:00"}
