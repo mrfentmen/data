@@ -310,3 +310,6 @@
 {"id": "Virginia Beach:2026-12-17T02:00", "source": "open_meteo_marine", "title": "Virginia Beach waves", "city": "Virginia Beach", "wave_height_m": 0.88, "time_utc": "2026-12-17T02:00", "url": "https://open-meteo.com/"}
 {"id": "San Diego:2026-12-17T02:00", "source": "open_meteo_marine", "title": "San Diego waves", "city": "San Diego", "wave_height_m": 0.68, "time_utc": "2026-12-17T02:00", "url": "https://open-meteo.com/"}
 {"id": "Miami:2026-12-17T02:00", "source": "open_meteo_marine", "title": "Miami waves", "city": "Miami", "wave_height_m": 1.14, "time_utc": "2026-12-17T02:00", "url": "https://open-meteo.com/"}
+{"id": "Virginia Beach:2026-12-17T03:00", "source": "open_meteo_marine", "title": "Virginia Beach waves", "city": "Virginia Beach", "wave_height_m": 0.82, "time_utc": "2026-12-17T03:00", "url": "https://open-meteo.com/"}
+{"id": "San Diego:2026-12-17T03:00", "source": "open_meteo_marine", "title": "San Diego waves", "city": "San Diego", "wave_height_m": 0.68, "time_utc": "2026-12-17T03:00", "url": "https://open-meteo.com/"}
+{"id": "Miami:2026-12-17T03:00", "source": "open_meteo_marine", "title": "Miami waves", "city": "Miami", "wave_height_m": 1.16, "time_utc": "2026-12-17T03:00", "url": "https://open-meteo.com/"}
