@@ -515,3 +515,4 @@
 {"id": "steam:5258220", "source": "steam_store", "title": "El Mequetrefe", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/5258220/"}
 {"id": "steam:5475220", "source": "steam_store", "title": "What do you see, Nell?", "category": "new_releases", "discount_percent": 15, "final_price_cents": 594, "currency": "USD", "url": "https://store.steampowered.com/app/5475220/"}
 {"id": "steam:5276760", "source": "steam_store", "title": "THREADMILL", "category": "new_releases", "discount_percent": 10, "final_price_cents": 899, "currency": "USD", "url": "https://store.steampowered.com/app/5276760/"}
+{"id": "steam:3065800", "source": "steam_store", "title": "Marathon", "category": "top_sellers", "discount_percent": 50, "final_price_cents": 1999, "currency": "USD", "url": "https://store.steampowered.com/app/3065800/"}
