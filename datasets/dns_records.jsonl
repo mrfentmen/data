@@ -25,3 +25,4 @@
 {"id": "89975f1c7f047263", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "40.121.125.32", "ttl": 58, "url": "https://dns.google/query?name=github.com&type=A"}
 {"id": "1fbb01b469ea819b", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "48.202.248.40", "ttl": 44, "url": "https://dns.google/query?name=github.com&type=A"}
 {"id": "d85b3e0ec491a458", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "40.121.125.208", "ttl": 31, "url": "https://dns.google/query?name=github.com&type=A"}
+{"id": "a99e70bcb97df808", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "40.121.125.128", "ttl": 31, "url": "https://dns.google/query?name=github.com&type=A"}
