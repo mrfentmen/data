@@ -557,3 +557,5 @@
 {"id": "steam:5537500", "source": "steam_store", "title": "Fable of: Hero's Army", "category": "new_releases", "discount_percent": 30, "final_price_cents": 699, "currency": "USD", "url": "https://store.steampowered.com/app/5537500/"}
 {"id": "steam:3113670", "source": "steam_store", "title": "The Barkeeper", "category": "new_releases", "discount_percent": 20, "final_price_cents": 559, "currency": "USD", "url": "https://store.steampowered.com/app/3113670/"}
 {"id": "steam:5199350", "source": "steam_store", "title": "Little Hamster: Find and Organize", "category": "new_releases", "discount_percent": 25, "final_price_cents": 749, "currency": "USD", "url": "https://store.steampowered.com/app/5199350/"}
+{"id": "steam:5590990", "source": "steam_store", "title": "Mutoid 2", "category": "new_releases", "discount_percent": 40, "final_price_cents": 299, "currency": "USD", "url": "https://store.steampowered.com/app/5590990/"}
+{"id": "steam:5100350", "source": "steam_store", "title": "Fungus Co.", "category": "new_releases", "discount_percent": 30, "final_price_cents": 209, "currency": "USD", "url": "https://store.steampowered.com/app/5100350/"}
