@@ -210,3 +210,4 @@
 {"id": "tracing-subscriber@0.3.24", "source": "crates_io", "title": "tracing-subscriber", "downloads": 844252545, "description": "Utilities for implementing and composing `tracing` subscribers.\n", "url": "https://crates.io/crates/tracing-subscriber"}
 {"id": "rustc-hash@2.1.5", "source": "crates_io", "title": "rustc-hash", "downloads": 1182347059, "description": "A speedy, non-cryptographic hashing algorithm used by rustc", "url": "https://crates.io/crates/rustc-hash"}
 {"id": "hyper-rustls@0.27.11", "source": "crates_io", "title": "hyper-rustls", "downloads": 917383162, "description": "Rustls+hyper integration for pure rust HTTPS", "url": "https://crates.io/crates/hyper-rustls"}
+{"id": "toml_edit@0.25.22+spec-1.1.0", "source": "crates_io", "title": "toml_edit", "downloads": 1180595804, "description": "Yet another format-preserving TOML parser.", "url": "https://crates.io/crates/toml_edit"}
