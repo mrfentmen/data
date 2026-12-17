@@ -608,3 +608,4 @@
 {"id": "steam:1245620", "source": "steam_store", "title": "ELDEN RING", "category": "top_sellers", "discount_percent": 35, "final_price_cents": 3899, "currency": "USD", "url": "https://store.steampowered.com/app/1245620/"}
 {"id": "steam:4430290", "source": "steam_store", "title": "Mudheim", "category": "new_releases", "discount_percent": 20, "final_price_cents": 559, "currency": "USD", "url": "https://store.steampowered.com/app/4430290/"}
 {"id": "steam:4849900", "source": "steam_store", "title": "Whenster", "category": "new_releases", "discount_percent": 20, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/4849900/"}
+{"id": "steam:1086940", "source": "steam_store", "title": "Baldur's Gate 3", "category": "top_sellers", "discount_percent": 35, "final_price_cents": 3899, "currency": "USD", "url": "https://store.steampowered.com/app/1086940/"}
