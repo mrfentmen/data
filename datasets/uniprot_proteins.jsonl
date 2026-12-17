@@ -98,3 +98,10 @@
 {"id": "Q6TLI9", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Mustela putorius furo", "length": 443, "url": "https://www.uniprot.org/uniprotkb/Q6TLI9"}
 {"id": "O73810", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Meleagris gallopavo", "length": 436, "url": "https://www.uniprot.org/uniprotkb/O73810"}
 {"id": "Q9GJU1", "source": "uniprot", "title": "Dopamine receptor D2", "organism": "Canis lupus familiaris", "length": 443, "url": "https://www.uniprot.org/uniprotkb/Q9GJU1"}
+{"id": "P02110", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Tachyglossus aculeatus aculeatus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02110"}
+{"id": "P01959", "source": "uniprot", "title": "Hemoglobin subunit alpha", "organism": "Equus asinus", "length": 142, "url": "https://www.uniprot.org/uniprotkb/P01959"}
+{"id": "P02087", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Dasypus novemcinctus", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02087"}
+{"id": "P80044", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Trematomus bernacchii", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P80044"}
+{"id": "P02067", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Sus scrofa", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P02067"}
+{"id": "P68223", "source": "uniprot", "title": "Hemoglobin subunit beta", "organism": "Macaca fascicularis", "length": 147, "url": "https://www.uniprot.org/uniprotkb/P68223"}
+{"id": "O42425", "source": "uniprot", "title": "Hemoglobin subunit alpha-2", "organism": "Gadus morhua", "length": 143, "url": "https://www.uniprot.org/uniprotkb/O42425"}

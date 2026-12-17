@@ -3291,3 +3291,8 @@
 {"id": "eigen-evaler/MyAwesomeModel-TestRepo", "source": "huggingface", "title": "eigen-evaler/MyAwesomeModel-TestRepo", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/eigen-evaler/MyAwesomeModel-TestRepo"}
 {"id": "kiel2/Kiel-2.2-Sol", "source": "huggingface", "title": "kiel2/Kiel-2.2-Sol", "likes": 0, "downloads": 17, "task": "text-generation", "url": "https://huggingface.co/kiel2/Kiel-2.2-Sol"}
 {"id": "kiel2/Kiel-2-Poly", "source": "huggingface", "title": "kiel2/Kiel-2-Poly", "likes": 0, "downloads": 5, "task": "sentence-similarity", "url": "https://huggingface.co/kiel2/Kiel-2-Poly"}
+{"id": "tenzm/pwn-latest", "source": "huggingface", "title": "tenzm/pwn-latest", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/tenzm/pwn-latest"}
+{"id": "pictograph/pg-persons-m", "source": "huggingface", "title": "pictograph/pg-persons-m", "likes": 0, "downloads": 0, "task": "image-segmentation", "url": "https://huggingface.co/pictograph/pg-persons-m"}
+{"id": "Yozamoskyi/f0a918c88e824632", "source": "huggingface", "title": "Yozamoskyi/f0a918c88e824632", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Yozamoskyi/f0a918c88e824632"}
+{"id": "wimmmm/deepseek-v4.1-flash-1214-iq2xxs-radiance", "source": "huggingface", "title": "wimmmm/deepseek-v4.1-flash-1214-iq2xxs-radiance", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/wimmmm/deepseek-v4.1-flash-1214-iq2xxs-radiance"}
+{"id": "asfdaasf/MyAwesomeModel-TestRepo", "source": "huggingface", "title": "asfdaasf/MyAwesomeModel-TestRepo", "likes": 0, "downloads": 0, "task": "feature-extraction", "url": "https://huggingface.co/asfdaasf/MyAwesomeModel-TestRepo"}
