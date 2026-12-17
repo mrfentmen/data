@@ -23,3 +23,5 @@
 {"id": "gbif:185008881", "source": "gbif", "title": "Maorimetridae Eagle, 2009", "kingdom": "", "class": "Crinoidea", "url": "https://www.gbif.org/species/185008881"}
 {"id": "gbif:179672398", "source": "gbif", "title": "Bald eagle poxvirus", "kingdom": "Bamfordvirae", "class": "Pokkesviricetes", "url": "https://www.gbif.org/species/179672398"}
 {"id": "gbif:179700140", "source": "gbif", "title": "Mycobacterium phage Eagle", "kingdom": "Heunggongvirae", "class": "Caudoviricetes", "url": "https://www.gbif.org/species/179700140"}
+{"id": "gbif:115488122", "source": "gbif", "title": "Bald eagle poxvirus", "kingdom": "Bamfordvirae", "class": "Pokkesviricetes", "url": "https://www.gbif.org/species/115488122"}
+{"id": "gbif:179715519", "source": "gbif", "title": "Bald eagle hepacivirus", "kingdom": "Orthornavirae", "class": "Flasuviricetes", "url": "https://www.gbif.org/species/179715519"}
