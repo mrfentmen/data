@@ -1,15 +1,15 @@
 # Data quality
 
-122 files checked, 174 new rows on the last fetch
+122 files checked, 175 new rows on the last fetch
 
 | File | Rows | Status | Last fetch | New rows |
 |---|---|---|---|---|
-| `hacker_news.jsonl` | 40 | OK | — | — |
-| `hacker_news_comments.jsonl` | 90801 | OK | — | — |
+| `hacker_news.jsonl` | 60 | OK | — | — |
+| `hacker_news_comments.jsonl` | 91036 | OK | — | — |
 | `wikipedia.jsonl` | 30509 | OK | — | — |
 | `open_library.jsonl` | 152 | OK | — | — |
 | `internet_archive.jsonl` | 494 | OK | — | — |
-| `rss.jsonl` | 1177 | OK | — | — |
+| `rss.jsonl` | 1176 | OK | — | — |
 | `arxiv.jsonl` | 566 | OK | — | — |
 | `usgs_earthquakes.jsonl` | 412 | OK | — | — |
 | `open_meteo.jsonl` | 1910 | OK | — | — |
@@ -31,15 +31,15 @@
 | `github_repos.jsonl` | 20 | OK | 0m | 0 |
 | `air_quality.jsonl` | 558 | OK | 0m | 0 |
 | `holidays.jsonl` | 75 | OK | 0m | 0 |
-| `recipes.jsonl` | 645 | OK | 0m | 1 |
+| `recipes.jsonl` | 644 | OK | 0m | 0 |
 | `quotes.jsonl` | 5 | OK | 0m | 0 |
 | `sun_times.jsonl` | 40 | OK | 0m | 0 |
 | `water_levels.jsonl` | 439 | OK | 0m | 1 |
-| `space_launches.jsonl` | 18 | OK | 10m | 0 |
+| `space_launches.jsonl` | 18 | OK | 0m | 0 |
 | `tv_episodes.jsonl` | 60 | OK | 0m | 0 |
 | `cocktails.jsonl` | 600 | OK | 0m | 0 |
 | `nobel_prizes.jsonl` | 25 | OK | 0m | 0 |
-| `nobel_laureates.jsonl` | 25 | OK | 10m | 0 |
+| `nobel_laureates.jsonl` | 25 | OK | 0m | 0 |
 | `marine_weather.jsonl` | 330 | OK | 0m | 0 |
 | `flood_levels.jsonl` | 30 | OK | 0m | 0 |
 | `jobs.jsonl` | 1036 | OK | 0m | 0 |
@@ -54,25 +54,25 @@
 | `tides.jsonl` | 80 | OK | 0m | 0 |
 | `aurora.jsonl` | 624 | OK | 0m | 1 |
 | `solar_wind.jsonl` | 347 | OK | 0m | 1 |
-| `nasa_images.jsonl` | 25 | OK | 10m | 0 |
-| `exoplanets.jsonl` | 28 | OK | 19m | 0 |
+| `nasa_images.jsonl` | 25 | OK | 0m | 0 |
+| `exoplanets.jsonl` | 28 | OK | 0m | 0 |
 | `moon_phase.jsonl` | 8 | OK | 0m | 0 |
-| `commodities.jsonl` | 1125 | OK | 10m | 4 |
-| `pokemon.jsonl` | 25 | OK | 39m | 0 |
-| `dog_breeds.jsonl` | 50 | OK | 10m | 0 |
-| `cat_tags.jsonl` | 30 | OK | 19m | 0 |
-| `coffees.jsonl` | 20 | OK | 1.0h | 0 |
-| `beers.jsonl` | 20 | OK | 39m | 0 |
+| `commodities.jsonl` | 1129 | OK | 0m | 4 |
+| `pokemon.jsonl` | 25 | OK | 0m | 0 |
+| `dog_breeds.jsonl` | 50 | OK | 0m | 0 |
+| `cat_tags.jsonl` | 30 | OK | 0m | 0 |
+| `coffees.jsonl` | 20 | OK | 0m | 0 |
+| `beers.jsonl` | 20 | OK | 0m | 0 |
 | `aic_art.jsonl` | 1109 | OK | 0m | 0 |
 | `deezer_chart.jsonl` | 23 | OK | 0m | 0 |
 | `lichess_puzzle.jsonl` | 9 | OK | 0m | 0 |
-| `rickmorty_chars.jsonl` | 5 | OK | 19m | 0 |
+| `rickmorty_chars.jsonl` | 5 | OK | 0m | 0 |
 | `ghibli_films.jsonl` | 22 | OK | 0m | 0 |
-| `wiki_day.jsonl` | 204 | OK | 28m | 0 |
-| `sec_tickers.jsonl` | 53 | OK | 28m | 0 |
+| `wiki_day.jsonl` | 204 | OK | 0m | 0 |
+| `sec_tickers.jsonl` | 53 | OK | 0m | 0 |
 | `uk_postcodes.jsonl` | 1773 | OK | 0m | 5 |
 | `inat_obs.jsonl` | 2400 | OK | 0m | 0 |
-| `gbif_species.jsonl` | 25 | OK | 1.0h | 0 |
+| `gbif_species.jsonl` | 25 | OK | 0m | 0 |
 | `ol_authors.jsonl` | 26 | OK | 0m | 0 |
 | `city_pop.jsonl` | 200 | OK | 0m | 0 |
 | `news_tech.jsonl` | 55 | OK | 0m | 0 |
@@ -90,27 +90,27 @@
 | `stackoverflow.jsonl` | 1259 | OK | 0m | 0 |
 | `bitcoin_blocks.jsonl` | 658 | OK | 0m | 0 |
 | `wiki_pageviews.jsonl` | 7991 | OK | 0m | 0 |
-| `cisa_kev.jsonl` | 1850 | OK | 28m | 0 |
+| `cisa_kev.jsonl` | 1850 | OK | 0m | 0 |
 | `treasury_debt.jsonl` | 9 | OK | 0m | 0 |
-| `treasury_rates.jsonl` | 20 | OK | 28m | 0 |
+| `treasury_rates.jsonl` | 20 | OK | 0m | 0 |
 | `federal_register.jsonl` | 414 | OK | 0m | 0 |
 | `fda_recalls.jsonl` | 20 | OK | 0m | 0 |
 | `clinical_trials.jsonl` | 100 | OK | 0m | 0 |
-| `uniprot_proteins.jsonl` | 107 | OK | 28m | 0 |
+| `uniprot_proteins.jsonl` | 107 | OK | 0m | 0 |
 | `pubchem_compounds.jsonl` | 8 | OK | 0m | 0 |
 | `pubmed_papers.jsonl` | 206 | OK | 0m | 0 |
-| `poetry.jsonl` | 692 | OK | 0m | 3 |
+| `poetry.jsonl` | 691 | OK | 0m | 2 |
 | `jokes.jsonl` | 87 | OK | 0m | 0 |
 | `trivia.jsonl` | 2265 | OK | 0m | 2 |
 | `mtg_cards.jsonl` | 1001 | OK | 0m | 3 |
 | `game_deals.jsonl` | 68 | OK | 0m | 0 |
-| `satellites.jsonl` | 121 | OK | 10m | 0 |
+| `satellites.jsonl` | 121 | OK | 0m | 0 |
 | `weather_alerts.jsonl` | 826 | OK | 0m | 0 |
 | `carbon_intensity.jsonl` | 193 | OK | 0m | 0 |
 | `bluesky.jsonl` | 40 | OK | 0m | 0 |
-| `wiki_otd.jsonl` | 101 | OK | 28m | 0 |
+| `wiki_otd.jsonl` | 101 | OK | 0m | 0 |
 | `npm_packages.jsonl` | 170 | OK | 0m | 0 |
-| `pypi_packages.jsonl` | 600 | OK | 39m | 0 |
+| `pypi_packages.jsonl` | 600 | OK | 0m | 0 |
 | `crates_packages.jsonl` | 213 | OK | 0m | 0 |
 | `docker_images.jsonl` | 101 | OK | 0m | 0 |
 | `dns_records.jsonl` | 26 | OK | 0m | 0 |
@@ -119,10 +119,10 @@
 | `hf_models.jsonl` | 3575 | OK | 0m | 8 |
 | `fema_disasters.jsonl` | 40 | OK | 0m | 0 |
 | `buoy_readings.jsonl` | 823 | OK | 0m | 1 |
-| `bsky_replies.jsonl` | 19891 | OK | 0m | 26 |
-| `mastodon_replies.jsonl` | 955 | OK | 0m | 2 |
+| `bsky_replies.jsonl` | 19887 | OK | 0m | 22 |
+| `mastodon_replies.jsonl` | 953 | OK | 0m | 0 |
 | `lemmy_comments.jsonl` | 29462 | OK | 0m | 50 |
-| `lobsters_comments.jsonl` | 751 | OK | 0m | 2 |
-| `stack_comments.jsonl` | 2274 | OK | 0m | 0 |
+| `lobsters_comments.jsonl` | 750 | OK | 0m | 1 |
+| `stack_comments.jsonl` | 2284 | OK | 0m | 10 |
 | `github_comments.jsonl` | 1154 | OK | 0m | 0 |
 | `devto_comments.jsonl` | 234 | OK | 0m | 0 |
