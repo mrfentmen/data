@@ -51,3 +51,4 @@
 {"id": "sec:TXN", "source": "sec_edgar", "title": "TEXAS INSTRUMENTS INC", "ticker": "TXN", "cik": 97476, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=97476"}
 {"id": "sec:NFLX", "source": "sec_edgar", "title": "NETFLIX INC", "ticker": "NFLX", "cik": 1065280, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1065280"}
 {"id": "sec:ANET", "source": "sec_edgar", "title": "Arista Networks, Inc.", "ticker": "ANET", "cik": 1596532, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=1596532"}
+{"id": "sec:AMAT", "source": "sec_edgar", "title": "APPLIED MATERIALS INC /DE", "ticker": "AMAT", "cik": 6951, "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=6951"}
