@@ -724,3 +724,11 @@
 {"id": "NVDA:1797604409", "source": "yahoo_finance", "title": "NVDA $135.87", "symbol": "NVDA", "price_usd": 135.87, "currency": "USD", "timestamp": 1797604409, "url": "https://finance.yahoo.com/quote/NVDA"}
 {"id": "META:1797604408", "source": "yahoo_finance", "title": "META $710.12", "symbol": "META", "price_usd": 710.12, "currency": "USD", "timestamp": 1797604408, "url": "https://finance.yahoo.com/quote/META"}
 {"id": "JPM:1797604407", "source": "yahoo_finance", "title": "JPM $302.86", "symbol": "JPM", "price_usd": 302.86, "currency": "USD", "timestamp": 1797604407, "url": "https://finance.yahoo.com/quote/JPM"}
+{"id": "AAPL:1797605014", "source": "yahoo_finance", "title": "AAPL $326.67", "symbol": "AAPL", "price_usd": 326.67, "currency": "USD", "timestamp": 1797605014, "url": "https://finance.yahoo.com/quote/AAPL"}
+{"id": "MSFT:1797605014", "source": "yahoo_finance", "title": "MSFT $444.648", "symbol": "MSFT", "price_usd": 444.648, "currency": "USD", "timestamp": 1797605014, "url": "https://finance.yahoo.com/quote/MSFT"}
+{"id": "GOOGL:1797605014", "source": "yahoo_finance", "title": "GOOGL $276.87", "symbol": "GOOGL", "price_usd": 276.87, "currency": "USD", "timestamp": 1797605014, "url": "https://finance.yahoo.com/quote/GOOGL"}
+{"id": "AMZN:1797605010", "source": "yahoo_finance", "title": "AMZN $259.327", "symbol": "AMZN", "price_usd": 259.327, "currency": "USD", "timestamp": 1797605010, "url": "https://finance.yahoo.com/quote/AMZN"}
+{"id": "TSLA:1797605015", "source": "yahoo_finance", "title": "TSLA $385.95", "symbol": "TSLA", "price_usd": 385.95, "currency": "USD", "timestamp": 1797605015, "url": "https://finance.yahoo.com/quote/TSLA"}
+{"id": "NVDA:1797605014", "source": "yahoo_finance", "title": "NVDA $136.144", "symbol": "NVDA", "price_usd": 136.144, "currency": "USD", "timestamp": 1797605014, "url": "https://finance.yahoo.com/quote/NVDA"}
+{"id": "META:1797605015", "source": "yahoo_finance", "title": "META $709.025", "symbol": "META", "price_usd": 709.025, "currency": "USD", "timestamp": 1797605015, "url": "https://finance.yahoo.com/quote/META"}
+{"id": "JPM:1797605016", "source": "yahoo_finance", "title": "JPM $302.94", "symbol": "JPM", "price_usd": 302.94, "currency": "USD", "timestamp": 1797605016, "url": "https://finance.yahoo.com/quote/JPM"}
