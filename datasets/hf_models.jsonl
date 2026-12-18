@@ -4673,3 +4673,14 @@
 {"id": "CastlePeak/AnySpaceTime", "source": "huggingface", "title": "CastlePeak/AnySpaceTime", "likes": 2, "downloads": 0, "task": "", "url": "https://huggingface.co/CastlePeak/AnySpaceTime"}
 {"id": "antirez/mistral-5-nano-gguf", "source": "huggingface", "title": "antirez/mistral-5-nano-gguf", "likes": 0, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/antirez/mistral-5-nano-gguf"}
 {"id": "Willlzh/mofh6", "source": "huggingface", "title": "Willlzh/mofh6", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Willlzh/mofh6"}
+{"id": "geocketa/kenfish", "source": "huggingface", "title": "geocketa/kenfish", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/geocketa/kenfish"}
+{"id": "Aitherium/AitherGale-422B-MixedV3-Hadamard", "source": "huggingface", "title": "Aitherium/AitherGale-422B-MixedV3-Hadamard", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Aitherium/AitherGale-422B-MixedV3-Hadamard"}
+{"id": "tiennguyen/TCGA", "source": "huggingface", "title": "tiennguyen/TCGA", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/tiennguyen/TCGA"}
+{"id": "zoarag/WhiteCaliberFox", "source": "huggingface", "title": "zoarag/WhiteCaliberFox", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/WhiteCaliberFox"}
+{"id": "modularStarEncoder/ModularStarEncoder", "source": "huggingface", "title": "modularStarEncoder/ModularStarEncoder", "likes": 2, "downloads": 48, "task": "feature-extraction", "url": "https://huggingface.co/modularStarEncoder/ModularStarEncoder"}
+{"id": "arubrno/atrium-photo-classification-coarse", "source": "huggingface", "title": "arubrno/atrium-photo-classification-coarse", "likes": 0, "downloads": 0, "task": "image-classification", "url": "https://huggingface.co/arubrno/atrium-photo-classification-coarse"}
+{"id": "aiscr/atrium-photo-classification-coarse", "source": "huggingface", "title": "aiscr/atrium-photo-classification-coarse", "likes": 0, "downloads": 0, "task": "image-classification", "url": "https://huggingface.co/aiscr/atrium-photo-classification-coarse"}
+{"id": "Walkowicz/kairos-sotos-3.5-1.7b", "source": "huggingface", "title": "Walkowicz/kairos-sotos-3.5-1.7b", "likes": 0, "downloads": 1593, "task": "text-generation", "url": "https://huggingface.co/Walkowicz/kairos-sotos-3.5-1.7b"}
+{"id": "zoarag/RalFinger", "source": "huggingface", "title": "zoarag/RalFinger", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/RalFinger"}
+{"id": "zoarag/bial", "source": "huggingface", "title": "zoarag/bial", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/bial"}
+{"id": "ykcolab/instructpix2pix-1000-samples-ip2p", "source": "huggingface", "title": "ykcolab/instructpix2pix-1000-samples-ip2p", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ykcolab/instructpix2pix-1000-samples-ip2p"}
