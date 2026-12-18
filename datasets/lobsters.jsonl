@@ -320,3 +320,4 @@
 {"id": "zhkjkk", "source": "lobsters", "title": "Enki Forge: self-hosted Git forge, OCI registry, and MicroVM CI in Erlang/OTP", "url": "https://forge.enki-bridge.eu/enki-bridge/enki-forge", "score": 1, "comments": 1, "tags": "erlang, show, vcs, virtualization", "time_utc": "2026-12-18T10:04:30.901-06:00"}
 {"id": "irw4qu", "source": "lobsters", "title": "Git prepares for its 3.0 release", "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/", "score": 1, "comments": 2, "tags": "vcs", "time_utc": "2026-12-18T11:15:24.848-06:00"}
 {"id": "p6og8c", "source": "lobsters", "title": "Hello, world", "url": "https://denniseum.com/notes/20261218", "score": 1, "comments": 0, "tags": "ai, philosophy", "time_utc": "2026-12-18T12:24:03.052-06:00"}
+{"id": "ooq2m6", "source": "lobsters", "title": "The Yugo Programming Language", "url": "https://serjective.org/yugo/", "score": 1, "comments": 0, "tags": "plt", "time_utc": "2026-12-18T14:39:40.141-06:00"}
