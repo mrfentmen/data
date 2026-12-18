@@ -746,3 +746,4 @@
 {"id": "steam:5662890", "source": "steam_store", "title": "Last Seed", "category": "new_releases", "discount_percent": 0, "final_price_cents": 1099, "currency": "USD", "url": "https://store.steampowered.com/app/5662890/"}
 {"id": "steam:2633050", "source": "steam_store", "title": "My Little Kitty", "category": "new_releases", "discount_percent": 0, "final_price_cents": 99, "currency": "USD", "url": "https://store.steampowered.com/app/2633050/"}
 {"id": "steam:5625660", "source": "steam_store", "title": "Hollow Barrage", "category": "new_releases", "discount_percent": 10, "final_price_cents": 449, "currency": "USD", "url": "https://store.steampowered.com/app/5625660/"}
+{"id": "steam:4845370", "source": "steam_store", "title": "STICKBIT", "category": "new_releases", "discount_percent": 15, "final_price_cents": 679, "currency": "USD", "url": "https://store.steampowered.com/app/4845370/"}
