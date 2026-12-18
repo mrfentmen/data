@@ -650,3 +650,7 @@
 {"id": "steam:4702750", "source": "steam_store", "title": "Tuxedo", "category": "new_releases", "discount_percent": 0, "final_price_cents": 299, "currency": "USD", "url": "https://store.steampowered.com/app/4702750/"}
 {"id": "steam:4381530", "source": "steam_store", "title": "Space Slinger", "category": "new_releases", "discount_percent": 20, "final_price_cents": 399, "currency": "USD", "url": "https://store.steampowered.com/app/4381530/"}
 {"id": "steam:5422920", "source": "steam_store", "title": "World of Two Worlds", "category": "new_releases", "discount_percent": 50, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/5422920/"}
+{"id": "steam:5476140", "source": "steam_store", "title": "KALAT", "category": "new_releases", "discount_percent": 10, "final_price_cents": 629, "currency": "USD", "url": "https://store.steampowered.com/app/5476140/"}
+{"id": "steam:5604510", "source": "steam_store", "title": "SHARD RUSH", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5604510/"}
+{"id": "steam:4234730", "source": "steam_store", "title": "Chuppy Saves the Day", "category": "new_releases", "discount_percent": 15, "final_price_cents": 339, "currency": "USD", "url": "https://store.steampowered.com/app/4234730/"}
+{"id": "steam:5484800", "source": "steam_store", "title": "HOMELESS 1999", "category": "new_releases", "discount_percent": 25, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/5484800/"}
