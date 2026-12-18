@@ -175,3 +175,4 @@
 {"id": "@formatjs/cli@6.23.8", "source": "npm", "title": "@formatjs/cli", "version": "6.23.8", "description": "A CLI for formatjs.", "url": "https://www.npmjs.com/package/@formatjs/cli"}
 {"id": "@depot/cli@0.0.1-cli.2.103.54", "source": "npm", "title": "@depot/cli", "version": "0.0.1-cli.2.103.54", "description": "Depot CLI", "url": "https://www.npmjs.com/package/@depot/cli"}
 {"id": "@doubao-dev/cli@1.0.4", "source": "npm", "title": "@doubao-dev/cli", "version": "1.0.4", "description": "Doubao Dev CLI", "url": "https://www.npmjs.com/package/@doubao-dev/cli"}
+{"id": "@sanity/cli-core@3.19.1", "source": "npm", "title": "@sanity/cli-core", "version": "3.19.1", "description": "Sanity CLI core package", "url": "https://www.npmjs.com/package/@sanity/cli-core"}
