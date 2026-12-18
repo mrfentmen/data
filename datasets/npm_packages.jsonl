@@ -168,3 +168,10 @@
 {"id": "react-draggable@5.0.0", "source": "npm", "title": "react-draggable", "version": "5.0.0", "description": "React draggable component", "url": "https://www.npmjs.com/package/react-draggable"}
 {"id": "@storybook/react@11.0.7", "source": "npm", "title": "@storybook/react", "version": "11.0.7", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
 {"id": "lucide-react@1.94.0", "source": "npm", "title": "lucide-react", "version": "1.94.0", "description": "A Lucide icon library package for React applications.", "url": "https://www.npmjs.com/package/lucide-react"}
+{"id": "@expo/cli@58.1.26", "source": "npm", "title": "@expo/cli", "version": "58.1.26", "description": "The Expo CLI", "url": "https://www.npmjs.com/package/@expo/cli"}
+{"id": "@angular/cli@22.3.2", "source": "npm", "title": "@angular/cli", "version": "22.3.2", "description": "CLI tool for Angular", "url": "https://www.npmjs.com/package/@angular/cli"}
+{"id": "@angular-devkit/schematics-cli@22.3.2", "source": "npm", "title": "@angular-devkit/schematics-cli", "version": "22.3.2", "description": "Angular Schematics - CLI", "url": "https://www.npmjs.com/package/@angular-devkit/schematics-cli"}
+{"id": "@playwright/cli@0.1.27", "source": "npm", "title": "@playwright/cli", "version": "0.1.27", "description": "Playwright CLI", "url": "https://www.npmjs.com/package/@playwright/cli"}
+{"id": "@formatjs/cli@6.23.8", "source": "npm", "title": "@formatjs/cli", "version": "6.23.8", "description": "A CLI for formatjs.", "url": "https://www.npmjs.com/package/@formatjs/cli"}
+{"id": "@depot/cli@0.0.1-cli.2.103.54", "source": "npm", "title": "@depot/cli", "version": "0.0.1-cli.2.103.54", "description": "Depot CLI", "url": "https://www.npmjs.com/package/@depot/cli"}
+{"id": "@doubao-dev/cli@1.0.4", "source": "npm", "title": "@doubao-dev/cli", "version": "1.0.4", "description": "Doubao Dev CLI", "url": "https://www.npmjs.com/package/@doubao-dev/cli"}
