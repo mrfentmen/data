@@ -212,3 +212,4 @@
 {"id": "hyper-rustls@0.27.11", "source": "crates_io", "title": "hyper-rustls", "downloads": 917383162, "description": "Rustls+hyper integration for pure rust HTTPS", "url": "https://crates.io/crates/hyper-rustls"}
 {"id": "toml_edit@0.25.22+spec-1.1.0", "source": "crates_io", "title": "toml_edit", "downloads": 1180595804, "description": "Yet another format-preserving TOML parser.", "url": "https://crates.io/crates/toml_edit"}
 {"id": "cc@1.15.0", "source": "crates_io", "title": "cc", "downloads": 1745480169, "description": "A build-time dependency for Cargo build scripts to assist in invoking the native\nC compiler to compile native C code into a static archive to be linked into Rust\ncode.\n", "url": "https://crates.io/crates/cc"}
+{"id": "block-buffer@0.12.3", "source": "crates_io", "title": "block-buffer", "downloads": 1606837932, "description": "Buffer types for block processing of data", "url": "https://crates.io/crates/block-buffer"}
