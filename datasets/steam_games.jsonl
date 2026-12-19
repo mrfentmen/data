@@ -752,3 +752,6 @@
 {"id": "steam:4548520", "source": "steam_store", "title": "Neon Syntax", "category": "new_releases", "discount_percent": 20, "final_price_cents": 399, "currency": "USD", "url": "https://store.steampowered.com/app/4548520/"}
 {"id": "steam:5572440", "source": "steam_store", "title": "Lord of War", "category": "new_releases", "discount_percent": 20, "final_price_cents": 319, "currency": "USD", "url": "https://store.steampowered.com/app/5572440/"}
 {"id": "steam:5341900", "source": "steam_store", "title": "Click Army", "category": "new_releases", "discount_percent": 20, "final_price_cents": 319, "currency": "USD", "url": "https://store.steampowered.com/app/5341900/"}
+{"id": "steam:5478000", "source": "steam_store", "title": "The Somnus Fracture", "category": "new_releases", "discount_percent": 0, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/5478000/"}
+{"id": "steam:4799200", "source": "steam_store", "title": "Neophyte Protocol", "category": "new_releases", "discount_percent": 40, "final_price_cents": 479, "currency": "USD", "url": "https://store.steampowered.com/app/4799200/"}
+{"id": "steam:4386140", "source": "steam_store", "title": "Arrow Hell", "category": "new_releases", "discount_percent": 34, "final_price_cents": 197, "currency": "USD", "url": "https://store.steampowered.com/app/4386140/"}
