@@ -755,3 +755,5 @@
 {"id": "steam:5478000", "source": "steam_store", "title": "The Somnus Fracture", "category": "new_releases", "discount_percent": 0, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/5478000/"}
 {"id": "steam:4799200", "source": "steam_store", "title": "Neophyte Protocol", "category": "new_releases", "discount_percent": 40, "final_price_cents": 479, "currency": "USD", "url": "https://store.steampowered.com/app/4799200/"}
 {"id": "steam:4386140", "source": "steam_store", "title": "Arrow Hell", "category": "new_releases", "discount_percent": 34, "final_price_cents": 197, "currency": "USD", "url": "https://store.steampowered.com/app/4386140/"}
+{"id": "steam:4534500", "source": "steam_store", "title": "GTFOH", "category": "new_releases", "discount_percent": 0, "final_price_cents": 200, "currency": "USD", "url": "https://store.steampowered.com/app/4534500/"}
+{"id": "steam:5149130", "source": "steam_store", "title": "Whispers from Below", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5149130/"}
