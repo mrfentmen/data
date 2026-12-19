@@ -344,3 +344,4 @@
 {"id": "rzpbu5", "source": "lobsters", "title": "Semantic Versioning is Dead", "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html", "score": 1, "comments": 1, "tags": "programming, vcs", "time_utc": "2026-12-19T09:55:05.626-06:00"}
 {"id": "obcrco", "source": "lobsters", "title": "Go vs Rust: What happens under the hood", "url": "https://planetscale.com/blog/go-vs-rust", "score": 1, "comments": 0, "tags": "go, rust", "time_utc": "2026-12-19T09:52:33.014-06:00"}
 {"id": "pxroda", "source": "lobsters", "title": "Are we over Electron yet?", "url": "https://areweoverelectronyet.com", "score": 1, "comments": 0, "tags": "javascript, web", "time_utc": "2026-12-19T11:56:52.295-06:00"}
+{"id": "bc8opq", "source": "lobsters", "title": "Linear scan register allocation in Datalog", "url": "https://bernsteinbear.com/blog/lsra-datalog/", "score": 1, "comments": 0, "tags": "compilers, logiclangs", "time_utc": "2026-12-19T11:59:56.415-06:00"}
