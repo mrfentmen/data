@@ -778,3 +778,6 @@
 {"id": "steam:2968500", "source": "steam_store", "title": "剑箫行", "category": "new_releases", "discount_percent": 15, "final_price_cents": 169, "currency": "USD", "url": "https://store.steampowered.com/app/2968500/"}
 {"id": "steam:1289670", "source": "steam_store", "title": "EA Play", "category": "top_sellers", "discount_percent": 0, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/1289670/"}
 {"id": "steam:3870940", "source": "steam_store", "title": "VOICES LIE", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/3870940/"}
+{"id": "steam:5260470", "source": "steam_store", "title": "Astral Core", "category": "new_releases", "discount_percent": 0, "final_price_cents": 699, "currency": "USD", "url": "https://store.steampowered.com/app/5260470/"}
+{"id": "steam:5454370", "source": "steam_store", "title": "Rubblebound", "category": "new_releases", "discount_percent": 10, "final_price_cents": 449, "currency": "USD", "url": "https://store.steampowered.com/app/5454370/"}
+{"id": "steam:5671300", "source": "steam_store", "title": "Meme City Mayhem", "category": "new_releases", "discount_percent": 40, "final_price_cents": 59, "currency": "USD", "url": "https://store.steampowered.com/app/5671300/"}
