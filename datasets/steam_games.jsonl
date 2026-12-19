@@ -790,3 +790,6 @@
 {"id": "steam:5636340", "source": "steam_store", "title": "Life Ruckus", "category": "new_releases", "discount_percent": 10, "final_price_cents": 359, "currency": "USD", "url": "https://store.steampowered.com/app/5636340/"}
 {"id": "steam:5337380", "source": "steam_store", "title": "Fin and Flora", "category": "new_releases", "discount_percent": 0, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/5337380/"}
 {"id": "steam:4978610", "source": "steam_store", "title": "PawTop Cats", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4978610/"}
+{"id": "steam:4033420", "source": "steam_store", "title": "Chucho", "category": "new_releases", "discount_percent": 0, "final_price_cents": 199, "currency": "USD", "url": "https://store.steampowered.com/app/4033420/"}
+{"id": "steam:5405790", "source": "steam_store", "title": "Charon's Corner", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5405790/"}
+{"id": "steam:5209780", "source": "steam_store", "title": "Vinaigrette 3", "category": "new_releases", "discount_percent": 25, "final_price_cents": 224, "currency": "USD", "url": "https://store.steampowered.com/app/5209780/"}
