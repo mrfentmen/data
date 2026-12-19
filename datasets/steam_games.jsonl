@@ -774,3 +774,5 @@
 {"id": "steam:5658570", "source": "steam_store", "title": "Mandem Wars", "category": "new_releases", "discount_percent": 0, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/5658570/"}
 {"id": "steam:5641330", "source": "steam_store", "title": "Nobunaga Arena", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5641330/"}
 {"id": "steam:5024160", "source": "steam_store", "title": "Wonils Auto Sound Router", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5024160/"}
+{"id": "steam:5427820", "source": "steam_store", "title": "Cargo Boats", "category": "new_releases", "discount_percent": 10, "final_price_cents": 899, "currency": "USD", "url": "https://store.steampowered.com/app/5427820/"}
+{"id": "steam:2968500", "source": "steam_store", "title": "剑箫行", "category": "new_releases", "discount_percent": 15, "final_price_cents": 169, "currency": "USD", "url": "https://store.steampowered.com/app/2968500/"}
