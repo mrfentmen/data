@@ -786,3 +786,5 @@
 {"id": "steam:5670490", "source": "steam_store", "title": "The Battle of Santa Claus", "category": "new_releases", "discount_percent": 10, "final_price_cents": 1349, "currency": "USD", "url": "https://store.steampowered.com/app/5670490/"}
 {"id": "steam:5767180", "source": "steam_store", "title": "Digital Bench", "category": "new_releases", "discount_percent": 15, "final_price_cents": 1274, "currency": "USD", "url": "https://store.steampowered.com/app/5767180/"}
 {"id": "steam:5658460", "source": "steam_store", "title": "Not Sunk Yet!", "category": "new_releases", "discount_percent": 15, "final_price_cents": 849, "currency": "USD", "url": "https://store.steampowered.com/app/5658460/"}
+{"id": "steam:4980300", "source": "steam_store", "title": "Solenoid", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4980300/"}
+{"id": "steam:5636340", "source": "steam_store", "title": "Life Ruckus", "category": "new_releases", "discount_percent": 10, "final_price_cents": 359, "currency": "USD", "url": "https://store.steampowered.com/app/5636340/"}
