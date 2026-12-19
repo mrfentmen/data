@@ -793,3 +793,5 @@
 {"id": "steam:4033420", "source": "steam_store", "title": "Chucho", "category": "new_releases", "discount_percent": 0, "final_price_cents": 199, "currency": "USD", "url": "https://store.steampowered.com/app/4033420/"}
 {"id": "steam:5405790", "source": "steam_store", "title": "Charon's Corner", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5405790/"}
 {"id": "steam:5209780", "source": "steam_store", "title": "Vinaigrette 3", "category": "new_releases", "discount_percent": 25, "final_price_cents": 224, "currency": "USD", "url": "https://store.steampowered.com/app/5209780/"}
+{"id": "steam:4781090", "source": "steam_store", "title": "Friction", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4781090/"}
+{"id": "steam:5562960", "source": "steam_store", "title": "Hibridya - Conteúdo adicional para o Capítulo 2", "category": "new_releases", "discount_percent": 0, "final_price_cents": 99, "currency": "USD", "url": "https://store.steampowered.com/app/5562960/"}
