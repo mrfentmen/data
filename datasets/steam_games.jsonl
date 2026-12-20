@@ -806,3 +806,5 @@
 {"id": "steam:4970180", "source": "steam_store", "title": "HeroNet", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/4970180/"}
 {"id": "steam:5666520", "source": "steam_store", "title": "StarBurst Incremental", "category": "new_releases", "discount_percent": 15, "final_price_cents": 764, "currency": "USD", "url": "https://store.steampowered.com/app/5666520/"}
 {"id": "steam:4630030", "source": "steam_store", "title": "PieceMonsters", "category": "new_releases", "discount_percent": 40, "final_price_cents": 299, "currency": "USD", "url": "https://store.steampowered.com/app/4630030/"}
+{"id": "steam:4138540", "source": "steam_store", "title": "Stuck in a Trench", "category": "new_releases", "discount_percent": 40, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/4138540/"}
+{"id": "steam:1375140", "source": "steam_store", "title": "The BridgeMancer", "category": "new_releases", "discount_percent": 15, "final_price_cents": 679, "currency": "USD", "url": "https://store.steampowered.com/app/1375140/"}
