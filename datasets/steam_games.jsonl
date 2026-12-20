@@ -803,3 +803,4 @@
 {"id": "steam:5387270", "source": "steam_store", "title": "Pirates' Spat", "category": "new_releases", "discount_percent": 30, "final_price_cents": 419, "currency": "USD", "url": "https://store.steampowered.com/app/5387270/"}
 {"id": "steam:4055330", "source": "steam_store", "title": "Brain Candy", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/4055330/"}
 {"id": "steam:5071850", "source": "steam_store", "title": "Tavern Game Night", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/5071850/"}
+{"id": "steam:4970180", "source": "steam_store", "title": "HeroNet", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/4970180/"}
