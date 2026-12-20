@@ -804,3 +804,5 @@
 {"id": "steam:4055330", "source": "steam_store", "title": "Brain Candy", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/4055330/"}
 {"id": "steam:5071850", "source": "steam_store", "title": "Tavern Game Night", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/5071850/"}
 {"id": "steam:4970180", "source": "steam_store", "title": "HeroNet", "category": "new_releases", "discount_percent": 0, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/4970180/"}
+{"id": "steam:5666520", "source": "steam_store", "title": "StarBurst Incremental", "category": "new_releases", "discount_percent": 15, "final_price_cents": 764, "currency": "USD", "url": "https://store.steampowered.com/app/5666520/"}
+{"id": "steam:4630030", "source": "steam_store", "title": "PieceMonsters", "category": "new_releases", "discount_percent": 40, "final_price_cents": 299, "currency": "USD", "url": "https://store.steampowered.com/app/4630030/"}
