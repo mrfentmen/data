@@ -188,3 +188,4 @@
 {"id": "@netlify/database@2.0.6", "source": "npm", "title": "@netlify/database", "version": "2.0.6", "description": "TypeScript utilities for interacting with Netlify Database", "url": "https://www.npmjs.com/package/@netlify/database"}
 {"id": "@stacksjs/database@0.75.852", "source": "npm", "title": "@stacksjs/database", "version": "0.75.852", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
 {"id": "@cloudbase/database@2.0.1", "source": "npm", "title": "@cloudbase/database", "version": "2.0.1", "description": "database for (node.)js sdk ", "url": "https://www.npmjs.com/package/@cloudbase/database"}
+{"id": "@stacksjs/database@0.75.883", "source": "npm", "title": "@stacksjs/database", "version": "0.75.883", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}

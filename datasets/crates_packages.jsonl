@@ -214,3 +214,4 @@
 {"id": "cc@1.15.0", "source": "crates_io", "title": "cc", "downloads": 1745480169, "description": "A build-time dependency for Cargo build scripts to assist in invoking the native\nC compiler to compile native C code into a static archive to be linked into Rust\ncode.\n", "url": "https://crates.io/crates/cc"}
 {"id": "block-buffer@0.12.3", "source": "crates_io", "title": "block-buffer", "downloads": 1606837932, "description": "Buffer types for block processing of data", "url": "https://crates.io/crates/block-buffer"}
 {"id": "rustls@0.24.0-dev.4", "source": "crates_io", "title": "rustls", "downloads": 1282984621, "description": "Rustls is a modern TLS library written in Rust.", "url": "https://crates.io/crates/rustls"}
+{"id": "tokio@1.55.0", "source": "crates_io", "title": "tokio", "downloads": 1378952351, "description": "An event-driven, non-blocking I/O platform for writing asynchronous I/O\nbacked applications.\n", "url": "https://crates.io/crates/tokio"}
