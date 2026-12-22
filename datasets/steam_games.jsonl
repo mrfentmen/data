@@ -876,3 +876,4 @@
 {"id": "steam:873270", "source": "steam_store", "title": "Rolled Out!", "category": "new_releases", "discount_percent": 25, "final_price_cents": 1499, "currency": "USD", "url": "https://store.steampowered.com/app/873270/"}
 {"id": "steam:5154680", "source": "steam_store", "title": "Little Colony", "category": "new_releases", "discount_percent": 15, "final_price_cents": 424, "currency": "USD", "url": "https://store.steampowered.com/app/5154680/"}
 {"id": "steam:4628340", "source": "steam_store", "title": "Color Cruiser", "category": "new_releases", "discount_percent": 10, "final_price_cents": 359, "currency": "USD", "url": "https://store.steampowered.com/app/4628340/"}
+{"id": "steam:5677060", "source": "steam_store", "title": "Battle of Gods", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5677060/"}
