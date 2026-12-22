@@ -6479,3 +6479,17 @@
 {"id": "guangzhaoli/DragAV", "source": "huggingface", "title": "guangzhaoli/DragAV", "likes": 1, "downloads": 2, "task": "image-to-video", "url": "https://huggingface.co/guangzhaoli/DragAV"}
 {"id": "Xylolabs/medgemma-2-E4B-it-Mobilint-ARIES", "source": "huggingface", "title": "Xylolabs/medgemma-2-E4B-it-Mobilint-ARIES", "likes": 0, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/Xylolabs/medgemma-2-E4B-it-Mobilint-ARIES"}
 {"id": "netprojects/Qwen4-35B-A3B-hermes-adapted-GGUF", "source": "huggingface", "title": "netprojects/Qwen4-35B-A3B-hermes-adapted-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/netprojects/Qwen4-35B-A3B-hermes-adapted-GGUF"}
+{"id": "cylumi/Ekventor", "source": "huggingface", "title": "cylumi/Ekventor", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/cylumi/Ekventor"}
+{"id": "JunkyByte/GOLeWM", "source": "huggingface", "title": "JunkyByte/GOLeWM", "likes": 0, "downloads": 0, "task": "reinforcement-learning", "url": "https://huggingface.co/JunkyByte/GOLeWM"}
+{"id": "zoarag/188aa670", "source": "huggingface", "title": "zoarag/188aa670", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/188aa670"}
+{"id": "Reduanul1997/RepositoryE15_Paper_Reproduction", "source": "huggingface", "title": "Reduanul1997/RepositoryE15_Paper_Reproduction", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Reduanul1997/RepositoryE15_Paper_Reproduction"}
+{"id": "zoarag/KarianaH", "source": "huggingface", "title": "zoarag/KarianaH", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/KarianaH"}
+{"id": "zoarag/qwerty001", "source": "huggingface", "title": "zoarag/qwerty001", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/qwerty001"}
+{"id": "Numaro/Qwen4-35B-A3B-NumaroQ-GGUF", "source": "huggingface", "title": "Numaro/Qwen4-35B-A3B-NumaroQ-GGUF", "likes": 1, "downloads": 241, "task": "", "url": "https://huggingface.co/Numaro/Qwen4-35B-A3B-NumaroQ-GGUF"}
+{"id": "Autcust/autodidact", "source": "huggingface", "title": "Autcust/autodidact", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/Autcust/autodidact"}
+{"id": "Xylolabs/Ornith-1.5-35B-A3B-MLX-6bit", "source": "huggingface", "title": "Xylolabs/Ornith-1.5-35B-A3B-MLX-6bit", "likes": 0, "downloads": 475, "task": "text-generation", "url": "https://huggingface.co/Xylolabs/Ornith-1.5-35B-A3B-MLX-6bit"}
+{"id": "eloxYUP223/ChessOpenAI-mini", "source": "huggingface", "title": "eloxYUP223/ChessOpenAI-mini", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/eloxYUP223/ChessOpenAI-mini"}
+{"id": "Mythreyee-1006/incidental-findings-models", "source": "huggingface", "title": "Mythreyee-1006/incidental-findings-models", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Mythreyee-1006/incidental-findings-models"}
+{"id": "zoarag/Ryia1417", "source": "huggingface", "title": "zoarag/Ryia1417", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/Ryia1417"}
+{"id": "geocketa/Kisaku_KK77", "source": "huggingface", "title": "geocketa/Kisaku_KK77", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/geocketa/Kisaku_KK77"}
+{"id": "CrowdGPT/Crowd-v1.7", "source": "huggingface", "title": "CrowdGPT/Crowd-v1.7", "likes": 2, "downloads": 540, "task": "text-generation", "url": "https://huggingface.co/CrowdGPT/Crowd-v1.7"}
