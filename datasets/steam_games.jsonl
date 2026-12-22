@@ -882,3 +882,5 @@
 {"id": "steam:5028130", "source": "steam_store", "title": "The Callahan Curse", "category": "new_releases", "discount_percent": 15, "final_price_cents": 2124, "currency": "USD", "url": "https://store.steampowered.com/app/5028130/"}
 {"id": "steam:1391530", "source": "steam_store", "title": "Mud and Blood", "category": "new_releases", "discount_percent": 0, "final_price_cents": 1299, "currency": "USD", "url": "https://store.steampowered.com/app/1391530/"}
 {"id": "steam:5336520", "source": "steam_store", "title": "DeadFront", "category": "new_releases", "discount_percent": 20, "final_price_cents": 479, "currency": "USD", "url": "https://store.steampowered.com/app/5336520/"}
+{"id": "steam:5057880", "source": "steam_store", "title": "RE:CHAINED ~Links of Redemption~", "category": "new_releases", "discount_percent": 0, "final_price_cents": 1399, "currency": "USD", "url": "https://store.steampowered.com/app/5057880/"}
+{"id": "steam:5470330", "source": "steam_store", "title": "Dark Sanctum", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/5470330/"}
