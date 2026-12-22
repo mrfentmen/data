@@ -877,3 +877,6 @@
 {"id": "steam:5154680", "source": "steam_store", "title": "Little Colony", "category": "new_releases", "discount_percent": 15, "final_price_cents": 424, "currency": "USD", "url": "https://store.steampowered.com/app/5154680/"}
 {"id": "steam:4628340", "source": "steam_store", "title": "Color Cruiser", "category": "new_releases", "discount_percent": 10, "final_price_cents": 359, "currency": "USD", "url": "https://store.steampowered.com/app/4628340/"}
 {"id": "steam:5677060", "source": "steam_store", "title": "Battle of Gods", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5677060/"}
+{"id": "steam:5575170", "source": "steam_store", "title": "Tabletop Rogue Playing Game", "category": "new_releases", "discount_percent": 0, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/5575170/"}
+{"id": "steam:5457150", "source": "steam_store", "title": "Hopwood", "category": "new_releases", "discount_percent": 30, "final_price_cents": 349, "currency": "USD", "url": "https://store.steampowered.com/app/5457150/"}
+{"id": "steam:5028130", "source": "steam_store", "title": "The Callahan Curse", "category": "new_releases", "discount_percent": 15, "final_price_cents": 2124, "currency": "USD", "url": "https://store.steampowered.com/app/5028130/"}
