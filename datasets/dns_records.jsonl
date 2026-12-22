@@ -31,3 +31,4 @@
 {"id": "00a150a9ca8773ae", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "48.200.82.112", "ttl": 24, "url": "https://dns.google/query?name=github.com&type=A"}
 {"id": "7a5aebad2955481a", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "40.121.125.176", "ttl": 38, "url": "https://dns.google/query?name=github.com&type=A"}
 {"id": "e8979a2b8540d8b7", "source": "cloudflare_doh", "title": "wikipedia.org", "record_type": "A", "data": "208.80.153.224", "ttl": 127, "url": "https://dns.google/query?name=wikipedia.org&type=A"}
+{"id": "fff240d949070f58", "source": "cloudflare_doh", "title": "github.com", "record_type": "A", "data": "48.202.91.176", "ttl": 8, "url": "https://dns.google/query?name=github.com&type=A"}
