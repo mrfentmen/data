@@ -231,3 +231,4 @@
 {"id": "lucide-react@1.95.0", "source": "npm", "title": "lucide-react", "version": "1.95.0", "description": "A Lucide icon library package for React applications.", "url": "https://www.npmjs.com/package/lucide-react"}
 {"id": "@vitejs/plugin-react@6.4.0", "source": "npm", "title": "@vitejs/plugin-react", "version": "6.4.0", "description": "The default Vite plugin for React projects", "url": "https://www.npmjs.com/package/@vitejs/plugin-react"}
 {"id": "@storybook/react@11.0.8", "source": "npm", "title": "@storybook/react", "version": "11.0.8", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
+{"id": "@storybook/react@11.1.0", "source": "npm", "title": "@storybook/react", "version": "11.1.0", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
