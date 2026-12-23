@@ -238,3 +238,4 @@
 {"id": "@react-native/community-cli-plugin@0.89.1", "source": "npm", "title": "@react-native/community-cli-plugin", "version": "0.89.1", "description": "Core CLI commands for React Native", "url": "https://www.npmjs.com/package/@react-native/community-cli-plugin"}
 {"id": "@sanity/cli-core@3.20.1", "source": "npm", "title": "@sanity/cli-core", "version": "3.20.1", "description": "Sanity CLI core package", "url": "https://www.npmjs.com/package/@sanity/cli-core"}
 {"id": "sandbox-cli-detector@0.2.0", "source": "npm", "title": "sandbox-cli-detector", "version": "0.2.0", "description": "Detect whether a CLI is running inside a sandboxed environment", "url": "https://www.npmjs.com/package/sandbox-cli-detector"}
+{"id": "@mintlify/cli@4.1.205", "source": "npm", "title": "@mintlify/cli", "version": "4.1.205", "description": "The Mintlify CLI", "url": "https://www.npmjs.com/package/@mintlify/cli"}
