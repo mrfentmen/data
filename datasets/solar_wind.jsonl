@@ -717,3 +717,4 @@
 {"id": "solarwind:2026-12-23T22:24:00Z", "source": "noaa_swpc", "title": "Solar wind speed", "speed_km_s": 526.0, "time_utc": "2026-12-23T22:24:00Z", "url": "https://www.swpc.noaa.gov/"}
 {"id": "solarwind:2026-12-23T22:41:00Z", "source": "noaa_swpc", "title": "Solar wind speed", "speed_km_s": 518.0, "time_utc": "2026-12-23T22:41:00Z", "url": "https://www.swpc.noaa.gov/"}
 {"id": "solarwind:2026-12-23T22:57:00Z", "source": "noaa_swpc", "title": "Solar wind speed", "speed_km_s": 503.0, "time_utc": "2026-12-23T22:57:00Z", "url": "https://www.swpc.noaa.gov/"}
+{"id": "solarwind:2026-12-23T23:07:00Z", "source": "noaa_swpc", "title": "Solar wind speed", "speed_km_s": 512.0, "time_utc": "2026-12-23T23:07:00Z", "url": "https://www.swpc.noaa.gov/"}

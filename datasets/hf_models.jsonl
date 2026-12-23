@@ -7184,3 +7184,11 @@
 {"id": "geocketa/NeuralVandal", "source": "huggingface", "title": "geocketa/NeuralVandal", "likes": 2, "downloads": 0, "task": "", "url": "https://huggingface.co/geocketa/NeuralVandal"}
 {"id": "geocketa/dkpc69", "source": "huggingface", "title": "geocketa/dkpc69", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/geocketa/dkpc69"}
 {"id": "zoarag/Tyberzandari", "source": "huggingface", "title": "zoarag/Tyberzandari", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/Tyberzandari"}
+{"id": "shiromiya/ShiroRVC-Resources", "source": "huggingface", "title": "shiromiya/ShiroRVC-Resources", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/shiromiya/ShiroRVC-Resources"}
+{"id": "c4tdr0ut/Sekhmet-2", "source": "huggingface", "title": "c4tdr0ut/Sekhmet-2", "likes": 0, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/c4tdr0ut/Sekhmet-2"}
+{"id": "anatolicvs/gr00t-n1.7-urdf2vla-franka-finetunes", "source": "huggingface", "title": "anatolicvs/gr00t-n1.7-urdf2vla-franka-finetunes", "likes": 0, "downloads": 0, "task": "robotics", "url": "https://huggingface.co/anatolicvs/gr00t-n1.7-urdf2vla-franka-finetunes"}
+{"id": "micrograin/Mira-400M", "source": "huggingface", "title": "micrograin/Mira-400M", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/micrograin/Mira-400M"}
+{"id": "seabbs/chronos-3-mini-nowcast", "source": "huggingface", "title": "seabbs/chronos-3-mini-nowcast", "likes": 0, "downloads": 15, "task": "time-series-forecasting", "url": "https://huggingface.co/seabbs/chronos-3-mini-nowcast"}
+{"id": "seabbs/chronos-3-tiny-nowcast", "source": "huggingface", "title": "seabbs/chronos-3-tiny-nowcast", "likes": 0, "downloads": 34, "task": "time-series-forecasting", "url": "https://huggingface.co/seabbs/chronos-3-tiny-nowcast"}
+{"id": "AsadIsmail/Wan2.2-TI2V-5B-ternary", "source": "huggingface", "title": "AsadIsmail/Wan2.2-TI2V-5B-ternary", "likes": 2, "downloads": 30, "task": "text-to-video", "url": "https://huggingface.co/AsadIsmail/Wan2.2-TI2V-5B-ternary"}
+{"id": "AsadIsmail/Wan2.1-T2V-1.3B-ternary", "source": "huggingface", "title": "AsadIsmail/Wan2.1-T2V-1.3B-ternary", "likes": 1, "downloads": 9, "task": "text-to-video", "url": "https://huggingface.co/AsadIsmail/Wan2.1-T2V-1.3B-ternary"}
