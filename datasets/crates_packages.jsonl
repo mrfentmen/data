@@ -217,3 +217,4 @@
 {"id": "tokio@1.55.0", "source": "crates_io", "title": "tokio", "downloads": 1378952351, "description": "An event-driven, non-blocking I/O platform for writing asynchronous I/O\nbacked applications.\n", "url": "https://crates.io/crates/tokio"}
 {"id": "rand_chacha@0.10.1", "source": "crates_io", "title": "rand_chacha", "downloads": 1907988499, "description": "ChaCha random number generator\n", "url": "https://crates.io/crates/rand_chacha"}
 {"id": "rustix@1.1.7", "source": "crates_io", "title": "rustix", "downloads": 1635192732, "description": "Safe Rust bindings to POSIX/Unix/Linux/Winsock-like syscalls", "url": "https://crates.io/crates/rustix"}
+{"id": "uuid@1.30.0", "source": "crates_io", "title": "uuid", "downloads": 1159196299, "description": "A library to generate and parse UUIDs.", "url": "https://crates.io/crates/uuid"}

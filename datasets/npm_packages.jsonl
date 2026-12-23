@@ -232,3 +232,8 @@
 {"id": "@vitejs/plugin-react@6.4.0", "source": "npm", "title": "@vitejs/plugin-react", "version": "6.4.0", "description": "The default Vite plugin for React projects", "url": "https://www.npmjs.com/package/@vitejs/plugin-react"}
 {"id": "@storybook/react@11.0.8", "source": "npm", "title": "@storybook/react", "version": "11.0.8", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
 {"id": "@storybook/react@11.1.0", "source": "npm", "title": "@storybook/react", "version": "11.1.0", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
+{"id": "@expo/cli@58.1.27", "source": "npm", "title": "@expo/cli", "version": "58.1.27", "description": "The Expo CLI", "url": "https://www.npmjs.com/package/@expo/cli"}
+{"id": "@doubao-dev/cli@1.0.10", "source": "npm", "title": "@doubao-dev/cli", "version": "1.0.10", "description": "Doubao Dev CLI", "url": "https://www.npmjs.com/package/@doubao-dev/cli"}
+{"id": "@formatjs/cli@6.24.8", "source": "npm", "title": "@formatjs/cli", "version": "6.24.8", "description": "A CLI for formatjs.", "url": "https://www.npmjs.com/package/@formatjs/cli"}
+{"id": "@react-native/community-cli-plugin@0.89.1", "source": "npm", "title": "@react-native/community-cli-plugin", "version": "0.89.1", "description": "Core CLI commands for React Native", "url": "https://www.npmjs.com/package/@react-native/community-cli-plugin"}
+{"id": "@sanity/cli-core@3.20.1", "source": "npm", "title": "@sanity/cli-core", "version": "3.20.1", "description": "Sanity CLI core package", "url": "https://www.npmjs.com/package/@sanity/cli-core"}
