@@ -6672,3 +6672,14 @@
 {"id": "RyanYr/asyncrl-async_s5_mb8_grpo_cliphi0p28_tn0_ev128-gs140-bf16", "source": "huggingface", "title": "RyanYr/asyncrl-async_s5_mb8_grpo_cliphi0p28_tn0_ev128-gs140-bf16", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/RyanYr/asyncrl-async_s5_mb8_grpo_cliphi0p28_tn0_ev128-gs140-bf16"}
 {"id": "superbolt-labs/Qwen3.8-27B-GGUF", "source": "huggingface", "title": "superbolt-labs/Qwen3.8-27B-GGUF", "likes": 0, "downloads": 3540, "task": "text-generation", "url": "https://huggingface.co/superbolt-labs/Qwen3.8-27B-GGUF"}
 {"id": "yurunyyr/asyncrl-m8b_async_s5_mb8_grpo_cliphi0p28_tn0_ev128-gs20-bf16", "source": "huggingface", "title": "yurunyyr/asyncrl-m8b_async_s5_mb8_grpo_cliphi0p28_tn0_ev128-gs20-bf16", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/yurunyyr/asyncrl-m8b_async_s5_mb8_grpo_cliphi0p28_tn0_ev128-gs20-bf16"}
+{"id": "doanhlt/retryvla-runs", "source": "huggingface", "title": "doanhlt/retryvla-runs", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/doanhlt/retryvla-runs"}
+{"id": "berkimren/himalayan-landslide-hlad-yolo26s-640-v1", "source": "huggingface", "title": "berkimren/himalayan-landslide-hlad-yolo26s-640-v1", "likes": 0, "downloads": 0, "task": "object-detection", "url": "https://huggingface.co/berkimren/himalayan-landslide-hlad-yolo26s-640-v1"}
+{"id": "julz12590/s", "source": "huggingface", "title": "julz12590/s", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/julz12590/s"}
+{"id": "Xylolabs/gemma-4-E4B-it-NVFP4", "source": "huggingface", "title": "Xylolabs/gemma-4-E4B-it-NVFP4", "likes": 0, "downloads": 197, "task": "image-text-to-text", "url": "https://huggingface.co/Xylolabs/gemma-4-E4B-it-NVFP4"}
+{"id": "sharp0203/cn11", "source": "huggingface", "title": "sharp0203/cn11", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn11"}
+{"id": "sharp0203/cn10", "source": "huggingface", "title": "sharp0203/cn10", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn10"}
+{"id": "sharp0203/cn12", "source": "huggingface", "title": "sharp0203/cn12", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn12"}
+{"id": "sharp0203/cn17", "source": "huggingface", "title": "sharp0203/cn17", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn17"}
+{"id": "sharp0203/cn28", "source": "huggingface", "title": "sharp0203/cn28", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn28"}
+{"id": "sharp0203/cn30", "source": "huggingface", "title": "sharp0203/cn30", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn30"}
+{"id": "sharp0203/cn13", "source": "huggingface", "title": "sharp0203/cn13", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/sharp0203/cn13"}
