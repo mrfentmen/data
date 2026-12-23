@@ -949,3 +949,5 @@
 {"id": "steam:4128730", "source": "steam_store", "title": "Fantasy Wars: Endless Heroes", "category": "new_releases", "discount_percent": 30, "final_price_cents": 349, "currency": "USD", "url": "https://store.steampowered.com/app/4128730/"}
 {"id": "steam:5643730", "source": "steam_store", "title": "Million Ball Pit", "category": "new_releases", "discount_percent": 0, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/5643730/"}
 {"id": "steam:5533300", "source": "steam_store", "title": "Żyrardów Tycoon", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/5533300/"}
+{"id": "steam:5633260", "source": "steam_store", "title": "Solitaire After Dark", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5633260/"}
+{"id": "steam:4239590", "source": "steam_store", "title": "Sword Master Story", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4239590/"}
