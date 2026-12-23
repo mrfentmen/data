@@ -241,3 +241,4 @@
 {"id": "@mintlify/cli@4.1.205", "source": "npm", "title": "@mintlify/cli", "version": "4.1.205", "description": "The Mintlify CLI", "url": "https://www.npmjs.com/package/@mintlify/cli"}
 {"id": "@types/cli-progress@3.11.6", "source": "npm", "title": "@types/cli-progress", "version": "3.11.6", "description": "TypeScript definitions for cli-progress", "url": "https://www.npmjs.com/package/@types/cli-progress"}
 {"id": "@depot/cli@0.0.1-cli.2.103.55", "source": "npm", "title": "@depot/cli", "version": "0.0.1-cli.2.103.55", "description": "Depot CLI", "url": "https://www.npmjs.com/package/@depot/cli"}
+{"id": "agent-cli-detector@0.1.8", "source": "npm", "title": "agent-cli-detector", "version": "0.1.8", "description": "Detect whether a JavaScript CLI is running inside a coding agent.", "url": "https://www.npmjs.com/package/agent-cli-detector"}
