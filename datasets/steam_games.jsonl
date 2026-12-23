@@ -942,3 +942,4 @@
 {"id": "steam:1417650", "source": "steam_store", "title": "Jaeger", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1279, "currency": "USD", "url": "https://store.steampowered.com/app/1417650/"}
 {"id": "steam:4536740", "source": "steam_store", "title": "Echoes", "category": "new_releases", "discount_percent": 15, "final_price_cents": 764, "currency": "USD", "url": "https://store.steampowered.com/app/4536740/"}
 {"id": "steam:5583510", "source": "steam_store", "title": "Ore A Billion", "category": "new_releases", "discount_percent": 20, "final_price_cents": 399, "currency": "USD", "url": "https://store.steampowered.com/app/5583510/"}
+{"id": "steam:2511760", "source": "steam_store", "title": "Nothorian", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/2511760/"}
