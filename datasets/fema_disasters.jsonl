@@ -38,3 +38,4 @@
 {"id": "a20f76676b7b2ad6", "source": "fema", "title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING", "state": "KS", "incident_type": "Severe Storm", "date": "2026-12-01", "url": "https://www.fema.gov/disaster/4965"}
 {"id": "9deb2805cb15deda", "source": "fema", "title": "SEVERE STORMS AND FLOODING ASSOCIATED WITH HURRICANE POLO", "state": "NM", "incident_type": "Flood", "date": "2026-12-01", "url": "https://www.fema.gov/disaster/4964"}
 {"id": "a7907031101c1b31", "source": "fema", "title": "SEVERE STORMS, STRAIGHT-LINE WINDS, TORNADOES, AND FLOODING", "state": "KS", "incident_type": "Severe Storm", "date": "2026-12-01", "url": "https://www.fema.gov/disaster/4965"}
+{"id": "5a33496d5b8e2b71", "source": "fema", "title": "HURRICANE ISAIAS", "state": "AL", "incident_type": "Hurricane", "date": "2026-12-01", "url": "https://www.fema.gov/disaster/4963"}

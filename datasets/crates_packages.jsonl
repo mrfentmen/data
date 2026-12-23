@@ -220,3 +220,5 @@
 {"id": "uuid@1.30.0", "source": "crates_io", "title": "uuid", "downloads": 1159196299, "description": "A library to generate and parse UUIDs.", "url": "https://crates.io/crates/uuid"}
 {"id": "thiserror-impl@2.0.23", "source": "crates_io", "title": "thiserror-impl", "downloads": 2202272671, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
 {"id": "thiserror@2.0.23", "source": "crates_io", "title": "thiserror", "downloads": 2202150507, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
+{"id": "thiserror-impl@2.0.24", "source": "crates_io", "title": "thiserror-impl", "downloads": 2204962156, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
+{"id": "thiserror@2.0.24", "source": "crates_io", "title": "thiserror", "downloads": 2204840260, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}

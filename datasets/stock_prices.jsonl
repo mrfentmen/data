@@ -985,3 +985,10 @@
 {"id": "META:1797973201", "source": "yahoo_finance", "title": "META $732.04", "symbol": "META", "price_usd": 732.04, "currency": "USD", "timestamp": 1797973201, "url": "https://finance.yahoo.com/quote/META"}
 {"id": "JPM:1797973201", "source": "yahoo_finance", "title": "JPM $307.6", "symbol": "JPM", "price_usd": 307.6, "currency": "USD", "timestamp": 1797973201, "url": "https://finance.yahoo.com/quote/JPM"}
 {"id": "JPM:1797973202", "source": "yahoo_finance", "title": "JPM $307.5", "symbol": "JPM", "price_usd": 307.5, "currency": "USD", "timestamp": 1797973202, "url": "https://finance.yahoo.com/quote/JPM"}
+{"id": "MSFT:1798044205", "source": "yahoo_finance", "title": "MSFT $458.005", "symbol": "MSFT", "price_usd": 458.005, "currency": "USD", "timestamp": 1798044205, "url": "https://finance.yahoo.com/quote/MSFT"}
+{"id": "GOOGL:1798044203", "source": "yahoo_finance", "title": "GOOGL $288.22", "symbol": "GOOGL", "price_usd": 288.22, "currency": "USD", "timestamp": 1798044203, "url": "https://finance.yahoo.com/quote/GOOGL"}
+{"id": "AMZN:1798044205", "source": "yahoo_finance", "title": "AMZN $270.87", "symbol": "AMZN", "price_usd": 270.87, "currency": "USD", "timestamp": 1798044205, "url": "https://finance.yahoo.com/quote/AMZN"}
+{"id": "TSLA:1798044205", "source": "yahoo_finance", "title": "TSLA $392.39", "symbol": "TSLA", "price_usd": 392.39, "currency": "USD", "timestamp": 1798044205, "url": "https://finance.yahoo.com/quote/TSLA"}
+{"id": "NVDA:1798044205", "source": "yahoo_finance", "title": "NVDA $135.885", "symbol": "NVDA", "price_usd": 135.885, "currency": "USD", "timestamp": 1798044205, "url": "https://finance.yahoo.com/quote/NVDA"}
+{"id": "META:1798044204", "source": "yahoo_finance", "title": "META $726.63", "symbol": "META", "price_usd": 726.63, "currency": "USD", "timestamp": 1798044204, "url": "https://finance.yahoo.com/quote/META"}
+{"id": "JPM:1798044202", "source": "yahoo_finance", "title": "JPM $307.98", "symbol": "JPM", "price_usd": 307.98, "currency": "USD", "timestamp": 1798044202, "url": "https://finance.yahoo.com/quote/JPM"}
