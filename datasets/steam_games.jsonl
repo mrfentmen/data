@@ -1001,3 +1001,5 @@
 {"id": "steam:4438840", "source": "steam_store", "title": "Upadillo", "category": "new_releases", "discount_percent": 20, "final_price_cents": 559, "currency": "USD", "url": "https://store.steampowered.com/app/4438840/"}
 {"id": "steam:5300330", "source": "steam_store", "title": "Drift Riot", "category": "new_releases", "discount_percent": 33, "final_price_cents": 1004, "currency": "USD", "url": "https://store.steampowered.com/app/5300330/"}
 {"id": "steam:5623270", "source": "steam_store", "title": "The Last Core: PANOPTICON", "category": "new_releases", "discount_percent": 15, "final_price_cents": 339, "currency": "USD", "url": "https://store.steampowered.com/app/5623270/"}
+{"id": "steam:5695310", "source": "steam_store", "title": "Mugkeeper: Tidy Up the Grand Mug Hall!", "category": "new_releases", "discount_percent": 15, "final_price_cents": 254, "currency": "USD", "url": "https://store.steampowered.com/app/5695310/"}
+{"id": "steam:5490130", "source": "steam_store", "title": "Amezida", "category": "new_releases", "discount_percent": 10, "final_price_cents": 900, "currency": "USD", "url": "https://store.steampowered.com/app/5490130/"}
