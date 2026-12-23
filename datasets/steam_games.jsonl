@@ -991,3 +991,7 @@
 {"id": "steam:5673090", "source": "steam_store", "title": "Jurodo", "category": "new_releases", "discount_percent": 15, "final_price_cents": 3399, "currency": "USD", "url": "https://store.steampowered.com/app/5673090/"}
 {"id": "steam:5664110", "source": "steam_store", "title": "Threnvast", "category": "new_releases", "discount_percent": 0, "final_price_cents": 199, "currency": "USD", "url": "https://store.steampowered.com/app/5664110/"}
 {"id": "steam:5737080", "source": "steam_store", "title": "Bergbau", "category": "new_releases", "discount_percent": 20, "final_price_cents": 399, "currency": "USD", "url": "https://store.steampowered.com/app/5737080/"}
+{"id": "steam:5625250", "source": "steam_store", "title": "SingTogether", "category": "new_releases", "discount_percent": 0, "final_price_cents": 500, "currency": "USD", "url": "https://store.steampowered.com/app/5625250/"}
+{"id": "steam:5773980", "source": "steam_store", "title": "KAVRO", "category": "new_releases", "discount_percent": 10, "final_price_cents": 359, "currency": "USD", "url": "https://store.steampowered.com/app/5773980/"}
+{"id": "steam:5403550", "source": "steam_store", "title": "Runemoor", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5403550/"}
+{"id": "steam:5626680", "source": "steam_store", "title": "Go to Bed!", "category": "new_releases", "discount_percent": 15, "final_price_cents": 594, "currency": "USD", "url": "https://store.steampowered.com/app/5626680/"}
