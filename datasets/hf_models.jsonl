@@ -7375,3 +7375,10 @@
 {"id": "ScAGI/agi-counts", "source": "huggingface", "title": "ScAGI/agi-counts", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ScAGI/agi-counts"}
 {"id": "amd/Qwen3.8-Flash-Next-Quark-MXFP4", "source": "huggingface", "title": "amd/Qwen3.8-Flash-Next-Quark-MXFP4", "likes": 11, "downloads": 33100, "task": "image-text-to-text", "url": "https://huggingface.co/amd/Qwen3.8-Flash-Next-Quark-MXFP4"}
 {"id": "mradermacher/MySky-9B-v2-GGUF", "source": "huggingface", "title": "mradermacher/MySky-9B-v2-GGUF", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/mradermacher/MySky-9B-v2-GGUF"}
+{"id": "internlm/Sage-NCP-Preview-9B-Instruct", "source": "huggingface", "title": "internlm/Sage-NCP-Preview-9B-Instruct", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct"}
+{"id": "evolocal/inferyard-tiny-qwen3", "source": "huggingface", "title": "evolocal/inferyard-tiny-qwen3", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/evolocal/inferyard-tiny-qwen3"}
+{"id": "yinita/ps4mas-ckpts-20261113", "source": "huggingface", "title": "yinita/ps4mas-ckpts-20261113", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/yinita/ps4mas-ckpts-20261113"}
+{"id": "internlm/Sage-NCP-Preview-9B-Base", "source": "huggingface", "title": "internlm/Sage-NCP-Preview-9B-Base", "likes": 0, "downloads": 2, "task": "text-generation", "url": "https://huggingface.co/internlm/Sage-NCP-Preview-9B-Base"}
+{"id": "abooka8/ATOM-5B-GRPO-v3", "source": "huggingface", "title": "abooka8/ATOM-5B-GRPO-v3", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/abooka8/ATOM-5B-GRPO-v3"}
+{"id": "zhnz/k8m-p2vnx", "source": "huggingface", "title": "zhnz/k8m-p2vnx", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zhnz/k8m-p2vnx"}
+{"id": "inferencerlabs/GLM-5.4-MLX-Q4", "source": "huggingface", "title": "inferencerlabs/GLM-5.4-MLX-Q4", "likes": 0, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/inferencerlabs/GLM-5.4-MLX-Q4"}
