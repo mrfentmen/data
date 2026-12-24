@@ -2451,3 +2451,7 @@
 {"id": "CL=F:1798109115", "source": "yahoo_finance", "title": "Oil WTI $81.12", "symbol": "CL=F", "price_usd": 81.12, "currency": "USD", "timestamp": 1798109115, "url": "https://finance.yahoo.com/quote/CL%3DF"}
 {"id": "SI=F:1798109066", "source": "yahoo_finance", "title": "Silver $42.705", "symbol": "SI=F", "price_usd": 42.705, "currency": "USD", "timestamp": 1798109066, "url": "https://finance.yahoo.com/quote/SI%3DF"}
 {"id": "HG=F:1798109104", "source": "yahoo_finance", "title": "Copper $5.516", "symbol": "HG=F", "price_usd": 5.516, "currency": "USD", "timestamp": 1798109104, "url": "https://finance.yahoo.com/quote/HG%3DF"}
+{"id": "GC=F:1798120960", "source": "yahoo_finance", "title": "Gold $3652.6", "symbol": "GC=F", "price_usd": 3652.6, "currency": "USD", "timestamp": 1798120960, "url": "https://finance.yahoo.com/quote/GC%3DF"}
+{"id": "CL=F:1798120967", "source": "yahoo_finance", "title": "Oil WTI $80.67", "symbol": "CL=F", "price_usd": 80.67, "currency": "USD", "timestamp": 1798120967, "url": "https://finance.yahoo.com/quote/CL%3DF"}
+{"id": "SI=F:1798120947", "source": "yahoo_finance", "title": "Silver $42.745", "symbol": "SI=F", "price_usd": 42.745, "currency": "USD", "timestamp": 1798120947, "url": "https://finance.yahoo.com/quote/SI%3DF"}
+{"id": "HG=F:1798120967", "source": "yahoo_finance", "title": "Copper $5.53", "symbol": "HG=F", "price_usd": 5.53, "currency": "USD", "timestamp": 1798120967, "url": "https://finance.yahoo.com/quote/HG%3DF"}
