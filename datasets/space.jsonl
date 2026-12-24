@@ -1162,3 +1162,4 @@
 {"id": "iss:1798075477", "source": "iss", "title": "International Space Station", "latitude": -1.3950069623363, "longitude": 147.67245247271, "timestamp": 1798075477, "url": "https://api.wheretheiss.at/v1/satellites/25544"}
 {"id": "iss:1798075992", "source": "iss", "title": "International Space Station", "latitude": -26.914219840577, "longitude": 167.94850238647, "timestamp": 1798075992, "url": "https://api.wheretheiss.at/v1/satellites/25544"}
 {"id": "iss:1798076479", "source": "iss", "title": "International Space Station", "latitude": -46.144748147429, "longitude": -162.64876322564, "timestamp": 1798076479, "url": "https://api.wheretheiss.at/v1/satellites/25544"}
+{"id": "iss:1798076999", "source": "iss", "title": "International Space Station", "latitude": -50.692595090643, "longitude": -113.94167843666, "timestamp": 1798076999, "url": "https://api.wheretheiss.at/v1/satellites/25544"}
