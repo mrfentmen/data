@@ -461,3 +461,4 @@
 {"id": "rov17e", "source": "lobsters", "title": "Scheme Index (R7RS large + SRFIs)", "url": "https://scheme-index.aartaka.me/r7rs_all.html", "score": 1, "comments": 0, "tags": "api, lisp", "time_utc": "2026-12-24T21:20:52.380-06:00"}
 {"id": "zkkjzg", "source": "lobsters", "title": "IRC docs and links", "url": "https://ircdocs.horse/", "score": 1, "comments": 0, "tags": "networking", "time_utc": "2026-12-24T23:03:31.052-06:00"}
 {"id": "qfsoht", "source": "lobsters", "title": "Writing an ASan Runtime in Zig #0", "url": "https://dzfrias.dev/blog/asan-zig-0/", "score": 1, "comments": 0, "tags": "zig", "time_utc": "2026-12-24T22:55:09.562-06:00"}
+{"id": "folnqa", "source": "lobsters", "title": "ZeroTier data security incident", "url": "https://status.zerotier.com/posts/details/PEAUZTB", "score": 1, "comments": 0, "tags": "security", "time_utc": "2026-12-25T01:32:57.189-06:00"}
