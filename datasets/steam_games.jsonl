@@ -1101,3 +1101,4 @@
 {"id": "steam:5219030", "source": "steam_store", "title": "YumeGirl", "category": "new_releases", "discount_percent": 50, "final_price_cents": 99, "currency": "USD", "url": "https://store.steampowered.com/app/5219030/"}
 {"id": "steam:5663770", "source": "steam_store", "title": "Gorilla vs 100 Humans", "category": "new_releases", "discount_percent": 0, "final_price_cents": 199, "currency": "USD", "url": "https://store.steampowered.com/app/5663770/"}
 {"id": "steam:4663870", "source": "steam_store", "title": "Bake Masters", "category": "new_releases", "discount_percent": 10, "final_price_cents": 899, "currency": "USD", "url": "https://store.steampowered.com/app/4663870/"}
+{"id": "steam:2868840", "source": "steam_store", "title": "Slay the Spire 2", "category": "top_sellers", "discount_percent": 20, "final_price_cents": 1999, "currency": "USD", "url": "https://store.steampowered.com/app/2868840/"}
