@@ -258,3 +258,4 @@
 {"id": "@stacksjs/database@0.76.8", "source": "npm", "title": "@stacksjs/database", "version": "0.76.8", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
 {"id": "@stacksjs/database@0.76.10", "source": "npm", "title": "@stacksjs/database", "version": "0.76.10", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
 {"id": "@stacksjs/database@0.76.11", "source": "npm", "title": "@stacksjs/database", "version": "0.76.11", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
+{"id": "@stacksjs/database@0.76.14", "source": "npm", "title": "@stacksjs/database", "version": "0.76.14", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
