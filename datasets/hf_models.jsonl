@@ -7939,3 +7939,12 @@
 {"id": "microvnn/onnx_convert", "source": "huggingface", "title": "microvnn/onnx_convert", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/microvnn/onnx_convert"}
 {"id": "peasantsmith/Hy4.1-Flash-Maya-GGUF", "source": "huggingface", "title": "peasantsmith/Hy4.1-Flash-Maya-GGUF", "likes": 15, "downloads": 0, "task": "", "url": "https://huggingface.co/peasantsmith/Hy4.1-Flash-Maya-GGUF"}
 {"id": "mradermacher/Infinite-Horizon-26B-A4B-GGUF", "source": "huggingface", "title": "mradermacher/Infinite-Horizon-26B-A4B-GGUF", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/mradermacher/Infinite-Horizon-26B-A4B-GGUF"}
+{"id": "abooka8/ATOM-5B-RLVR-v2", "source": "huggingface", "title": "abooka8/ATOM-5B-RLVR-v2", "likes": 0, "downloads": 604, "task": "text-generation", "url": "https://huggingface.co/abooka8/ATOM-5B-RLVR-v2"}
+{"id": "mintucode/pokemon-image-recognition", "source": "huggingface", "title": "mintucode/pokemon-image-recognition", "likes": 0, "downloads": 0, "task": "image-classification", "url": "https://huggingface.co/mintucode/pokemon-image-recognition"}
+{"id": "Plata68/AI_generated_image", "source": "huggingface", "title": "Plata68/AI_generated_image", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Plata68/AI_generated_image"}
+{"id": "PerfectWin/georas2vec-model", "source": "huggingface", "title": "PerfectWin/georas2vec-model", "likes": 1, "downloads": 0, "task": "image-segmentation", "url": "https://huggingface.co/PerfectWin/georas2vec-model"}
+{"id": "Plata68/AI_generated_image_8", "source": "huggingface", "title": "Plata68/AI_generated_image_8", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Plata68/AI_generated_image_8"}
+{"id": "1f/dual-axis", "source": "huggingface", "title": "1f/dual-axis", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/1f/dual-axis"}
+{"id": "oahosoh/IWC-Qwen-27B-OW-V3-RP", "source": "huggingface", "title": "oahosoh/IWC-Qwen-27B-OW-V3-RP", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/oahosoh/IWC-Qwen-27B-OW-V3-RP"}
+{"id": "mickael-palma/mila-helpers", "source": "huggingface", "title": "mickael-palma/mila-helpers", "likes": 1, "downloads": 981, "task": "", "url": "https://huggingface.co/mickael-palma/mila-helpers"}
+{"id": "somnangveth/Khmer-G2P-ByT5-Small-V2", "source": "huggingface", "title": "somnangveth/Khmer-G2P-ByT5-Small-V2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/somnangveth/Khmer-G2P-ByT5-Small-V2"}
