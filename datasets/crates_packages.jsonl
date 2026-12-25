@@ -222,3 +222,4 @@
 {"id": "thiserror@2.0.23", "source": "crates_io", "title": "thiserror", "downloads": 2202150507, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
 {"id": "thiserror-impl@2.0.24", "source": "crates_io", "title": "thiserror-impl", "downloads": 2204962156, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
 {"id": "thiserror@2.0.24", "source": "crates_io", "title": "thiserror", "downloads": 2204840260, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
+{"id": "smallvec@2.0.0", "source": "crates_io", "title": "smallvec", "downloads": 1730150624, "description": "'Small vector' optimization: store up to a small number of items on the stack", "url": "https://crates.io/crates/smallvec"}
