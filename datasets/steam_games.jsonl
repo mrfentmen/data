@@ -1093,3 +1093,4 @@
 {"id": "steam:4621840", "source": "steam_store", "title": "The Fun-gi Haven", "category": "new_releases", "discount_percent": 0, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/4621840/"}
 {"id": "steam:5039610", "source": "steam_store", "title": "Paper Bride 8 Tree of Myriadborn", "category": "new_releases", "discount_percent": 10, "final_price_cents": 899, "currency": "USD", "url": "https://store.steampowered.com/app/5039610/"}
 {"id": "steam:5649580", "source": "steam_store", "title": "PAC - Parallel Access Computer", "category": "new_releases", "discount_percent": 20, "final_price_cents": 399, "currency": "USD", "url": "https://store.steampowered.com/app/5649580/"}
+{"id": "steam:4172060", "source": "steam_store", "title": "DRAMAtical Murder re:code NITRO ARCHIVE", "category": "new_releases", "discount_percent": 30, "final_price_cents": 2099, "currency": "USD", "url": "https://store.steampowered.com/app/4172060/"}
