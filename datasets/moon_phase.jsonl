@@ -14,3 +14,4 @@
 {"id": "moon:2026-12-23", "source": "computed", "title": "Moon phase today", "age_days": 13.61, "illumination": 0.985, "date": "2026-12-23", "url": "https://en.wikipedia.org/wiki/Lunar_phase"}
 {"id": "moon:2026-12-24", "source": "computed", "title": "Moon phase today", "age_days": 14.57, "illumination": 1.0, "date": "2026-12-24", "url": "https://en.wikipedia.org/wiki/Lunar_phase"}
 {"id": "moon:2026-12-25", "source": "computed", "title": "Moon phase today", "age_days": 15.61, "illumination": 0.992, "date": "2026-12-25", "url": "https://en.wikipedia.org/wiki/Lunar_phase"}
+{"id": "moon:2026-12-26", "source": "computed", "title": "Moon phase today", "age_days": 16.61, "illumination": 0.962, "date": "2026-12-26", "url": "https://en.wikipedia.org/wiki/Lunar_phase"}
