@@ -1189,3 +1189,5 @@
 {"id": "steam:5793640", "source": "steam_store", "title": "Trust Me, I'm a Builder", "category": "new_releases", "discount_percent": 30, "final_price_cents": 489, "currency": "USD", "url": "https://store.steampowered.com/app/5793640/"}
 {"id": "steam:4074240", "source": "steam_store", "title": "Combo Smith", "category": "new_releases", "discount_percent": 30, "final_price_cents": 559, "currency": "USD", "url": "https://store.steampowered.com/app/4074240/"}
 {"id": "steam:5672160", "source": "steam_store", "title": "Space Beans: Crystal Calamity", "category": "new_releases", "discount_percent": 0, "final_price_cents": 199, "currency": "USD", "url": "https://store.steampowered.com/app/5672160/"}
+{"id": "steam:5554130", "source": "steam_store", "title": "TACTICTOE", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5554130/"}
+{"id": "steam:5673770", "source": "steam_store", "title": "Bloom Match", "category": "new_releases", "discount_percent": 10, "final_price_cents": 449, "currency": "USD", "url": "https://store.steampowered.com/app/5673770/"}
