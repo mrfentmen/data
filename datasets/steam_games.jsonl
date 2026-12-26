@@ -1201,3 +1201,5 @@
 {"id": "steam:4775510", "source": "steam_store", "title": "Phemx", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4775510/"}
 {"id": "steam:5789790", "source": "steam_store", "title": "The Rite of Quellath", "category": "new_releases", "discount_percent": 20, "final_price_cents": 879, "currency": "USD", "url": "https://store.steampowered.com/app/5789790/"}
 {"id": "steam:5772870", "source": "steam_store", "title": "Pocket Lives", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1039, "currency": "USD", "url": "https://store.steampowered.com/app/5772870/"}
+{"id": "steam:4337870", "source": "steam_store", "title": "FOED - Fantasy Of Everlasting Dream", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/4337870/"}
+{"id": "steam:5066730", "source": "steam_store", "title": "Look Again", "category": "new_releases", "discount_percent": 10, "final_price_cents": 449, "currency": "USD", "url": "https://store.steampowered.com/app/5066730/"}
