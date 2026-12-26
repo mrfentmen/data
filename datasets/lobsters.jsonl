@@ -482,3 +482,4 @@
 {"id": "12fja2", "source": "lobsters", "title": "Publishing Git repos with a static site generator", "url": "https://alexwlchan.net/2026/static-git/", "score": 2, "comments": 0, "tags": "vcs", "time_utc": "2026-12-26T07:41:39.316-06:00"}
 {"id": "b4uvul", "source": "lobsters", "title": "How BART works", "url": "https://gaissmai.github.io/bart/", "score": 2, "comments": 0, "tags": "go, performance", "time_utc": "2026-12-26T08:38:31.532-06:00"}
 {"id": "fabg4b", "source": "lobsters", "title": "End Of An Era", "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era", "score": 1, "comments": 0, "tags": "games, programming", "time_utc": "2026-12-26T08:42:59.154-06:00"}
+{"id": "h30ad1", "source": "lobsters", "title": "Glibc cbrt is not monotonic", "url": "https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic", "score": 1, "comments": 0, "tags": "linux, math", "time_utc": "2026-12-26T09:02:29.873-06:00"}
