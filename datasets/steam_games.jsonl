@@ -1183,3 +1183,4 @@
 {"id": "steam:3625250", "source": "steam_store", "title": "Square Off", "category": "new_releases", "discount_percent": 30, "final_price_cents": 559, "currency": "USD", "url": "https://store.steampowered.com/app/3625250/"}
 {"id": "steam:5772990", "source": "steam_store", "title": "Salty Pop!", "category": "new_releases", "discount_percent": 0, "final_price_cents": 100, "currency": "USD", "url": "https://store.steampowered.com/app/5772990/"}
 {"id": "steam:5428300", "source": "steam_store", "title": "MOI", "category": "new_releases", "discount_percent": 20, "final_price_cents": 239, "currency": "USD", "url": "https://store.steampowered.com/app/5428300/"}
+{"id": "steam:3686020", "source": "steam_store", "title": "Cozy Trails", "category": "new_releases", "discount_percent": 20, "final_price_cents": 799, "currency": "USD", "url": "https://store.steampowered.com/app/3686020/"}
