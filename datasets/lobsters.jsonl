@@ -479,3 +479,4 @@
 {"id": "abnuoo", "source": "lobsters", "title": "C3 0.8.7 Released", "url": "https://c3-lang.org/blog/c3_0_8_7_a_big_heap_of_cleanup/", "score": 1, "comments": 0, "tags": "c", "time_utc": "2026-12-26T03:41:11.950-06:00"}
 {"id": "npbk6t", "source": "lobsters", "title": "Static site hosting, only slightly overengineered", "url": "https://overengineer.dev/blog/2026/12/26/static-site-hosting/", "score": 1, "comments": 0, "tags": "web", "time_utc": "2026-12-26T04:22:50.246-06:00"}
 {"id": "jgumtv", "source": "lobsters", "title": "10-411: Compilers for Machine Learning", "url": "https://10-411.com/", "score": 1, "comments": 0, "tags": "compilers, education", "time_utc": "2026-12-26T05:55:25.899-06:00"}
+{"id": "12fja2", "source": "lobsters", "title": "Publishing Git repos with a static site generator", "url": "https://alexwlchan.net/2026/static-git/", "score": 2, "comments": 0, "tags": "vcs", "time_utc": "2026-12-26T07:41:39.316-06:00"}
