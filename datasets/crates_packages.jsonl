@@ -228,3 +228,4 @@
 {"id": "proc-macro2@1.0.109", "source": "crates_io", "title": "proc-macro2", "downloads": 2293425889, "description": "A substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case.", "url": "https://crates.io/crates/proc-macro2"}
 {"id": "async-trait@0.1.95", "source": "crates_io", "title": "async-trait", "downloads": 967920295, "description": "Type erasure for async trait methods", "url": "https://crates.io/crates/async-trait"}
 {"id": "proc-macro2@1.0.112", "source": "crates_io", "title": "proc-macro2", "downloads": 2299156094, "description": "A substitute implementation of the compiler's `proc_macro` API to decouple token-based libraries from the procedural macro use case.", "url": "https://crates.io/crates/proc-macro2"}
+{"id": "syn@3.0.11", "source": "crates_io", "title": "syn", "downloads": 3718032704, "description": "Parser for Rust source code", "url": "https://crates.io/crates/syn"}
