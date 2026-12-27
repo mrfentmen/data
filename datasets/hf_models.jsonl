@@ -8911,3 +8911,9 @@
 {"id": "mcedro/nm_gemma-4-12b-it-medbad-sft-s0", "source": "huggingface", "title": "mcedro/nm_gemma-4-12b-it-medbad-sft-s0", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/mcedro/nm_gemma-4-12b-it-medbad-sft-s0"}
 {"id": "Dfordata/face_recognition", "source": "huggingface", "title": "Dfordata/face_recognition", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Dfordata/face_recognition"}
 {"id": "Yingxu12/findbot-results", "source": "huggingface", "title": "Yingxu12/findbot-results", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Yingxu12/findbot-results"}
+{"id": "AhhVeeDaa/WITNESS-PS5-v1", "source": "huggingface", "title": "AhhVeeDaa/WITNESS-PS5-v1", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/AhhVeeDaa/WITNESS-PS5-v1"}
+{"id": "zhouxingcoding/Sentiment-analysis-system", "source": "huggingface", "title": "zhouxingcoding/Sentiment-analysis-system", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zhouxingcoding/Sentiment-analysis-system"}
+{"id": "yunfengWu/See-Attn", "source": "huggingface", "title": "yunfengWu/See-Attn", "likes": 0, "downloads": 0, "task": "text-to-video", "url": "https://huggingface.co/yunfengWu/See-Attn"}
+{"id": "ThalisAI/solstice-yelan-lora", "source": "huggingface", "title": "ThalisAI/solstice-yelan-lora", "likes": 0, "downloads": 0, "task": "text-to-image", "url": "https://huggingface.co/ThalisAI/solstice-yelan-lora"}
+{"id": "Zaharoffsergey/DeepFaceLab-models", "source": "huggingface", "title": "Zaharoffsergey/DeepFaceLab-models", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Zaharoffsergey/DeepFaceLab-models"}
+{"id": "ggufvault/Youtu-LLM-2B-i1-GGUF", "source": "huggingface", "title": "ggufvault/Youtu-LLM-2B-i1-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/ggufvault/Youtu-LLM-2B-i1-GGUF"}
