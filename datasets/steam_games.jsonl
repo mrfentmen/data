@@ -1260,3 +1260,4 @@
 {"id": "steam:5049610", "source": "steam_store", "title": "The Varitav", "category": "new_releases", "discount_percent": 15, "final_price_cents": 424, "currency": "USD", "url": "https://store.steampowered.com/app/5049610/"}
 {"id": "steam:5354980", "source": "steam_store", "title": "Goodnight Hotline", "category": "new_releases", "discount_percent": 22, "final_price_cents": 233, "currency": "USD", "url": "https://store.steampowered.com/app/5354980/"}
 {"id": "steam:5783910", "source": "steam_store", "title": "Hanabing! ~Firework Weaver~", "category": "new_releases", "discount_percent": 20, "final_price_cents": 639, "currency": "USD", "url": "https://store.steampowered.com/app/5783910/"}
+{"id": "steam:1203620", "source": "steam_store", "title": "Enshrouded", "category": "top_sellers", "discount_percent": 20, "final_price_cents": 3199, "currency": "USD", "url": "https://store.steampowered.com/app/1203620/"}
