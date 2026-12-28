@@ -235,3 +235,5 @@
 {"id": "syn@3.0.12", "source": "crates_io", "title": "syn", "downloads": 3725491131, "description": "Parser for Rust source code", "url": "https://crates.io/crates/syn"}
 {"id": "thiserror-impl@2.0.26", "source": "crates_io", "title": "thiserror-impl", "downloads": 2245604974, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
 {"id": "thiserror@2.0.26", "source": "crates_io", "title": "thiserror", "downloads": 2245489166, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
+{"id": "thiserror-impl@2.0.27", "source": "crates_io", "title": "thiserror-impl", "downloads": 2247795844, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
+{"id": "thiserror@2.0.27", "source": "crates_io", "title": "thiserror", "downloads": 2247680045, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
