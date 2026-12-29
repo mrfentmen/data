@@ -10260,3 +10260,10 @@
 {"id": "LucaVogel/ppo-lunarlander", "source": "huggingface", "title": "LucaVogel/ppo-lunarlander", "likes": 0, "downloads": 0, "task": "reinforcement-learning", "url": "https://huggingface.co/LucaVogel/ppo-lunarlander"}
 {"id": "teamsleeping/EMS-350M", "source": "huggingface", "title": "teamsleeping/EMS-350M", "likes": 1, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/teamsleeping/EMS-350M"}
 {"id": "Grawnch/hy41-flash-wv82-slipknot-wip", "source": "huggingface", "title": "Grawnch/hy41-flash-wv82-slipknot-wip", "likes": 1, "downloads": 223, "task": "", "url": "https://huggingface.co/Grawnch/hy41-flash-wv82-slipknot-wip"}
+{"id": "Gogul99/ecm_2027world", "source": "huggingface", "title": "Gogul99/ecm_2027world", "likes": 0, "downloads": 119, "task": "", "url": "https://huggingface.co/Gogul99/ecm_2027world"}
+{"id": "cremefriache/ravenvault-kestrel-gguf", "source": "huggingface", "title": "cremefriache/ravenvault-kestrel-gguf", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/cremefriache/ravenvault-kestrel-gguf"}
+{"id": "gptforfree/gemini-4-carbon", "source": "huggingface", "title": "gptforfree/gemini-4-carbon", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/gptforfree/gemini-4-carbon"}
+{"id": "Yyadrael-4444/Broken-Rei-Writer-24B", "source": "huggingface", "title": "Yyadrael-4444/Broken-Rei-Writer-24B", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Yyadrael-4444/Broken-Rei-Writer-24B"}
+{"id": "ideadetector/IdeaLens-2", "source": "huggingface", "title": "ideadetector/IdeaLens-2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ideadetector/IdeaLens-2"}
+{"id": "alisharjeell/dive-vision-0.8b", "source": "huggingface", "title": "alisharjeell/dive-vision-0.8b", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/alisharjeell/dive-vision-0.8b"}
+{"id": "sidcodex/marvl-eaic-challenge", "source": "huggingface", "title": "sidcodex/marvl-eaic-challenge", "likes": 0, "downloads": 0, "task": "robotics", "url": "https://huggingface.co/sidcodex/marvl-eaic-challenge"}
