@@ -9974,3 +9974,5 @@
 {"id": "nanditatomar/preference-bt-exposure-aware", "source": "huggingface", "title": "nanditatomar/preference-bt-exposure-aware", "likes": 0, "downloads": 0, "task": "tabular-classification", "url": "https://huggingface.co/nanditatomar/preference-bt-exposure-aware"}
 {"id": "seanlab007/Qwen3.8-27B", "source": "huggingface", "title": "seanlab007/Qwen3.8-27B", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/seanlab007/Qwen3.8-27B"}
 {"id": "foliokestrel/tesseract-nld-historical-newspapers", "source": "huggingface", "title": "foliokestrel/tesseract-nld-historical-newspapers", "likes": 0, "downloads": 291, "task": "image-to-text", "url": "https://huggingface.co/foliokestrel/tesseract-nld-historical-newspapers"}
+{"id": "56m/DumbTTS1", "source": "huggingface", "title": "56m/DumbTTS1", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/56m/DumbTTS1"}
+{"id": "rootonchair/pi-H3-nunchaku-lite-nvfp4", "source": "huggingface", "title": "rootonchair/pi-H3-nunchaku-lite-nvfp4", "likes": 0, "downloads": 8, "task": "text-to-video", "url": "https://huggingface.co/rootonchair/pi-H3-nunchaku-lite-nvfp4"}
