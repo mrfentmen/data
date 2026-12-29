@@ -237,3 +237,4 @@
 {"id": "thiserror@2.0.26", "source": "crates_io", "title": "thiserror", "downloads": 2245489166, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
 {"id": "thiserror-impl@2.0.27", "source": "crates_io", "title": "thiserror-impl", "downloads": 2247795844, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
 {"id": "thiserror@2.0.27", "source": "crates_io", "title": "thiserror", "downloads": 2247680045, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
+{"id": "bitflags@2.13.3", "source": "crates_io", "title": "bitflags", "downloads": 2699423357, "description": "A macro to generate structures which behave like bitflags.\n", "url": "https://crates.io/crates/bitflags"}
