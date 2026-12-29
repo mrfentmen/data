@@ -10073,3 +10073,13 @@
 {"id": "zoarag/Z1os", "source": "huggingface", "title": "zoarag/Z1os", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/Z1os"}
 {"id": "ryaluous/red5cheat", "source": "huggingface", "title": "ryaluous/red5cheat", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ryaluous/red5cheat"}
 {"id": "cylumi/THESWEATERLOVER", "source": "huggingface", "title": "cylumi/THESWEATERLOVER", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/cylumi/THESWEATERLOVER"}
+{"id": "Logn001/oscillation-driven-precision-expansion", "source": "huggingface", "title": "Logn001/oscillation-driven-precision-expansion", "likes": 1, "downloads": 1206, "task": "", "url": "https://huggingface.co/Logn001/oscillation-driven-precision-expansion"}
+{"id": "smartypantsnet/smarty-pants-mac-app", "source": "huggingface", "title": "smartypantsnet/smarty-pants-mac-app", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/smartypantsnet/smarty-pants-mac-app"}
+{"id": "Jefer21/TamizCode-4B-GGUF", "source": "huggingface", "title": "Jefer21/TamizCode-4B-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/Jefer21/TamizCode-4B-GGUF"}
+{"id": "gzmo/GZ-NemoChonk-Nano-95B-GGUF", "source": "huggingface", "title": "gzmo/GZ-NemoChonk-Nano-95B-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/gzmo/GZ-NemoChonk-Nano-95B-GGUF"}
+{"id": "AveroLabs/Verl-Image", "source": "huggingface", "title": "AveroLabs/Verl-Image", "likes": 0, "downloads": 0, "task": "text-to-image", "url": "https://huggingface.co/AveroLabs/Verl-Image"}
+{"id": "Huage001/MAGI-2-INT4-RedRoman-W4A8", "source": "huggingface", "title": "Huage001/MAGI-2-INT4-RedRoman-W4A8", "likes": 0, "downloads": 0, "task": "text-to-video", "url": "https://huggingface.co/Huage001/MAGI-2-INT4-RedRoman-W4A8"}
+{"id": "EvergreenTree/Phone-GUI-SFT", "source": "huggingface", "title": "EvergreenTree/Phone-GUI-SFT", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/EvergreenTree/Phone-GUI-SFT"}
+{"id": "shashwatai/Hast-v2.1-2B-SFT-GRPO", "source": "huggingface", "title": "shashwatai/Hast-v2.1-2B-SFT-GRPO", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/shashwatai/Hast-v2.1-2B-SFT-GRPO"}
+{"id": "Akahsizrr/MiniCPM5-2B-Frontend", "source": "huggingface", "title": "Akahsizrr/MiniCPM5-2B-Frontend", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/Akahsizrr/MiniCPM5-2B-Frontend"}
+{"id": "FieldQuantum/FieldSense", "source": "huggingface", "title": "FieldQuantum/FieldSense", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/FieldQuantum/FieldSense"}
