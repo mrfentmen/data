@@ -291,3 +291,4 @@
 {"id": "@typescript/typescript6@6.0.2", "source": "npm", "title": "@typescript/typescript6", "version": "6.0.2", "description": "TypeScript is a language for application scale JavaScript development", "url": "https://www.npmjs.com/package/@typescript/typescript6"}
 {"id": "@stacksjs/database@0.76.28", "source": "npm", "title": "@stacksjs/database", "version": "0.76.28", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
 {"id": "@stacksjs/database@0.76.30", "source": "npm", "title": "@stacksjs/database", "version": "0.76.30", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
+{"id": "@stacksjs/database@0.76.31", "source": "npm", "title": "@stacksjs/database", "version": "0.76.31", "description": "The Stacks database integration.", "url": "https://www.npmjs.com/package/@stacksjs/database"}
