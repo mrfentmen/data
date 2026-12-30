@@ -1405,3 +1405,4 @@
 {"id": "steam:5545000", "source": "steam_store", "title": "Lily: Containment Protocol", "category": "new_releases", "discount_percent": 10, "final_price_cents": 1169, "currency": "USD", "url": "https://store.steampowered.com/app/5545000/"}
 {"id": "steam:5218790", "source": "steam_store", "title": "任意杂货铺", "category": "new_releases", "discount_percent": 20, "final_price_cents": 639, "currency": "USD", "url": "https://store.steampowered.com/app/5218790/"}
 {"id": "steam:5698260", "source": "steam_store", "title": "NeonWave Casino", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1600, "currency": "USD", "url": "https://store.steampowered.com/app/5698260/"}
+{"id": "steam:5669640", "source": "steam_store", "title": "Basement to Mars", "category": "new_releases", "discount_percent": 34, "final_price_cents": 989, "currency": "USD", "url": "https://store.steampowered.com/app/5669640/"}
