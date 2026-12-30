@@ -106,3 +106,5 @@
 {"id": "nasa-neo:3177201:2026-12-29", "source": "nasa_neows", "title": "(2004 EU22)", "date": "2026-12-29", "velocity_kmh": 39923.4577986738, "hazardous": false, "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3177201"}
 {"id": "nasa-neo:3785685:2026-12-29", "source": "nasa_neows", "title": "(2017 TH2)", "date": "2026-12-29", "velocity_kmh": 21934.5483503871, "hazardous": false, "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3785685"}
 {"id": "nasa-neo:3842591:2026-12-29", "source": "nasa_neows", "title": "(2019 KG2)", "date": "2026-12-29", "velocity_kmh": 85785.955248569, "hazardous": false, "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3842591"}
+{"id": "nasa-neo:2005693:2026-12-30", "source": "nasa_neows", "title": "5693 (1993 EA)", "date": "2026-12-30", "velocity_kmh": 61989.7112302813, "hazardous": true, "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2005693"}
+{"id": "nasa-neo:3739390:2026-12-30", "source": "nasa_neows", "title": "(2016 AG65)", "date": "2026-12-30", "velocity_kmh": 11792.3785900524, "hazardous": false, "url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3739390"}
