@@ -108,3 +108,8 @@
 {"id": "Los Angeles:2026-12-29", "source": "open_meteo_hist", "title": "Los Angeles 2026-12-29", "city": "Los Angeles", "date": "2026-12-29", "temp_max_c": 20.4, "temp_min_c": 11.4, "precip_mm": 1.4, "url": "https://open-meteo.com/"}
 {"id": "Tokyo:2026-12-29", "source": "open_meteo_hist", "title": "Tokyo 2026-12-29", "city": "Tokyo", "date": "2026-12-29", "temp_max_c": 11.5, "temp_min_c": 1.9, "precip_mm": 0.0, "url": "https://open-meteo.com/"}
 {"id": "Paris:2026-12-29", "source": "open_meteo_hist", "title": "Paris 2026-12-29", "city": "Paris", "date": "2026-12-29", "temp_max_c": 10.6, "temp_min_c": 8.3, "precip_mm": 0.0, "url": "https://open-meteo.com/"}
+{"id": "New York:2026-12-30", "source": "open_meteo_hist", "title": "New York 2026-12-30", "city": "New York", "date": "2026-12-30", "temp_max_c": 4.5, "temp_min_c": 0.3, "precip_mm": 0.8, "url": "https://open-meteo.com/"}
+{"id": "London:2026-12-30", "source": "open_meteo_hist", "title": "London 2026-12-30", "city": "London", "date": "2026-12-30", "temp_max_c": 11.1, "temp_min_c": 5.1, "precip_mm": 0.8, "url": "https://open-meteo.com/"}
+{"id": "Los Angeles:2026-12-30", "source": "open_meteo_hist", "title": "Los Angeles 2026-12-30", "city": "Los Angeles", "date": "2026-12-30", "temp_max_c": 15.9, "temp_min_c": 12.3, "precip_mm": 20.1, "url": "https://open-meteo.com/"}
+{"id": "Tokyo:2026-12-30", "source": "open_meteo_hist", "title": "Tokyo 2026-12-30", "city": "Tokyo", "date": "2026-12-30", "temp_max_c": 9.2, "temp_min_c": 2.2, "precip_mm": 0.0, "url": "https://open-meteo.com/"}
+{"id": "Paris:2026-12-30", "source": "open_meteo_hist", "title": "Paris 2026-12-30", "city": "Paris", "date": "2026-12-30", "temp_max_c": 10.3, "temp_min_c": 7.7, "precip_mm": 10.8, "url": "https://open-meteo.com/"}
