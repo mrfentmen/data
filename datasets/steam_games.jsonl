@@ -1464,3 +1464,5 @@
 {"id": "steam:4843260", "source": "steam_store", "title": "Crown of Debt", "category": "new_releases", "discount_percent": 20, "final_price_cents": 239, "currency": "USD", "url": "https://store.steampowered.com/app/4843260/"}
 {"id": "steam:5217150", "source": "steam_store", "title": "King's Descent", "category": "new_releases", "discount_percent": 0, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/5217150/"}
 {"id": "steam:2404240", "source": "steam_store", "title": "Lost Soul", "category": "new_releases", "discount_percent": 15, "final_price_cents": 509, "currency": "USD", "url": "https://store.steampowered.com/app/2404240/"}
+{"id": "steam:5417890", "source": "steam_store", "title": "逍遥游", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5417890/"}
+{"id": "steam:5588000", "source": "steam_store", "title": "AFK Throne", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5588000/"}
