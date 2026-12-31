@@ -1528,3 +1528,5 @@
 {"id": "steam:5843300", "source": "steam_store", "title": "Spellbuddies", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5843300/"}
 {"id": "steam:5608460", "source": "steam_store", "title": "Nostaltica", "category": "new_releases", "discount_percent": 10, "final_price_cents": 899, "currency": "USD", "url": "https://store.steampowered.com/app/5608460/"}
 {"id": "steam:4447250", "source": "steam_store", "title": "Dark Bros", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/4447250/"}
+{"id": "steam:5614180", "source": "steam_store", "title": "残卷", "category": "new_releases", "discount_percent": 30, "final_price_cents": 559, "currency": "USD", "url": "https://store.steampowered.com/app/5614180/"}
+{"id": "steam:5594910", "source": "steam_store", "title": "Kittysaurus", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5594910/"}
