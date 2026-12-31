@@ -67,3 +67,6 @@
 {"id": "Washington DC:2027-01-01", "source": "open_meteo_flood", "title": "Washington DC river", "city": "Washington DC", "discharge_m3s": 1.01, "date": "2027-01-01", "url": "https://open-meteo.com/"}
 {"id": "Nashville:2027-01-01", "source": "open_meteo_flood", "title": "Nashville river", "city": "Nashville", "discharge_m3s": 288.73, "date": "2027-01-01", "url": "https://open-meteo.com/"}
 {"id": "St Louis:2027-01-01", "source": "open_meteo_flood", "title": "St Louis river", "city": "St Louis", "discharge_m3s": 3646.54, "date": "2027-01-01", "url": "https://open-meteo.com/"}
+{"id": "Washington DC:2027-01-02", "source": "open_meteo_flood", "title": "Washington DC river", "city": "Washington DC", "discharge_m3s": 0.66, "date": "2027-01-02", "url": "https://open-meteo.com/"}
+{"id": "Nashville:2027-01-02", "source": "open_meteo_flood", "title": "Nashville river", "city": "Nashville", "discharge_m3s": 251.35, "date": "2027-01-02", "url": "https://open-meteo.com/"}
+{"id": "St Louis:2027-01-02", "source": "open_meteo_flood", "title": "St Louis river", "city": "St Louis", "discharge_m3s": 3588.22, "date": "2027-01-02", "url": "https://open-meteo.com/"}
