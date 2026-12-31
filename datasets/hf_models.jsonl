@@ -10988,3 +10988,16 @@
 {"id": "awswqd/copse", "source": "huggingface", "title": "awswqd/copse", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/awswqd/copse"}
 {"id": "OVRLab/granite-jev-1b-sampling", "source": "huggingface", "title": "OVRLab/granite-jev-1b-sampling", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/OVRLab/granite-jev-1b-sampling"}
 {"id": "murattaka/tarkan-v6", "source": "huggingface", "title": "murattaka/tarkan-v6", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/murattaka/tarkan-v6"}
+{"id": "SaulGoodbot/Saul-Goodbot-Redact", "source": "huggingface", "title": "SaulGoodbot/Saul-Goodbot-Redact", "likes": 0, "downloads": 530, "task": "token-classification", "url": "https://huggingface.co/SaulGoodbot/Saul-Goodbot-Redact"}
+{"id": "sandpies/ComfyUI-MAGI2-Tied-Experts", "source": "huggingface", "title": "sandpies/ComfyUI-MAGI2-Tied-Experts", "likes": 2, "downloads": 0, "task": "text-to-video", "url": "https://huggingface.co/sandpies/ComfyUI-MAGI2-Tied-Experts"}
+{"id": "jerryxu08/doom_health_gathering_supreme", "source": "huggingface", "title": "jerryxu08/doom_health_gathering_supreme", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/jerryxu08/doom_health_gathering_supreme"}
+{"id": "bitsandscraps/differential-vla", "source": "huggingface", "title": "bitsandscraps/differential-vla", "likes": 0, "downloads": 0, "task": "robotics", "url": "https://huggingface.co/bitsandscraps/differential-vla"}
+{"id": "reneeice/9t8k5yjcb6f9", "source": "huggingface", "title": "reneeice/9t8k5yjcb6f9", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/reneeice/9t8k5yjcb6f9"}
+{"id": "jerryxu08/ppo-LunarLander-v3-cleanrl-500k", "source": "huggingface", "title": "jerryxu08/ppo-LunarLander-v3-cleanrl-500k", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/jerryxu08/ppo-LunarLander-v3-cleanrl-500k"}
+{"id": "awswqd/fescue", "source": "huggingface", "title": "awswqd/fescue", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/awswqd/fescue"}
+{"id": "jerryxu08/poca-SoccerTwos", "source": "huggingface", "title": "jerryxu08/poca-SoccerTwos", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/jerryxu08/poca-SoccerTwos"}
+{"id": "Jetzu77/CellGen", "source": "huggingface", "title": "Jetzu77/CellGen", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Jetzu77/CellGen"}
+{"id": "Christeck/kvbits-pascal-qwen4-codec", "source": "huggingface", "title": "Christeck/kvbits-pascal-qwen4-codec", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Christeck/kvbits-pascal-qwen4-codec"}
+{"id": "wxxtae/jejuhufs-whisper-small-lora-v2", "source": "huggingface", "title": "wxxtae/jejuhufs-whisper-small-lora-v2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/wxxtae/jejuhufs-whisper-small-lora-v2"}
+{"id": "awswqd/cove", "source": "huggingface", "title": "awswqd/cove", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/awswqd/cove"}
+{"id": "Huan111111/Dendron", "source": "huggingface", "title": "Huan111111/Dendron", "likes": 2, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/Huan111111/Dendron"}
