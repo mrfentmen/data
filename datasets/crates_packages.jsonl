@@ -241,3 +241,6 @@
 {"id": "reqwest@0.13.6", "source": "crates_io", "title": "reqwest", "downloads": 1104451451, "description": "higher level HTTP client library", "url": "https://crates.io/crates/reqwest"}
 {"id": "serde_json@1.0.158", "source": "crates_io", "title": "serde_json", "downloads": 1963019079, "description": "A JSON serialization file format", "url": "https://crates.io/crates/serde_json"}
 {"id": "syn@3.0.14", "source": "crates_io", "title": "syn", "downloads": 3777504150, "description": "Parser for Rust source code", "url": "https://crates.io/crates/syn"}
+{"id": "bitflags@2.13.4", "source": "crates_io", "title": "bitflags", "downloads": 2717765184, "description": "A macro to generate structures which behave like bitflags.\n", "url": "https://crates.io/crates/bitflags"}
+{"id": "thiserror-impl@2.0.28", "source": "crates_io", "title": "thiserror-impl", "downloads": 2275639291, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
+{"id": "thiserror@2.0.28", "source": "crates_io", "title": "thiserror", "downloads": 2275526568, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
