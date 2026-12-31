@@ -1466,3 +1466,5 @@
 {"id": "steam:2404240", "source": "steam_store", "title": "Lost Soul", "category": "new_releases", "discount_percent": 15, "final_price_cents": 509, "currency": "USD", "url": "https://store.steampowered.com/app/2404240/"}
 {"id": "steam:5417890", "source": "steam_store", "title": "逍遥游", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5417890/"}
 {"id": "steam:5588000", "source": "steam_store", "title": "AFK Throne", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5588000/"}
+{"id": "steam:3852130", "source": "steam_store", "title": "Akashic", "category": "new_releases", "discount_percent": 10, "final_price_cents": 2699, "currency": "USD", "url": "https://store.steampowered.com/app/3852130/"}
+{"id": "steam:5813440", "source": "steam_store", "title": "Gnome Gnomeson's Shenanigans", "category": "new_releases", "discount_percent": 15, "final_price_cents": 424, "currency": "USD", "url": "https://store.steampowered.com/app/5813440/"}
