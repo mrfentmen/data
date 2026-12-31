@@ -1672,3 +1672,8 @@
 {"id": "Los Angeles:2026-12-31T07:00", "source": "open_meteo_air", "title": "Los Angeles air", "city": "Los Angeles", "pm2_5": 10.6, "us_aqi": 57, "time_utc": "2026-12-31T07:00", "url": "https://open-meteo.com/"}
 {"id": "Tokyo:2026-12-31T07:00", "source": "open_meteo_air", "title": "Tokyo air", "city": "Tokyo", "pm2_5": 45.5, "us_aqi": 104, "time_utc": "2026-12-31T07:00", "url": "https://open-meteo.com/"}
 {"id": "Paris:2026-12-31T07:00", "source": "open_meteo_air", "title": "Paris air", "city": "Paris", "pm2_5": 3.9, "us_aqi": 29, "time_utc": "2026-12-31T07:00", "url": "https://open-meteo.com/"}
+{"id": "New York:2026-12-31T08:00", "source": "open_meteo_air", "title": "New York air", "city": "New York", "pm2_5": 7.7, "us_aqi": 44, "time_utc": "2026-12-31T08:00", "url": "https://open-meteo.com/"}
+{"id": "London:2026-12-31T08:00", "source": "open_meteo_air", "title": "London air", "city": "London", "pm2_5": 4.5, "us_aqi": 27, "time_utc": "2026-12-31T08:00", "url": "https://open-meteo.com/"}
+{"id": "Los Angeles:2026-12-31T08:00", "source": "open_meteo_air", "title": "Los Angeles air", "city": "Los Angeles", "pm2_5": 10.3, "us_aqi": 56, "time_utc": "2026-12-31T08:00", "url": "https://open-meteo.com/"}
+{"id": "Tokyo:2026-12-31T08:00", "source": "open_meteo_air", "title": "Tokyo air", "city": "Tokyo", "pm2_5": 63.3, "us_aqi": 106, "time_utc": "2026-12-31T08:00", "url": "https://open-meteo.com/"}
+{"id": "Paris:2026-12-31T08:00", "source": "open_meteo_air", "title": "Paris air", "city": "Paris", "pm2_5": 3.5, "us_aqi": 29, "time_utc": "2026-12-31T08:00", "url": "https://open-meteo.com/"}
