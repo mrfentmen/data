@@ -245,3 +245,6 @@
 {"id": "thiserror-impl@2.0.28", "source": "crates_io", "title": "thiserror-impl", "downloads": 2275639291, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
 {"id": "thiserror@2.0.28", "source": "crates_io", "title": "thiserror", "downloads": 2275526568, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
 {"id": "uuid@1.30.1", "source": "crates_io", "title": "uuid", "downloads": 1194646808, "description": "A library to generate and parse UUIDs.", "url": "https://crates.io/crates/uuid"}
+{"id": "syn@3.0.15", "source": "crates_io", "title": "syn", "downloads": 3789423640, "description": "Parser for Rust source code", "url": "https://crates.io/crates/syn"}
+{"id": "thiserror-impl@2.0.29", "source": "crates_io", "title": "thiserror-impl", "downloads": 2282479711, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
+{"id": "thiserror@2.0.29", "source": "crates_io", "title": "thiserror", "downloads": 2282367257, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
