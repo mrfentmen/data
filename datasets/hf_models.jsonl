@@ -11770,3 +11770,13 @@
 {"id": "Hananel125/ronman-lora", "source": "huggingface", "title": "Hananel125/ronman-lora", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Hananel125/ronman-lora"}
 {"id": "hmkang/d1-3b-abcsim", "source": "huggingface", "title": "hmkang/d1-3b-abcsim", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/hmkang/d1-3b-abcsim"}
 {"id": "Xylolabs/Cyber-Frost-35B-GGUF", "source": "huggingface", "title": "Xylolabs/Cyber-Frost-35B-GGUF", "likes": 0, "downloads": 13320, "task": "image-text-to-text", "url": "https://huggingface.co/Xylolabs/Cyber-Frost-35B-GGUF"}
+{"id": "ingim/qwen3.5-wgpu", "source": "huggingface", "title": "ingim/qwen3.5-wgpu", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ingim/qwen3.5-wgpu"}
+{"id": "zooai/zen7-coder-35b-a3b-nvfp4", "source": "huggingface", "title": "zooai/zen7-coder-35b-a3b-nvfp4", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zooai/zen7-coder-35b-a3b-nvfp4"}
+{"id": "claaat/MiniCPM5-2B-GGUF", "source": "huggingface", "title": "claaat/MiniCPM5-2B-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/claaat/MiniCPM5-2B-GGUF"}
+{"id": "luxfi/zen7-coder-35b-a3b-nvfp4", "source": "huggingface", "title": "luxfi/zen7-coder-35b-a3b-nvfp4", "likes": 0, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/luxfi/zen7-coder-35b-a3b-nvfp4"}
+{"id": "suheeyoon/qwen3-8b-stage2-ser-20k-h200", "source": "huggingface", "title": "suheeyoon/qwen3-8b-stage2-ser-20k-h200", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/suheeyoon/qwen3-8b-stage2-ser-20k-h200"}
+{"id": "mradermacher/Braniac-V2-LLaMA-70B-GGUF", "source": "huggingface", "title": "mradermacher/Braniac-V2-LLaMA-70B-GGUF", "likes": 0, "downloads": 252, "task": "", "url": "https://huggingface.co/mradermacher/Braniac-V2-LLaMA-70B-GGUF"}
+{"id": "bartlomein/lupa-68m", "source": "huggingface", "title": "bartlomein/lupa-68m", "likes": 0, "downloads": 220, "task": "text-ranking", "url": "https://huggingface.co/bartlomein/lupa-68m"}
+{"id": "claaat/Qwen3-0.6B-GGUF", "source": "huggingface", "title": "claaat/Qwen3-0.6B-GGUF", "likes": 0, "downloads": 0, "task": "text-generation", "url": "https://huggingface.co/claaat/Qwen3-0.6B-GGUF"}
+{"id": "sfumato-ai/MAGI-2-UD-EXL3-2.5", "source": "huggingface", "title": "sfumato-ai/MAGI-2-UD-EXL3-2.5", "likes": 0, "downloads": 0, "task": "text-to-video", "url": "https://huggingface.co/sfumato-ai/MAGI-2-UD-EXL3-2.5"}
+{"id": "muhammedalierkul/ErkulAI", "source": "huggingface", "title": "muhammedalierkul/ErkulAI", "likes": 0, "downloads": 0, "task": "text-classification", "url": "https://huggingface.co/muhammedalierkul/ErkulAI"}
