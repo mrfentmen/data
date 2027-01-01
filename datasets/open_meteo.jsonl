@@ -6192,3 +6192,8 @@
 {"id": "Los Angeles:2027-01-01T08:30", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.7, "weather_code": 63, "time_utc": "2027-01-01T08:30"}
 {"id": "Tokyo:2027-01-01T08:30", "source": "open_meteo", "title": "Tokyo", "temperature_c": 4.8, "weather_code": 0, "time_utc": "2027-01-01T08:30"}
 {"id": "Paris:2027-01-01T08:30", "source": "open_meteo", "title": "Paris", "temperature_c": 5.9, "weather_code": 61, "time_utc": "2027-01-01T08:30"}
+{"id": "New York:2027-01-01T08:45", "source": "open_meteo", "title": "New York", "temperature_c": -1.1, "weather_code": 0, "time_utc": "2027-01-01T08:45"}
+{"id": "London:2027-01-01T08:45", "source": "open_meteo", "title": "London", "temperature_c": 4.2, "weather_code": 61, "time_utc": "2027-01-01T08:45"}
+{"id": "Los Angeles:2027-01-01T08:45", "source": "open_meteo", "title": "Los Angeles", "temperature_c": 15.9, "weather_code": 3, "time_utc": "2027-01-01T08:45"}
+{"id": "Tokyo:2027-01-01T08:45", "source": "open_meteo", "title": "Tokyo", "temperature_c": 4.6, "weather_code": 0, "time_utc": "2027-01-01T08:45"}
+{"id": "Paris:2027-01-01T08:45", "source": "open_meteo", "title": "Paris", "temperature_c": 6.1, "weather_code": 61, "time_utc": "2027-01-01T08:45"}
