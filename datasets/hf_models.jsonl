@@ -11909,3 +11909,14 @@
 {"id": "Davehomyak/Qwen2.5-3B-Kabardian-v8-Chat", "source": "huggingface", "title": "Davehomyak/Qwen2.5-3B-Kabardian-v8-Chat", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Davehomyak/Qwen2.5-3B-Kabardian-v8-Chat"}
 {"id": "314rock/lilstressor-uk-prk", "source": "huggingface", "title": "314rock/lilstressor-uk-prk", "likes": 0, "downloads": 0, "task": "token-classification", "url": "https://huggingface.co/314rock/lilstressor-uk-prk"}
 {"id": "Jugan1996/Qwen3.8-27B-WarpBit-2.5b-GGUF", "source": "huggingface", "title": "Jugan1996/Qwen3.8-27B-WarpBit-2.5b-GGUF", "likes": 1, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/Jugan1996/Qwen3.8-27B-WarpBit-2.5b-GGUF"}
+{"id": "mradermacher/Cydonia-Small-24B-v1-bf16-GGUF", "source": "huggingface", "title": "mradermacher/Cydonia-Small-24B-v1-bf16-GGUF", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/mradermacher/Cydonia-Small-24B-v1-bf16-GGUF"}
+{"id": "cylumi/ThalisAI", "source": "huggingface", "title": "cylumi/ThalisAI", "likes": 1, "downloads": 0, "task": "", "url": "https://huggingface.co/cylumi/ThalisAI"}
+{"id": "Lavader/lavader", "source": "huggingface", "title": "Lavader/lavader", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Lavader/lavader"}
+{"id": "AtomicChat/Ajax-9B-GGUF", "source": "huggingface", "title": "AtomicChat/Ajax-9B-GGUF", "likes": 2, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/AtomicChat/Ajax-9B-GGUF"}
+{"id": "zoarag/Fine76", "source": "huggingface", "title": "zoarag/Fine76", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/Fine76"}
+{"id": "calonal/hoge", "source": "huggingface", "title": "calonal/hoge", "likes": 2, "downloads": 0, "task": "", "url": "https://huggingface.co/calonal/hoge"}
+{"id": "zoarag/ImgDumper", "source": "huggingface", "title": "zoarag/ImgDumper", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/ImgDumper"}
+{"id": "Kalarislabs/Radha", "source": "huggingface", "title": "Kalarislabs/Radha", "likes": 1, "downloads": 0, "task": "automatic-speech-recognition", "url": "https://huggingface.co/Kalarislabs/Radha"}
+{"id": "cylumi/Detoxic", "source": "huggingface", "title": "cylumi/Detoxic", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/cylumi/Detoxic"}
+{"id": "zoarag/jlol1", "source": "huggingface", "title": "zoarag/jlol1", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/zoarag/jlol1"}
+{"id": "cylumi/Quebick", "source": "huggingface", "title": "cylumi/Quebick", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/cylumi/Quebick"}
