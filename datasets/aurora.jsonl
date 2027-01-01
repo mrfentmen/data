@@ -1876,3 +1876,4 @@
 {"id": "aurora:2027-01-01T00:12:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2027-01-01T00:12:00Z", "max_probability": 30.0, "mean_probability": 2.1867249846531616, "url": "https://www.swpc.noaa.gov/"}
 {"id": "aurora:2027-01-01T00:22:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2027-01-01T00:22:00Z", "max_probability": 28.0, "mean_probability": 2.010205647636587, "url": "https://www.swpc.noaa.gov/"}
 {"id": "aurora:2027-01-01T00:32:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2027-01-01T00:32:00Z", "max_probability": 27.0, "mean_probability": 1.9063689379987723, "url": "https://www.swpc.noaa.gov/"}
+{"id": "aurora:2027-01-01T00:37:00Z", "source": "noaa_swpc", "title": "Aurora ovation now", "observed": "2027-01-01T00:37:00Z", "max_probability": 26.0, "mean_probability": 1.8474677716390424, "url": "https://www.swpc.noaa.gov/"}
