@@ -1554,3 +1554,4 @@
 {"id": "steam:5778760", "source": "steam_store", "title": "Spear, Sword & Bow", "category": "new_releases", "discount_percent": 18, "final_price_cents": 819, "currency": "USD", "url": "https://store.steampowered.com/app/5778760/"}
 {"id": "steam:4704630", "source": "steam_store", "title": "Beer Baron: The Brewery Tycoon", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1039, "currency": "USD", "url": "https://store.steampowered.com/app/4704630/"}
 {"id": "steam:4690130", "source": "steam_store", "title": "Forge Flow", "category": "new_releases", "discount_percent": 0, "final_price_cents": 499, "currency": "USD", "url": "https://store.steampowered.com/app/4690130/"}
+{"id": "steam:3932890", "source": "steam_store", "title": "Escape from Tarkov", "category": "top_sellers", "discount_percent": 25, "final_price_cents": 3749, "currency": "USD", "url": "https://store.steampowered.com/app/3932890/"}
