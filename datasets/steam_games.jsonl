@@ -1560,3 +1560,5 @@
 {"id": "steam:5183070", "source": "steam_store", "title": "TideBox", "category": "new_releases", "discount_percent": 25, "final_price_cents": 599, "currency": "USD", "url": "https://store.steampowered.com/app/5183070/"}
 {"id": "steam:4981700", "source": "steam_store", "title": "Robot Vacuum Simulator", "category": "new_releases", "discount_percent": 0, "final_price_cents": 999, "currency": "USD", "url": "https://store.steampowered.com/app/4981700/"}
 {"id": "steam:5956470", "source": "steam_store", "title": "INCORP: GIANT + GNOME DLC", "category": "new_releases", "discount_percent": 40, "final_price_cents": 299, "currency": "USD", "url": "https://store.steampowered.com/app/5956470/"}
+{"id": "steam:5808270", "source": "steam_store", "title": "DeadLoot", "category": "new_releases", "discount_percent": 0, "final_price_cents": 1099, "currency": "USD", "url": "https://store.steampowered.com/app/5808270/"}
+{"id": "steam:5766390", "source": "steam_store", "title": "Cozy Cat Gomoku", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5766390/"}
