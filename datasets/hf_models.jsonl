@@ -11567,3 +11567,5 @@
 {"id": "timm/emo2_2m.in1k", "source": "huggingface", "title": "timm/emo2_2m.in1k", "likes": 0, "downloads": 128, "task": "image-classification", "url": "https://huggingface.co/timm/emo2_2m.in1k"}
 {"id": "timm/emo2_5m.dist_in1k", "source": "huggingface", "title": "timm/emo2_5m.dist_in1k", "likes": 0, "downloads": 150, "task": "image-classification", "url": "https://huggingface.co/timm/emo2_5m.dist_in1k"}
 {"id": "timm/emo2_5m.in1k", "source": "huggingface", "title": "timm/emo2_5m.in1k", "likes": 0, "downloads": 122, "task": "image-classification", "url": "https://huggingface.co/timm/emo2_5m.in1k"}
+{"id": "IteraCompute/MiniCPM-V-4.6-MXFP4", "source": "huggingface", "title": "IteraCompute/MiniCPM-V-4.6-MXFP4", "likes": 0, "downloads": 0, "task": "image-text-to-text", "url": "https://huggingface.co/IteraCompute/MiniCPM-V-4.6-MXFP4"}
+{"id": "jasonjimnz/tyness-gemma4-final3-GGUF", "source": "huggingface", "title": "jasonjimnz/tyness-gemma4-final3-GGUF", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/jasonjimnz/tyness-gemma4-final3-GGUF"}
