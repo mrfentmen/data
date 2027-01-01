@@ -254,3 +254,4 @@
 {"id": "thiserror@2.0.30", "source": "crates_io", "title": "thiserror", "downloads": 2284580116, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
 {"id": "anyhow@1.0.106", "source": "crates_io", "title": "anyhow", "downloads": 1403897834, "description": "Flexible concrete Error type built on std::error::Error", "url": "https://crates.io/crates/anyhow"}
 {"id": "cc@1.17.0", "source": "crates_io", "title": "cc", "downloads": 1844921792, "description": "A build-time dependency for Cargo build scripts to assist in invoking the native\nC compiler to compile native C code into a static archive to be linked into Rust\ncode.\n", "url": "https://crates.io/crates/cc"}
+{"id": "find-msvc-tools@0.1.19", "source": "crates_io", "title": "find-msvc-tools", "downloads": 978357745, "description": "Find windows-specific tools, read MSVC versions from the registry and from COM interfaces", "url": "https://crates.io/crates/find-msvc-tools"}
