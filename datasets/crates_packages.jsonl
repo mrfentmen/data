@@ -249,3 +249,4 @@
 {"id": "thiserror-impl@2.0.29", "source": "crates_io", "title": "thiserror-impl", "downloads": 2282479711, "description": "Implementation detail of the `thiserror` crate", "url": "https://crates.io/crates/thiserror-impl"}
 {"id": "thiserror@2.0.29", "source": "crates_io", "title": "thiserror", "downloads": 2282367257, "description": "derive(Error)", "url": "https://crates.io/crates/thiserror"}
 {"id": "ryu@1.0.24", "source": "crates_io", "title": "ryu", "downloads": 1562185201, "description": "Fast floating point to string conversion", "url": "https://crates.io/crates/ryu"}
+{"id": "async-trait@0.1.96", "source": "crates_io", "title": "async-trait", "downloads": 986213160, "description": "Type erasure for async trait methods", "url": "https://crates.io/crates/async-trait"}
