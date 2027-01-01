@@ -1612,3 +1612,6 @@
 {"id": "steam:5040960", "source": "steam_store", "title": "Hush Darling", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5040960/"}
 {"id": "steam:5212930", "source": "steam_store", "title": "Task Bar Farm", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5212930/"}
 {"id": "steam:5528770", "source": "steam_store", "title": "GET FIT - Men's Fitness", "category": "new_releases", "discount_percent": 25, "final_price_cents": 749, "currency": "USD", "url": "https://store.steampowered.com/app/5528770/"}
+{"id": "steam:4440440", "source": "steam_store", "title": "FLEETING ESCAPE", "category": "new_releases", "discount_percent": 15, "final_price_cents": 764, "currency": "USD", "url": "https://store.steampowered.com/app/4440440/"}
+{"id": "steam:4860520", "source": "steam_store", "title": "Night Noodles", "category": "new_releases", "discount_percent": 20, "final_price_cents": 399, "currency": "USD", "url": "https://store.steampowered.com/app/4860520/"}
+{"id": "steam:5733960", "source": "steam_store", "title": "Pair Power Party Plot", "category": "new_releases", "discount_percent": 10, "final_price_cents": 359, "currency": "USD", "url": "https://store.steampowered.com/app/5733960/"}
