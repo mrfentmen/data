@@ -1795,3 +1795,8 @@
 {"id": "Los Angeles:2027-01-01T15:00", "source": "open_meteo", "title": "Los Angeles snow/soil", "city": "Los Angeles", "snow_depth_m": 0.0, "soil_temp_c": 15.5, "time_utc": "2027-01-01T15:00", "url": "https://open-meteo.com/"}
 {"id": "Tokyo:2027-01-01T15:00", "source": "open_meteo", "title": "Tokyo snow/soil", "city": "Tokyo", "snow_depth_m": 0.0, "soil_temp_c": -1.7, "time_utc": "2027-01-01T15:00", "url": "https://open-meteo.com/"}
 {"id": "Paris:2027-01-01T15:00", "source": "open_meteo", "title": "Paris snow/soil", "city": "Paris", "snow_depth_m": 0.0, "soil_temp_c": 9.1, "time_utc": "2027-01-01T15:00", "url": "https://open-meteo.com/"}
+{"id": "New York:2027-01-01T17:00", "source": "open_meteo", "title": "New York snow/soil", "city": "New York", "snow_depth_m": 0.0, "soil_temp_c": 8.5, "time_utc": "2027-01-01T17:00", "url": "https://open-meteo.com/"}
+{"id": "London:2027-01-01T17:00", "source": "open_meteo", "title": "London snow/soil", "city": "London", "snow_depth_m": 0.0, "soil_temp_c": 2.4, "time_utc": "2027-01-01T17:00", "url": "https://open-meteo.com/"}
+{"id": "Los Angeles:2027-01-01T17:00", "source": "open_meteo", "title": "Los Angeles snow/soil", "city": "Los Angeles", "snow_depth_m": 0.0, "soil_temp_c": 16.4, "time_utc": "2027-01-01T17:00", "url": "https://open-meteo.com/"}
+{"id": "Tokyo:2027-01-01T17:00", "source": "open_meteo", "title": "Tokyo snow/soil", "city": "Tokyo", "snow_depth_m": 0.0, "soil_temp_c": -3.1, "time_utc": "2027-01-01T17:00", "url": "https://open-meteo.com/"}
+{"id": "Paris:2027-01-01T17:00", "source": "open_meteo", "title": "Paris snow/soil", "city": "Paris", "snow_depth_m": 0.0, "soil_temp_c": 6.7, "time_utc": "2027-01-01T17:00", "url": "https://open-meteo.com/"}
