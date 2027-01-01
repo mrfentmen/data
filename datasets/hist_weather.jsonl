@@ -118,3 +118,8 @@
 {"id": "Los Angeles:2026-12-31", "source": "open_meteo_hist", "title": "Los Angeles 2026-12-31", "city": "Los Angeles", "date": "2026-12-31", "temp_max_c": 17.3, "temp_min_c": 14.6, "precip_mm": 92.2, "url": "https://open-meteo.com/"}
 {"id": "Tokyo:2026-12-31", "source": "open_meteo_hist", "title": "Tokyo 2026-12-31", "city": "Tokyo", "date": "2026-12-31", "temp_max_c": 9.3, "temp_min_c": 4.2, "precip_mm": 12.2, "url": "https://open-meteo.com/"}
 {"id": "Paris:2026-12-31", "source": "open_meteo_hist", "title": "Paris 2026-12-31", "city": "Paris", "date": "2026-12-31", "temp_max_c": 8.3, "temp_min_c": 5.4, "precip_mm": 0.2, "url": "https://open-meteo.com/"}
+{"id": "New York:2027-01-01", "source": "open_meteo_hist", "title": "New York 2027-01-01", "city": "New York", "date": "2027-01-01", "temp_max_c": 6.3, "temp_min_c": -0.5, "precip_mm": 0.0, "url": "https://open-meteo.com/"}
+{"id": "London:2027-01-01", "source": "open_meteo_hist", "title": "London 2027-01-01", "city": "London", "date": "2027-01-01", "temp_max_c": 4.5, "temp_min_c": 2.2, "precip_mm": 20.7, "url": "https://open-meteo.com/"}
+{"id": "Los Angeles:2027-01-01", "source": "open_meteo_hist", "title": "Los Angeles 2027-01-01", "city": "Los Angeles", "date": "2027-01-01", "temp_max_c": 15.8, "temp_min_c": 13.1, "precip_mm": 33.0, "url": "https://open-meteo.com/"}
+{"id": "Tokyo:2027-01-01", "source": "open_meteo_hist", "title": "Tokyo 2027-01-01", "city": "Tokyo", "date": "2027-01-01", "temp_max_c": 15.0, "temp_min_c": -0.0, "precip_mm": 0.0, "url": "https://open-meteo.com/"}
+{"id": "Paris:2027-01-01", "source": "open_meteo_hist", "title": "Paris 2027-01-01", "city": "Paris", "date": "2027-01-01", "temp_max_c": 11.2, "temp_min_c": 4.1, "precip_mm": 4.5, "url": "https://open-meteo.com/"}

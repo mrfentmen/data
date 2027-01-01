@@ -307,3 +307,6 @@
 {"id": "@fission-ai/openspec@2.5.0", "source": "npm", "title": "@fission-ai/openspec", "version": "2.5.0", "description": "AI-native system for spec-driven development", "url": "https://www.npmjs.com/package/@fission-ai/openspec"}
 {"id": "@lovable.dev/ai-gateway@0.4.1", "source": "npm", "title": "@lovable.dev/ai-gateway", "version": "0.4.1", "description": "Server-only SDK for the Lovable AI Gateway", "url": "https://www.npmjs.com/package/@lovable.dev/ai-gateway"}
 {"id": "@azure/ai-projects@2.12.0", "source": "npm", "title": "@azure/ai-projects", "version": "2.12.0", "description": "Azure AI Projects client library.", "url": "https://www.npmjs.com/package/@azure/ai-projects"}
+{"id": "@tiptap/react@3.35.4", "source": "npm", "title": "@tiptap/react", "version": "3.35.4", "description": "React components for tiptap", "url": "https://www.npmjs.com/package/@tiptap/react"}
+{"id": "lucide-react@1.98.0", "source": "npm", "title": "lucide-react", "version": "1.98.0", "description": "A Lucide icon library package for React applications.", "url": "https://www.npmjs.com/package/lucide-react"}
+{"id": "@storybook/react@11.1.2", "source": "npm", "title": "@storybook/react", "version": "11.1.2", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
