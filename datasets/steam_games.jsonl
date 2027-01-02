@@ -1646,3 +1646,4 @@
 {"id": "steam:5714400", "source": "steam_store", "title": "Witch Potion Shop", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1999, "currency": "USD", "url": "https://store.steampowered.com/app/5714400/"}
 {"id": "steam:5043370", "source": "steam_store", "title": "Konbini Shift", "category": "new_releases", "discount_percent": 25, "final_price_cents": 674, "currency": "USD", "url": "https://store.steampowered.com/app/5043370/"}
 {"id": "steam:4841980", "source": "steam_store", "title": "That Letter", "category": "new_releases", "discount_percent": 25, "final_price_cents": 186, "currency": "USD", "url": "https://store.steampowered.com/app/4841980/"}
+{"id": "steam:5335510", "source": "steam_store", "title": "Moon Sweepers", "category": "top_sellers", "discount_percent": 20, "final_price_cents": 719, "currency": "USD", "url": "https://store.steampowered.com/app/5335510/"}
