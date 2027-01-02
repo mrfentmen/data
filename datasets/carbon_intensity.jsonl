@@ -621,3 +621,4 @@
 {"id": "2027-01-01T15:00Z", "source": "uk_carbon_intensity", "title": "UK grid 2027-01-01T15:00Z", "intensity": 128.0, "index": "moderate", "time_utc": "2027-01-01T15:00Z", "url": "https://carbonintensity.org.uk/"}
 {"id": "2027-01-01T15:30Z", "source": "uk_carbon_intensity", "title": "UK grid 2027-01-01T15:30Z", "intensity": 128.0, "index": "moderate", "time_utc": "2027-01-01T15:30Z", "url": "https://carbonintensity.org.uk/"}
 {"id": "2027-01-01T17:00Z", "source": "uk_carbon_intensity", "title": "UK grid 2027-01-01T17:00Z", "intensity": 136.0, "index": "moderate", "time_utc": "2027-01-01T17:00Z", "url": "https://carbonintensity.org.uk/"}
+{"id": "2027-01-02T01:00Z", "source": "uk_carbon_intensity", "title": "UK grid 2027-01-02T01:00Z", "intensity": 83.0, "index": "moderate", "time_utc": "2027-01-02T01:00Z", "url": "https://carbonintensity.org.uk/"}

@@ -310,3 +310,7 @@
 {"id": "@tiptap/react@3.35.4", "source": "npm", "title": "@tiptap/react", "version": "3.35.4", "description": "React components for tiptap", "url": "https://www.npmjs.com/package/@tiptap/react"}
 {"id": "lucide-react@1.98.0", "source": "npm", "title": "lucide-react", "version": "1.98.0", "description": "A Lucide icon library package for React applications.", "url": "https://www.npmjs.com/package/lucide-react"}
 {"id": "@storybook/react@11.1.2", "source": "npm", "title": "@storybook/react", "version": "11.1.2", "description": "Storybook React renderer", "url": "https://www.npmjs.com/package/@storybook/react"}
+{"id": "@doubao-dev/cli@1.0.15", "source": "npm", "title": "@doubao-dev/cli", "version": "1.0.15", "description": "Doubao Dev CLI", "url": "https://www.npmjs.com/package/@doubao-dev/cli"}
+{"id": "@formatjs/cli@7.0.0", "source": "npm", "title": "@formatjs/cli", "version": "7.0.0", "description": "A CLI for formatjs.", "url": "https://www.npmjs.com/package/@formatjs/cli"}
+{"id": "@depot/cli@0.0.1-cli.2.103.57", "source": "npm", "title": "@depot/cli", "version": "0.0.1-cli.2.103.57", "description": "Depot CLI", "url": "https://www.npmjs.com/package/@depot/cli"}
+{"id": "@rspack/cli@2.4.0", "source": "npm", "title": "@rspack/cli", "version": "2.4.0", "description": "CLI for rspack", "url": "https://www.npmjs.com/package/@rspack/cli"}
