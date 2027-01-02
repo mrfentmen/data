@@ -1649,3 +1649,5 @@
 {"id": "steam:5335510", "source": "steam_store", "title": "Moon Sweepers", "category": "top_sellers", "discount_percent": 20, "final_price_cents": 719, "currency": "USD", "url": "https://store.steampowered.com/app/5335510/"}
 {"id": "steam:5459930", "source": "steam_store", "title": "DAYSOWN", "category": "new_releases", "discount_percent": 20, "final_price_cents": 1199, "currency": "USD", "url": "https://store.steampowered.com/app/5459930/"}
 {"id": "steam:5845530", "source": "steam_store", "title": "Dungeon Agents", "category": "new_releases", "discount_percent": 40, "final_price_cents": 299, "currency": "USD", "url": "https://store.steampowered.com/app/5845530/"}
+{"id": "steam:5841580", "source": "steam_store", "title": "Patodromo Quack To A Billion", "category": "new_releases", "discount_percent": 40, "final_price_cents": 899, "currency": "USD", "url": "https://store.steampowered.com/app/5841580/"}
+{"id": "steam:5858920", "source": "steam_store", "title": "CASINO SMASH", "category": "new_releases", "discount_percent": 10, "final_price_cents": 629, "currency": "USD", "url": "https://store.steampowered.com/app/5858920/"}
