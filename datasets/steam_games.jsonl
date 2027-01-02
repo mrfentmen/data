@@ -1657,3 +1657,4 @@
 {"id": "steam:4981450", "source": "steam_store", "title": "ZERO TRUST", "category": "new_releases", "discount_percent": 10, "final_price_cents": 809, "currency": "USD", "url": "https://store.steampowered.com/app/4981450/"}
 {"id": "steam:5805550", "source": "steam_store", "title": "Avocado Grapple", "category": "new_releases", "discount_percent": 0, "final_price_cents": 200, "currency": "USD", "url": "https://store.steampowered.com/app/5805550/"}
 {"id": "steam:5528050", "source": "steam_store", "title": "Iris Studio", "category": "new_releases", "discount_percent": 0, "final_price_cents": 0, "currency": "USD", "url": "https://store.steampowered.com/app/5528050/"}
+{"id": "steam:5819380", "source": "steam_store", "title": "Shotgun Climber", "category": "new_releases", "discount_percent": 40, "final_price_cents": 59, "currency": "USD", "url": "https://store.steampowered.com/app/5819380/"}
