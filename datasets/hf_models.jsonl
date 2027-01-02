@@ -12330,3 +12330,14 @@
 {"id": "Jwjshsjwh/qwen4-cyberstrike-forge", "source": "huggingface", "title": "Jwjshsjwh/qwen4-cyberstrike-forge", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Jwjshsjwh/qwen4-cyberstrike-forge"}
 {"id": "TernaryNet/T-Qwen4-35B-A3B-GGUF", "source": "huggingface", "title": "TernaryNet/T-Qwen4-35B-A3B-GGUF", "likes": 24, "downloads": 67155, "task": "", "url": "https://huggingface.co/TernaryNet/T-Qwen4-35B-A3B-GGUF"}
 {"id": "ITI121-25S2/5247836T2", "source": "huggingface", "title": "ITI121-25S2/5247836T2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/ITI121-25S2/5247836T2"}
+{"id": "cyttic/exp51-crnn-vilne-livni-pre-w250-f0-seed44", "source": "huggingface", "title": "cyttic/exp51-crnn-vilne-livni-pre-w250-f0-seed44", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/cyttic/exp51-crnn-vilne-livni-pre-w250-f0-seed44"}
+{"id": "geminibabu/Krea2_aish", "source": "huggingface", "title": "geminibabu/Krea2_aish", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/geminibabu/Krea2_aish"}
+{"id": "Aminddr/Wrr", "source": "huggingface", "title": "Aminddr/Wrr", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/Aminddr/Wrr"}
+{"id": "geminibabu/Pan4kid_krea", "source": "huggingface", "title": "geminibabu/Pan4kid_krea", "likes": 0, "downloads": 0, "task": "text-to-image", "url": "https://huggingface.co/geminibabu/Pan4kid_krea"}
+{"id": "mobilint/YOLO26n_cls", "source": "huggingface", "title": "mobilint/YOLO26n_cls", "likes": 0, "downloads": 11, "task": "image-classification", "url": "https://huggingface.co/mobilint/YOLO26n_cls"}
+{"id": "mobilint/YOLO26m-sem", "source": "huggingface", "title": "mobilint/YOLO26m-sem", "likes": 0, "downloads": 35, "task": "image-segmentation", "url": "https://huggingface.co/mobilint/YOLO26m-sem"}
+{"id": "powerkick/openquil-paraphraser-v9", "source": "huggingface", "title": "powerkick/openquil-paraphraser-v9", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/powerkick/openquil-paraphraser-v9"}
+{"id": "mobilint/YOLO26m_pose", "source": "huggingface", "title": "mobilint/YOLO26m_pose", "likes": 0, "downloads": 11, "task": "keypoint-detection", "url": "https://huggingface.co/mobilint/YOLO26m_pose"}
+{"id": "mobilint/YOLO26m-cls", "source": "huggingface", "title": "mobilint/YOLO26m-cls", "likes": 0, "downloads": 35, "task": "image-classification", "url": "https://huggingface.co/mobilint/YOLO26m-cls"}
+{"id": "KPDDINethmi/xlmr-hate-speech-detectionV2", "source": "huggingface", "title": "KPDDINethmi/xlmr-hate-speech-detectionV2", "likes": 0, "downloads": 0, "task": "", "url": "https://huggingface.co/KPDDINethmi/xlmr-hate-speech-detectionV2"}
+{"id": "mobilint/YOLO26l-sem", "source": "huggingface", "title": "mobilint/YOLO26l-sem", "likes": 0, "downloads": 30, "task": "image-segmentation", "url": "https://huggingface.co/mobilint/YOLO26l-sem"}
